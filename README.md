@@ -189,7 +189,8 @@ Cùng luồng với app invo: **Google/Apple native → Firebase Auth → Fireba
 | `pnpm check`                                            | typecheck, lint, format và test (giống CI)                   |
 | `pnpm typecheck` / `lint` / `format` / `test`           | Chạy riêng từng bước                                         |
 | `pnpm test:coverage`                                    | Test kèm ngưỡng coverage (CI dùng lệnh này)                  |
-| `pnpm e2e`                                              | Maestro E2E (cần development build trên simulator)           |
+| `pnpm build:e2e` → `pnpm e2e`                           | Build bản E2E (mock API, không dev client) rồi chạy Maestro  |
+| `pnpm e2e:dev`                                          | Maestro trên development build (Metro port 8082)             |
 | `pnpm rename`                                           | Đổi tên app, slug, scheme, bundle ID                         |
 | `pnpm doctor`                                           | expo-doctor                                                  |
 | `pnpm prebuild`                                         | Sinh lại `ios/` và `android/` (không commit hai thư mục này) |

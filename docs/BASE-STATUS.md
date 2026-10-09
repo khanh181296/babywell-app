@@ -11,7 +11,7 @@
 - Sentry, Firebase Analytics (tuỳ chọn), analytics `track()` có type
 - OTA (EAS Update), bắt buộc cập nhật/bảo trì, push notification
 - 3 môi trường dev/staging/prod, `pnpm rename`
-- 43 test + ngưỡng coverage, Maestro E2E, CI, Renovate, CONTRIBUTING, PR template, ADR
+- 62 test (logic, hooks, component UI, form) + ngưỡng coverage, Maestro E2E (đã pass trên iOS), CI, Renovate, CONTRIBUTING, PR template, ADR
 
 ## Cần làm khi dùng thật
 
@@ -22,7 +22,7 @@
 - [ ] Firebase (tuỳ chọn): file `google-services.json` / `GoogleService-Info.plist` cho từng môi trường
 - [ ] Nối API thật, tắt `USE_MOCK_API`; backend cần `/app/config` và `/devices`
 - [ ] Đổi icon, splash, màu; đổi `appId` trong `.maestro/`; bật Renovate
-- [ ] Nâng Xcode 26.4+ và chạy thử native iOS/Android (**chưa từng chạy native**)
+- [x] Đã build EAS và chạy native trên iOS Simulator + Android Emulator
 
 ## Chưa có
 

@@ -32,5 +32,6 @@ pnpm check
 
 - Logic (hooks, store, utils, api): Jest, đặt `*.test.ts` cạnh file.
 - Component: React Native Testing Library (`await render(...)`, `userEvent`).
-- Luồng chính: Maestro trong `.maestro/` (`pnpm e2e`), dùng `testID` thay vì chữ hiển thị.
+- Luồng chính: Maestro trong `.maestro/`, dùng `testID` thay vì chữ hiển thị. Chạy trên bản `e2e` (`pnpm build:e2e`, cài lên máy ảo, `pnpm e2e`); bản dev dùng `pnpm e2e:dev`.
+- Trên iOS, chữ trong một vùng bấm được gộp thành một nhãn: assert bằng regex (`'Tiêu đề.*'`).
 - Coverage có ngưỡng tối thiểu trong `jest.config.js`; chỉ được nâng, không hạ.

@@ -7,6 +7,7 @@ import { getSocialIdToken, signOutSocial } from './social/providers'
 import type { SocialProvider } from './social/types'
 import { useAuthStore } from './store'
 import { tokenStore } from './token-store'
+import type { SignInPayload, SignUpPayload } from './types'
 
 export const authKeys = {
   all: ['auth'] as const,
@@ -16,7 +17,7 @@ export const authKeys = {
 export function useSignIn() {
   const signIn = useAuthStore((state) => state.signIn)
   return useMutation({
-    mutationFn: authApi.signIn,
+    mutationFn: (payload: SignInPayload) => authApi.signIn(payload),
     onSuccess: async (response) => {
       await signIn(response)
       analytics.track({ name: 'sign_in', method: 'email' })
@@ -27,7 +28,7 @@ export function useSignIn() {
 export function useSignUp() {
   const signIn = useAuthStore((state) => state.signIn)
   return useMutation({
-    mutationFn: authApi.signUp,
+    mutationFn: (payload: SignUpPayload) => authApi.signUp(payload),
     onSuccess: async (response) => {
       await signIn(response)
       analytics.track({ name: 'sign_up', method: 'email' })
@@ -53,7 +54,7 @@ export function useSocialSignIn() {
 }
 
 export function useForgotPassword() {
-  return useMutation({ mutationFn: authApi.forgotPassword })
+  return useMutation({ mutationFn: (email: string) => authApi.forgotPassword(email) })
 }
 
 export function useSignOut() {

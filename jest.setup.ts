@@ -55,3 +55,14 @@ jest.mock('@react-native-community/netinfo', () =>
 jest.mock('react-native-keyboard-controller', () =>
   require('react-native-keyboard-controller/jest'),
 )
+
+jest.mock(
+  'react-native-safe-area-context',
+  () => require('react-native-safe-area-context/jest/mock').default,
+)
+
+jest.mock('react-native-worklets', () => require('react-native-worklets/src/mock'))
+jest.mock('react-native-reanimated', () => require('react-native-reanimated/mock'))
+
+// Icons are irrelevant in unit tests and lucide ships ESM-only builds.
+jest.mock('lucide-react-native', () => new Proxy({}, { get: () => () => null }))

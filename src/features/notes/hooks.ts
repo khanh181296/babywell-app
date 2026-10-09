@@ -73,7 +73,7 @@ export function useUpdateNote(id: string) {
 export function useDeleteNote() {
   const queryClient = useQueryClient()
   return useMutation({
-    mutationFn: notesApi.remove,
+    mutationFn: (id: string) => notesApi.remove(id),
     onSuccess: () => analytics.track({ name: 'note_deleted' }),
     onMutate: async (id) => {
       await queryClient.cancelQueries({ queryKey: noteKeys.lists() })

@@ -16,7 +16,18 @@ Dựng từ [expo-base](https://github.com/khanh181296/expo-base) (remote `base`
 | Chế độ nấu     | Từng bước chữ to, hẹn giờ theo bước, giữ màn hình sáng, lưu lịch sử khi xong                                                                                            |
 | Tủ lạnh có gì? | Chọn nguyên liệu, xếp hạng món nấu được ngay / thiếu ít nhất (bỏ qua gia vị cơ bản)                                                                                     |
 | Đã lưu         | Món yêu thích và đã nấu gần đây                                                                                                                                         |
-| Cài đặt        | Sáng/tối, 6 ngôn ngữ, nhắc giờ ăn 10:30 và 16:30, quyền riêng tư quảng cáo (EU)                                                                                         |
+| Thực đơn       | Tự lên thực đơn sáng/trưa/tối 7 ngày không trùng món, đổi từng món, thêm nguyên liệu cả tuần vào danh sách đi chợ                                                       |
+| Cài đặt        | Gói Plus, chế độ ăn (dị ứng/kiêng, halal), gia đình, thời tiết, đơn vị Mỹ, sáng/tối, 6 ngôn ngữ, nhắc giờ ăn, quyền riêng tư quảng cáo                                  |
+
+Thêm:
+
+- **Chế độ ăn & gia đình:** thẻ dị ứng/kiêng tự suy ra từ nguyên liệu (tính cả nước mắm, nước tương). Màn Hôm nay chọn "ai ăn" để gộp điều kiện.
+- **Chế độ lười** (≤15 phút, ≤5 nguyên liệu chính), **món theo dịp** (Tết âm lịch, Ramadan, Valentine, Giáng sinh), **thời tiết** (Open-Meteo, vị trí làm tròn ~10 km).
+- **Tủ lạnh:** nhấn giữ để đánh dấu ⏰ cần dùng sớm, món dùng tới nó lên đầu.
+- **Nấu:** đọc to từng bước (expo-speech), huy hiệu và chuỗi ngày nấu. **Chia sẻ** ảnh thẻ món. **Món của tôi** (tự thêm, sửa, xoá).
+- **Calo ước tính** mỗi phần từ bảng dinh dưỡng xấp xỉ (`data/nutrition.ts`), luôn ghi "≈".
+- **Widget Android** "Gợi ý hôm nay" (`src/features/widget`, đăng ký trong `index.ts`).
+- **MealSpin Plus:** tắt quảng cáo, quay không giới hạn. Có giao diện và quyền lợi; nối thanh toán khi có sản phẩm trên Play Console (`src/features/premium/store.ts`).
 
 - **Ngôn ngữ:** tiếng Anh (mặc định), Việt, Tây Ban Nha, Hàn, Nhật, Trung giản thể. Giao diện và tên món đủ 6 thứ tiếng;
   mô tả và cách làm có tiếng Anh + tiếng Việt, ngôn ngữ khác tạm hiện tiếng Anh (có ghi chú). Test bắt buộc 6 file dịch đủ khoá.

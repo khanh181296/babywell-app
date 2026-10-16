@@ -1,21 +1,33 @@
 import * as Haptics from 'expo-haptics'
 import { router, useLocalSearchParams } from 'expo-router'
-import { ArrowLeft, Heart, ShoppingBasket, Timer } from 'lucide-react-native'
-import { useEffect, useState } from 'react'
+import {
+  ArrowLeft,
+  Heart,
+  Pencil,
+  Share2,
+  ShoppingBasket,
+  Timer,
+  Trash2,
+} from 'lucide-react-native'
+import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Pressable, ScrollView, View } from 'react-native'
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context'
 
-import { toast } from '@/components/feedback'
+import { dialog, toast } from '@/components/feedback'
 import { Button, Checkbox, EmptyState, Icon, Text } from '@/components/ui'
 import { useKitchenStore } from '@/features/kitchen'
 import {
   CUISINE_STYLE,
   EmojiTile,
+  estimateCalories,
   getRecipe,
   RecipeMeta,
   scaleAmount,
   ServingsStepper,
+  ShareCard,
+  shareRecipe,
+  useCustomRecipes,
   useRecipeText,
 } from '@/features/recipes'
 import { AdBanner } from '@/lib/ads'
@@ -32,6 +44,9 @@ export default function RecipeScreen() {
   const isFavorite = useKitchenStore((state) => state.favorites.includes(id))
   const [servings, setServings] = useState(recipe?.servings ?? 2)
   const [have, setHave] = useState<Set<string>>(new Set())
+  const shareCardRef = useRef<View>(null)
+  // Re-render after editing a dish of my own
+  useCustomRecipes((state) => state.recipes)
 
   useEffect(() => {
     if (recipe) analytics.track({ name: 'recipe_view', recipe: recipe.id })
@@ -73,6 +88,22 @@ export default function RecipeScreen() {
     toast.success(t('recipe.addedToShopping', { count }))
   }
 
+  const share = () =>
+    shareRecipe(shareCardRef, t('recipe.shareMessage', { name: text(recipe.name) }))
+
+  const removeCustom = async () => {
+    const confirmed = await dialog.confirm({
+      title: t('recipe.deleteConfirm'),
+      confirmLabel: t('common.delete'),
+      destructive: true,
+    })
+    if (!confirmed) return
+    useCustomRecipes.getState().remove(recipe.id)
+    router.back()
+  }
+
+  const kcal = estimateCalories(recipe)
+
   const stepsTranslated = language === 'en' || recipe.steps.every((step) => step.text[language])
 
   return (
@@ -89,13 +120,26 @@ export default function RecipeScreen() {
             <RoundButton label={t('common.back')} onPress={() => router.back()}>
               <Icon as={ArrowLeft} size={22} color="foreground" />
             </RoundButton>
-            <RoundButton
-              label={t('recipe.favoriteAdded')}
-              onPress={toggleFavorite}
-              testID="favorite-button"
-            >
-              <Icon as={Heart} size={22} color={isFavorite ? 'destructive' : 'foreground'} />
-            </RoundButton>
+            <View className="flex-row gap-2">
+              {recipe.custom && (
+                <RoundButton
+                  label={t('recipe.edit')}
+                  onPress={() => router.push(`/recipe/new?id=${recipe.id}`)}
+                >
+                  <Icon as={Pencil} size={20} color="foreground" />
+                </RoundButton>
+              )}
+              <RoundButton label={t('recipe.share')} onPress={share} testID="share-button">
+                <Icon as={Share2} size={20} color="foreground" />
+              </RoundButton>
+              <RoundButton
+                label={t('recipe.favoriteAdded')}
+                onPress={toggleFavorite}
+                testID="favorite-button"
+              >
+                <Icon as={Heart} size={22} color={isFavorite ? 'destructive' : 'foreground'} />
+              </RoundButton>
+            </View>
           </View>
           <EmojiTile
             emoji={recipe.emoji}
@@ -113,6 +157,11 @@ export default function RecipeScreen() {
           <Text variant="h1">{text(recipe.name)}</Text>
           <Text tone="muted">{text(recipe.description)}</Text>
           <RecipeMeta recipe={recipe} />
+          {kcal ? (
+            <Text variant="caption" tone="muted">
+              🔥 {t('recipe.kcal', { count: kcal })}
+            </Text>
+          ) : null}
           {recipe.marinateMinutes ? (
             <Text variant="caption" tone="muted">
               ⏳ {t('recipe.marinate', { time: duration(recipe.marinateMinutes) })}
@@ -120,7 +169,20 @@ export default function RecipeScreen() {
           ) : null}
         </View>
 
-        <View className="mt-6 gap-3 px-5">
+        {recipe.customIngredients?.length ? (
+          <View className="mt-6 gap-3 px-5">
+            <Text variant="h2">{t('recipe.ingredients')}</Text>
+            <View className="rounded-xl border border-border bg-card px-4 py-2">
+              {recipe.customIngredients.map((line, index) => (
+                <Text key={index} className="py-1.5">
+                  • {line}
+                </Text>
+              ))}
+            </View>
+          </View>
+        ) : null}
+
+        <View className={`mt-6 gap-3 px-5 ${recipe.ingredients.length ? '' : 'hidden'}`}>
           <View className="flex-row items-center justify-between">
             <Text variant="h2">{t('recipe.ingredients')}</Text>
             <ServingsStepper value={servings} onChange={setServings} />
@@ -184,13 +246,29 @@ export default function RecipeScreen() {
             </View>
           ))}
         </View>
+        {recipe.custom && (
+          <View className="mt-6 px-5">
+            <Button
+              variant="ghost"
+              icon={Trash2}
+              label={t('recipe.delete')}
+              onPress={removeCustom}
+            />
+          </View>
+        )}
         <View className="mt-6">
           <AdBanner />
+        </View>
+        {/* Off-screen card used for the shared image */}
+        <View pointerEvents="none" style={{ position: 'absolute', left: -2000, top: 0 }}>
+          <View ref={shareCardRef} collapsable={false}>
+            <ShareCard recipe={recipe} />
+          </View>
         </View>
       </ScrollView>
 
       <View
-        className="absolute inset-x-0 bottom-0 border-t border-border bg-background px-5 pt-3"
+        className={`absolute inset-x-0 bottom-0 border-t border-border bg-background px-5 pt-3 ${recipe.steps.length ? '' : 'hidden'}`}
         style={{ paddingBottom: insets.bottom + 12 }}
       >
         <Button

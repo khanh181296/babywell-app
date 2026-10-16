@@ -1,16 +1,19 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
 
-import type { Cuisine, Unit } from '@/features/recipes'
+import type { Cuisine, DietTag, Meal, Unit } from '@/features/recipes'
 import { zustandStorage } from '@/lib/storage'
+import { localDateKey } from '@/lib/utils'
 
 export const FREE_SPINS_PER_DAY = 5
 export const SPINS_PER_AD = 5
 const HISTORY_LIMIT = 30
 
-const today = () => new Date().toISOString().slice(0, 10)
+const today = () => localDateKey()
 
 export type HistoryEntry = { recipeId: string; at: number }
+export type Member = { id: string; name: string; emoji: string; avoid: DietTag[]; noSpicy: boolean }
+export type PlanDay = { date: string } & Partial<Record<Meal, string>>
 export type ShoppingItem = {
   /** ingredient id + unit, so grams and pieces of the same thing stay separate */
   key: string
@@ -26,7 +29,20 @@ type KitchenState = {
   shopping: ShoppingItem[]
   /** Ingredient ids picked in "What's in my fridge?" */
   fridge: string[]
+  /** Fridge items to use up soon */
+  urgent: string[]
   cuisines: Cuisine[]
+  /** What I never eat (allergies, religion, preference) */
+  exclude: DietTag[]
+  noSpicy: boolean
+  lazy: boolean
+  weatherEnabled: boolean
+  members: Member[]
+  /** Members eating today; empty means just me */
+  eatingToday: string[]
+  /** Days (YYYY-MM-DD) with at least one finished dish, for streaks */
+  cookDays: string[]
+  plan: PlanDay[]
   vegetarian: boolean
   quick: boolean
   remindersEnabled: boolean
@@ -39,6 +55,16 @@ type KitchenState = {
   clearCheckedShopping: () => void
   clearShopping: () => void
   toggleFridge: (ingredientId: string) => void
+  toggleUrgent: (ingredientId: string) => void
+  toggleExclude: (tag: DietTag) => void
+  setNoSpicy: (value: boolean) => void
+  setLazy: (value: boolean) => void
+  setWeatherEnabled: (value: boolean) => void
+  saveMember: (member: Member) => void
+  removeMember: (id: string) => void
+  toggleEatingToday: (id: string) => void
+  setPlan: (plan: PlanDay[]) => void
+  setPlanSlot: (date: string, meal: Meal, recipeId: string) => void
   clearFridge: () => void
   setCuisines: (cuisines: Cuisine[]) => void
   setVegetarian: (value: boolean) => void
@@ -56,7 +82,16 @@ export const useKitchenStore = create<KitchenState>()(
       history: [],
       shopping: [],
       fridge: [],
+      urgent: [],
       cuisines: [],
+      exclude: [],
+      noSpicy: false,
+      lazy: false,
+      weatherEnabled: false,
+      members: [],
+      eatingToday: [],
+      cookDays: [],
+      plan: [],
       vegetarian: false,
       quick: false,
       remindersEnabled: false,
@@ -74,6 +109,9 @@ export const useKitchenStore = create<KitchenState>()(
 
       markCooked: (recipeId) =>
         set((state) => ({
+          cookDays: state.cookDays.includes(today())
+            ? state.cookDays
+            : [...state.cookDays, today()].slice(-400),
           history: [
             { recipeId, at: Date.now() },
             ...state.history.filter((entry) => entry.recipeId !== recipeId),
@@ -114,7 +152,47 @@ export const useKitchenStore = create<KitchenState>()(
             ? state.fridge.filter((id) => id !== ingredientId)
             : [...state.fridge, ingredientId],
         })),
-      clearFridge: () => set({ fridge: [] }),
+      clearFridge: () => set({ fridge: [], urgent: [] }),
+      toggleUrgent: (ingredientId) =>
+        set((state) => ({
+          urgent: state.urgent.includes(ingredientId)
+            ? state.urgent.filter((id) => id !== ingredientId)
+            : [...state.urgent, ingredientId],
+          fridge: state.fridge.includes(ingredientId)
+            ? state.fridge
+            : [...state.fridge, ingredientId],
+        })),
+      toggleExclude: (tag) =>
+        set((state) => ({
+          exclude: state.exclude.includes(tag)
+            ? state.exclude.filter((item) => item !== tag)
+            : [...state.exclude, tag],
+        })),
+      setNoSpicy: (noSpicy) => set({ noSpicy }),
+      setLazy: (lazy) => set({ lazy }),
+      setWeatherEnabled: (weatherEnabled) => set({ weatherEnabled }),
+      saveMember: (member) =>
+        set((state) => ({
+          members: state.members.some((item) => item.id === member.id)
+            ? state.members.map((item) => (item.id === member.id ? member : item))
+            : [...state.members, member],
+        })),
+      removeMember: (id) =>
+        set((state) => ({
+          members: state.members.filter((item) => item.id !== id),
+          eatingToday: state.eatingToday.filter((item) => item !== id),
+        })),
+      toggleEatingToday: (id) =>
+        set((state) => ({
+          eatingToday: state.eatingToday.includes(id)
+            ? state.eatingToday.filter((item) => item !== id)
+            : [...state.eatingToday, id],
+        })),
+      setPlan: (plan) => set({ plan }),
+      setPlanSlot: (date, meal, recipeId) =>
+        set((state) => ({
+          plan: state.plan.map((day) => (day.date === date ? { ...day, [meal]: recipeId } : day)),
+        })),
       setCuisines: (cuisines) => set({ cuisines }),
       setVegetarian: (vegetarian) => set({ vegetarian }),
       setQuick: (quick) => set({ quick }),
@@ -137,7 +215,9 @@ export const useKitchenStore = create<KitchenState>()(
     {
       name: 'kitchen',
       storage: createJSONStorage(() => zustandStorage),
-      version: 1,
+      version: 2,
+      // v1 -> v2 only added fields; defaults fill them in
+      migrate: (persisted) => persisted as KitchenState,
     },
   ),
 )
@@ -150,4 +230,29 @@ function spinsForToday(spins: KitchenState['spins']) {
 export function spinsLeft(spins: KitchenState['spins']) {
   const current = spinsForToday(spins)
   return Math.max(0, FREE_SPINS_PER_DAY + current.bonus - current.used)
+}
+
+/** Everything the current eaters avoid: my own exclusions plus today's members */
+export function activeExclusions(
+  state: Pick<KitchenState, 'exclude' | 'noSpicy' | 'members' | 'eatingToday'>,
+) {
+  const members = state.members.filter((member) => state.eatingToday.includes(member.id))
+  return {
+    exclude: [...new Set([...state.exclude, ...members.flatMap((member) => member.avoid)])],
+    noSpicy: state.noSpicy || members.some((member) => member.noSpicy),
+  }
+}
+
+/** Consecutive days with cooking, ending today or yesterday */
+export function currentStreak(cookDays: string[], now = new Date()) {
+  const days = new Set(cookDays)
+  const key = (date: Date) => localDateKey(date)
+  const cursor = new Date(now)
+  if (!days.has(key(cursor))) cursor.setDate(cursor.getDate() - 1)
+  let streak = 0
+  while (days.has(key(cursor))) {
+    streak++
+    cursor.setDate(cursor.getDate() - 1)
+  }
+  return streak
 }

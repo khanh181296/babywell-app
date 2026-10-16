@@ -8,10 +8,15 @@ import mobileAds, {
   RewardedAd,
   RewardedAdEventType,
 } from 'react-native-google-mobile-ads'
+import { create } from 'zustand'
 
 import { captureError } from '@/lib/monitoring'
 
 import { adUnitId } from './units'
+
+/** Set by the app; Plus members never see ads */
+export const useAdsEnabled = create<{ enabled: boolean }>(() => ({ enabled: true }))
+export const setAdsEnabled = (enabled: boolean) => useAdsEnabled.setState({ enabled })
 
 let ready: Promise<boolean> | null = null
 const startedAt = Date.now()
@@ -70,7 +75,11 @@ const INTERSTITIAL_GRACE_MS = 2 * 60_000
  */
 export async function maybeShowInterstitial() {
   const now = Date.now()
-  if (now - startedAt < INTERSTITIAL_GRACE_MS || now - lastInterstitialAt < INTERSTITIAL_GAP_MS) {
+  if (
+    !useAdsEnabled.getState().enabled ||
+    now - startedAt < INTERSTITIAL_GRACE_MS ||
+    now - lastInterstitialAt < INTERSTITIAL_GAP_MS
+  ) {
     return
   }
   if (!(await initAds())) return

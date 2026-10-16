@@ -16,8 +16,18 @@
     "hoursMinutes": "{{hours}}時間{{minutes}}分",
     "servings_other": "{{count}}人分"
   },
-  "tabs": { "today": "今日", "explore": "さがす", "saved": "保存済み", "settings": "設定" },
-  "meals": { "breakfast": "朝ごはん", "lunch": "昼ごはん", "dinner": "夜ごはん" },
+  "tabs": {
+    "today": "今日",
+    "explore": "さがす",
+    "saved": "保存済み",
+    "settings": "設定",
+    "plan": "献立"
+  },
+  "meals": {
+    "breakfast": "朝ごはん",
+    "lunch": "昼ごはん",
+    "dinner": "夜ごはん"
+  },
   "cuisines": {
     "all": "すべて",
     "vietnamese": "ベトナム",
@@ -35,7 +45,11 @@
     "salad": "サラダ",
     "snack": "軽食"
   },
-  "difficulty": { "1": "かんたん", "2": "ふつう", "3": "むずかしい" },
+  "difficulty": {
+    "1": "かんたん",
+    "2": "ふつう",
+    "3": "むずかしい"
+  },
   "units": {
     "g": "g",
     "ml": "ml",
@@ -48,7 +62,10 @@
     "slice": "枚",
     "cup": "カップ",
     "pinch": "ひとつまみ",
-    "toTaste": "適量"
+    "toTaste": "適量",
+    "oz": "oz",
+    "lb": "lb",
+    "flOz": "fl oz"
   },
   "today": {
     "greeting": {
@@ -75,7 +92,18 @@
     "fridgeTitle": "冷蔵庫に何がある？",
     "fridgeSubtitle": "ある材料を選ぶと料理を探します",
     "shoppingTitle": "買い物リスト",
-    "shoppingSubtitle_other": "買うもの{{count}}点"
+    "shoppingSubtitle_other": "買うもの{{count}}点",
+    "lazy": "ずぼらモード",
+    "weather": {
+      "cold": "外は{{temp}}°、温かい料理を優先",
+      "hot": "外は{{temp}}°、さっぱり料理を優先",
+      "mild": "外は{{temp}}°、何でも合います"
+    },
+    "whoIsEating": "今日は誰が食べる？",
+    "me": "わたし",
+    "occasionCta": "料理を見る",
+    "planTitle": "1週間の献立",
+    "planSubtitle": "7日分の朝・昼・夜"
   },
   "recipe": {
     "ingredients": "材料",
@@ -88,7 +116,15 @@
     "favoriteAdded": "お気に入りに保存しました",
     "favoriteRemoved": "お気に入りから削除しました",
     "notFound": "このレシピは見つかりません。",
-    "translationNote": "翻訳が完了するまで、作り方は英語で表示されます。"
+    "translationNote": "翻訳が完了するまで、作り方は英語で表示されます。",
+    "kcal": "1人分 約{{count}} kcal",
+    "share": "シェア",
+    "shareMessage": "{{name}} 🍽️ 今日なに食べる？MealSpinで見つけたよ",
+    "edit": "編集",
+    "delete": "料理を削除",
+    "deleteConfirm": "この料理を削除しますか？",
+    "myDish": "マイ料理",
+    "readAloud": "読み上げ"
   },
   "cook": {
     "step": "ステップ {{current}}/{{total}}",
@@ -102,7 +138,9 @@
     "doneTitle": "めしあがれ！🎉",
     "doneMessage": "{{name}}が完成しました。履歴に保存しました。",
     "exit": "料理モードを終了しますか？",
-    "exitMessage": "このレシピの進み具合は保存されません。"
+    "exitMessage": "このレシピの進み具合は保存されません。",
+    "readAloud": "読み上げ",
+    "stopReading": "停止"
   },
   "fridge": {
     "title": "冷蔵庫に何がある？",
@@ -122,7 +160,9 @@
     "missing": "足りないもの：{{items}}",
     "resultsTitle": "作れる料理",
     "noResults": "まだ合う料理がありません。材料をもう少し追加してください。",
-    "pickPrompt": "材料を1つ以上選んでください"
+    "pickPrompt": "材料を1つ以上選んでください",
+    "urgentHint": "材料を長押しすると ⏰ 早めに使う に設定できます。その材料を使う料理が先に表示されます。",
+    "usesUp": "⏰ 使い切り：{{items}}"
   },
   "explore": {
     "title": "さがす",
@@ -135,7 +175,21 @@
     "favorites": "お気に入り",
     "history": "最近作った料理",
     "emptyFavorites": "レシピのハートをタップするとここに保存されます",
-    "emptyHistory": "作った料理がここに表示されます"
+    "emptyHistory": "作った料理がここに表示されます",
+    "streak_other": "🔥 {{count}}日連続で料理中",
+    "streakNone": "今日料理して連続記録をはじめよう",
+    "badgesTitle": "バッジ",
+    "badges": {
+      "firstDish": "はじめての料理",
+      "streak3": "3日連続",
+      "streak7": "7日連続",
+      "dishes10": "10品",
+      "days30": "料理した日 30日",
+      "worldTour": "6か国の料理制覇"
+    },
+    "badgeEarned": "新しいバッジ：{{name}} {{emoji}}",
+    "myDishes": "マイ料理",
+    "addDish": "マイ料理を追加"
   },
   "shopping": {
     "title": "買い物リスト",
@@ -149,12 +203,26 @@
     "language": "言語",
     "version": "バージョン",
     "environment": "環境",
-    "colorScheme": { "system": "システム", "light": "ライト", "dark": "ダーク" },
+    "colorScheme": {
+      "system": "システム",
+      "light": "ライト",
+      "dark": "ダーク"
+    },
     "reminders": "ごはんリマインダー",
     "remindersHint": "10:30と16:30にそっとお知らせ",
     "remindersDenied": "通知がオフです。端末の設定でオンにしてください。",
     "privacy": "広告のプライバシー設定",
-    "disclaimer": "レシピは家庭料理の参考です。アレルギーに注意し、肉や卵は十分に加熱してください。"
+    "disclaimer": "レシピは家庭料理の参考です。アレルギーに注意し、肉や卵は十分に加熱してください。",
+    "food": "食の好み",
+    "diet": "わたしの食事制限",
+    "household": "家族",
+    "units": "単位",
+    "unitsMetric": "メートル法（g、ml）",
+    "unitsUs": "米国式（oz、カップ）",
+    "weather": "天気に合わせた提案",
+    "weatherHint": "おおよその位置情報を使います",
+    "weatherDenied": "位置情報がオフです。端末の設定でオンにしてください。",
+    "premium": "MealSpin Plus"
   },
   "reminders": {
     "lunchTitle": "お昼、何にする？🍜",
@@ -162,7 +230,9 @@
     "dinnerTitle": "夜ごはん、何にする？🍲",
     "dinnerBody": "迷ったらルーレットにおまかせ。"
   },
-  "validation": { "required": "必須項目です" },
+  "validation": {
+    "required": "必須項目です"
+  },
   "errors": {
     "network": "インターネットに接続されていません。ネットワークを確認してください。",
     "timeout": "タイムアウトしました。もう一度お試しください。",
@@ -183,5 +253,98 @@
     "message": "新しいバージョンをダウンロードしました。再起動して適用しますか？",
     "restart": "再起動",
     "later": "あとで"
+  },
+  "occasions": {
+    "lunarNewYear": {
+      "title": "旧正月のごちそう",
+      "subtitle": "家族で囲む料理"
+    },
+    "ramadan": {
+      "title": "ラマダンのイフタール",
+      "subtitle": "豚肉・アルコールなしのハラール向け料理"
+    },
+    "valentine": {
+      "title": "バレンタインディナー",
+      "subtitle": "ふたりで特別な料理を"
+    },
+    "christmas": {
+      "title": "クリスマスの食卓",
+      "subtitle": "ホリデーにぴったりのあったか料理"
+    }
+  },
+  "plan": {
+    "title": "1週間の献立",
+    "subtitle": "食事制限や家族に合わせて、7日分の朝・昼・夜を考えます。",
+    "generate": "今週の献立を作る",
+    "regenerate": "新しい献立",
+    "addAll": "今週の材料を買い物リストに追加",
+    "today": "今日",
+    "swap": "別の料理に変える",
+    "empty": "まだ献立がありません"
+  },
+  "newRecipe": {
+    "title": "マイ料理を追加",
+    "editTitle": "マイ料理を編集",
+    "name": "料理名",
+    "namePlaceholder": "おばあちゃんのチャーハン",
+    "emoji": "アイコン",
+    "cuisine": "ジャンル",
+    "meals": "合う食事",
+    "minutes": "調理時間（分）",
+    "ingredients": "材料",
+    "ingredientsHint": "1行に1つ（例：卵 2個）",
+    "steps": "作り方",
+    "stepsHint": "1行に1ステップ",
+    "vegetarian": "ベジタリアン",
+    "spicy": "辛い",
+    "save": "料理を保存",
+    "nameRequired": "料理名を入力してください",
+    "mealRequired": "食事を1つ以上選んでください"
+  },
+  "diet": {
+    "title": "食べないもの",
+    "hint": "ルーレット、献立、冷蔵庫から除外されます。調味料も含みます（ナンプラーは魚介、醤油には小麦）。",
+    "tags": {
+      "pork": "豚肉",
+      "beef": "牛肉",
+      "poultry": "鶏肉・鳥類",
+      "seafood": "魚・魚介",
+      "egg": "卵",
+      "dairy": "乳製品",
+      "peanut": "ピーナッツ",
+      "gluten": "グルテン",
+      "alcohol": "アルコール（ワイン、みりん）"
+    },
+    "noSpicy": "辛いもの",
+    "halal": "ハラール：豚肉とアルコールを選択"
+  },
+  "household": {
+    "title": "家族",
+    "hint": "料理を作る相手を追加しましょう。今日の画面で食べる人を選ぶと、食べられない料理をルーレットから外します。",
+    "add": "メンバーを追加",
+    "name": "名前",
+    "avoid": "食べないもの",
+    "noSpicy": "辛いものNG",
+    "delete": "削除",
+    "deleteConfirm": "{{name}}を削除しますか？",
+    "empty": "まだメンバーがいません"
+  },
+  "premium": {
+    "title": "MealSpin Plus",
+    "subtitle": "小さなインディーアプリを応援して、広告なしで料理を。",
+    "benefits": {
+      "noAds": "広告なし",
+      "unlimitedSpins": "ルーレット無制限",
+      "support": "新しいレシピと言語を応援"
+    },
+    "buy": "Plusにする",
+    "restore": "購入を復元",
+    "comingSoon": "Plusはストア公開後に利用できます。お待ちいただきありがとうございます！",
+    "active": "Plusメンバーです 💛",
+    "unlimited": "Plusならルーレット無制限"
+  },
+  "widget": {
+    "title": "今日のごはん",
+    "tap": "タップして回す"
   }
 }

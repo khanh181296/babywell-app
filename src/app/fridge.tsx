@@ -7,8 +7,9 @@ import { Pressable, ScrollView, TextInput, View } from 'react-native'
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context'
 
 import { Button, Icon, Text } from '@/components/ui'
-import { useKitchenStore } from '@/features/kitchen'
+import { activeExclusions, useKitchenStore } from '@/features/kitchen'
 import {
+  filterRecipes,
   fridgeIngredients,
   type IngredientGroup,
   matchFridge,
@@ -32,7 +33,8 @@ export default function FridgeScreen() {
   const insets = useSafeAreaInsets()
   const { ingredientName } = useRecipeText()
   const fridge = useKitchenStore((state) => state.fridge)
-  const { toggleFridge, clearFridge } = useKitchenStore.getState()
+  const urgent = useKitchenStore((state) => state.urgent)
+  const { toggleFridge, toggleUrgent, clearFridge } = useKitchenStore.getState()
   const [query, setQuery] = useState('')
   const [showResults, setShowResults] = useState(false)
 
@@ -46,7 +48,10 @@ export default function FridgeScreen() {
       .sort((a, b) => ingredientName(a.id).localeCompare(ingredientName(b.id)))
   }, [query, ingredientName])
 
-  const matches = useMemo(() => matchFridge(fridge).slice(0, 30), [fridge])
+  const matches = useMemo(() => {
+    const allowed = filterRecipes(activeExclusions(useKitchenStore.getState()))
+    return matchFridge(fridge, allowed, urgent).slice(0, 30)
+  }, [fridge, urgent])
 
   const back = () => (showResults ? setShowResults(false) : router.back())
 
@@ -69,15 +74,28 @@ export default function FridgeScreen() {
       {showResults ? (
         <ScrollView contentContainerClassName="gap-3 px-5 pb-10 pt-4">
           {matches.length ? (
-            matches.map(({ recipe, missing }) => (
+            matches.map(({ recipe, missing, usesUrgent }) => (
               <RecipeCard
                 key={recipe.id}
                 recipe={recipe}
-                note={
+                note={[
+                  usesUrgent
+                    ? t('fridge.usesUp', {
+                        items: recipe.ingredients
+                          .map((item) => item.id)
+                          .filter(
+                            (id, index, all) => urgent.includes(id) && all.indexOf(id) === index,
+                          )
+                          .map(ingredientName)
+                          .join(', '),
+                      })
+                    : null,
                   missing.length
                     ? t('fridge.missing', { items: missing.map(ingredientName).join(', ') })
-                    : `✅ ${t('fridge.readyToCook')}`
-                }
+                    : `✅ ${t('fridge.readyToCook')}`,
+                ]
+                  .filter(Boolean)
+                  .join('\n')}
               />
             ))
           ) : (
@@ -97,6 +115,9 @@ export default function FridgeScreen() {
             contentContainerClassName="gap-5 px-5 pt-3"
           >
             <Text tone="muted">{t('fridge.subtitle')}</Text>
+            <Text variant="caption" tone="muted">
+              {t('fridge.urgentHint')}
+            </Text>
             <View className="h-12 flex-row items-center gap-2 rounded-full border border-input bg-card px-4">
               <Icon as={Search} size={18} color="muted-foreground" />
               <TextInput
@@ -119,6 +140,7 @@ export default function FridgeScreen() {
                   <View className="flex-row flex-wrap gap-2">
                     {items.map((item) => {
                       const selected = fridge.includes(item.id)
+                      const soon = urgent.includes(item.id)
                       return (
                         <Pressable
                           key={item.id}
@@ -127,6 +149,10 @@ export default function FridgeScreen() {
                           onPress={() => {
                             void Haptics.selectionAsync()
                             toggleFridge(item.id)
+                          }}
+                          onLongPress={() => {
+                            void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium)
+                            toggleUrgent(item.id)
                           }}
                           className={cn(
                             'rounded-full border px-4 py-2 active:scale-95',
@@ -137,7 +163,7 @@ export default function FridgeScreen() {
                             variant="label"
                             className={selected ? 'text-primary-foreground' : 'text-foreground'}
                           >
-                            {selected ? '✓ ' : ''}
+                            {soon ? '⏰ ' : selected ? '✓ ' : ''}
                             {ingredientName(item.id)}
                           </Text>
                         </Pressable>

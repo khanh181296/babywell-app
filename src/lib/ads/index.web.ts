@@ -5,3 +5,4 @@ export const maybeShowInterstitial = async () => {}
 export const privacyOptionsRequired = async () => false
 export const showPrivacyOptions = async () => {}
 export const AdBanner = () => null
+export const setAdsEnabled = (_enabled: boolean) => {}

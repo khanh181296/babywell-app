@@ -1,3 +1,4 @@
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { render } from '@testing-library/react-native'
 import { SafeAreaProvider } from 'react-native-safe-area-context'
 
@@ -12,10 +13,13 @@ const metrics = {
 /** Render a screen with safe area and toast/dialog hosts, in English */
 export async function renderScreen(ui: React.ReactElement) {
   await i18n.changeLanguage('en')
+  const queryClient = new QueryClient({ defaultOptions: { queries: { retry: false } } })
   return render(
-    <SafeAreaProvider initialMetrics={metrics}>
-      {ui}
-      <FeedbackHosts />
-    </SafeAreaProvider>,
+    <QueryClientProvider client={queryClient}>
+      <SafeAreaProvider initialMetrics={metrics}>
+        {ui}
+        <FeedbackHosts />
+      </SafeAreaProvider>
+    </QueryClientProvider>,
   )
 }

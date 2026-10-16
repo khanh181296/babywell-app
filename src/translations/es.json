@@ -17,8 +17,18 @@
     "servings_one": "{{count}} porción",
     "servings_other": "{{count}} porciones"
   },
-  "tabs": { "today": "Hoy", "explore": "Explorar", "saved": "Guardados", "settings": "Ajustes" },
-  "meals": { "breakfast": "Desayuno", "lunch": "Almuerzo", "dinner": "Cena" },
+  "tabs": {
+    "today": "Hoy",
+    "explore": "Explorar",
+    "saved": "Guardados",
+    "settings": "Ajustes",
+    "plan": "Menú"
+  },
+  "meals": {
+    "breakfast": "Desayuno",
+    "lunch": "Almuerzo",
+    "dinner": "Cena"
+  },
   "cuisines": {
     "all": "Todas",
     "vietnamese": "Vietnamita",
@@ -36,7 +46,11 @@
     "salad": "Ensalada",
     "snack": "Snack"
   },
-  "difficulty": { "1": "Fácil", "2": "Media", "3": "Difícil" },
+  "difficulty": {
+    "1": "Fácil",
+    "2": "Media",
+    "3": "Difícil"
+  },
   "units": {
     "g": "g",
     "ml": "ml",
@@ -49,7 +63,10 @@
     "slice": "rodajas",
     "cup": "tazas",
     "pinch": "pizca",
-    "toTaste": "al gusto"
+    "toTaste": "al gusto",
+    "oz": "oz",
+    "lb": "lb",
+    "flOz": "fl oz"
   },
   "today": {
     "greeting": {
@@ -78,7 +95,18 @@
     "fridgeSubtitle": "Elige lo que tienes y te buscamos platos",
     "shoppingTitle": "Lista de la compra",
     "shoppingSubtitle_one": "{{count}} artículo por comprar",
-    "shoppingSubtitle_other": "{{count}} artículos por comprar"
+    "shoppingSubtitle_other": "{{count}} artículos por comprar",
+    "lazy": "Modo perezoso",
+    "weather": {
+      "cold": "{{temp}}° fuera, primero platos calientes",
+      "hot": "{{temp}}° fuera, primero platos ligeros",
+      "mild": "{{temp}}° fuera, cualquier cosa va bien"
+    },
+    "whoIsEating": "¿Quién come hoy?",
+    "me": "Yo",
+    "occasionCta": "Ver platos",
+    "planTitle": "Menú semanal",
+    "planSubtitle": "Desayuno, almuerzo y cena para 7 días"
   },
   "recipe": {
     "ingredients": "Ingredientes",
@@ -92,7 +120,15 @@
     "favoriteAdded": "Guardado en favoritos",
     "favoriteRemoved": "Eliminado de favoritos",
     "notFound": "No se encontró esta receta.",
-    "translationNote": "Los pasos se muestran en inglés hasta que se traduzcan a este idioma."
+    "translationNote": "Los pasos se muestran en inglés hasta que se traduzcan a este idioma.",
+    "kcal": "≈ {{count}} kcal por porción",
+    "share": "Compartir",
+    "shareMessage": "{{name}} 🍽️ ¿Qué comemos hoy? Encontrado con MealSpin",
+    "edit": "Editar",
+    "delete": "Eliminar plato",
+    "deleteConfirm": "¿Eliminar este plato?",
+    "myDish": "Mi plato",
+    "readAloud": "Leer en voz alta"
   },
   "cook": {
     "step": "Paso {{current}} de {{total}}",
@@ -106,7 +142,9 @@
     "doneTitle": "¡Buen provecho! 🎉",
     "doneMessage": "Cocinaste {{name}}. Se guardó en tu historial.",
     "exit": "¿Salir del modo cocina?",
-    "exitMessage": "No se guardará tu progreso en esta receta."
+    "exitMessage": "No se guardará tu progreso en esta receta.",
+    "readAloud": "Leer en voz alta",
+    "stopReading": "Detener"
   },
   "fridge": {
     "title": "¿Qué hay en mi nevera?",
@@ -127,7 +165,9 @@
     "missing": "Falta: {{items}}",
     "resultsTitle": "Platos que puedes preparar",
     "noResults": "Aún no hay coincidencias. Añade algunos ingredientes más.",
-    "pickPrompt": "Elige al menos un ingrediente para ver platos"
+    "pickPrompt": "Elige al menos un ingrediente para ver platos",
+    "urgentHint": "Mantén pulsado un ingrediente para marcarlo ⏰ usar pronto. Los platos que lo usan salen primero.",
+    "usesUp": "⏰ Aprovecha: {{items}}"
   },
   "explore": {
     "title": "Explorar",
@@ -141,7 +181,22 @@
     "favorites": "Favoritos",
     "history": "Cocinado recientemente",
     "emptyFavorites": "Toca el corazón en una receta para guardarla aquí",
-    "emptyHistory": "Los platos que cocines aparecerán aquí"
+    "emptyHistory": "Los platos que cocines aparecerán aquí",
+    "streak_one": "🔥 Racha de {{count}} día cocinando",
+    "streak_other": "🔥 Racha de {{count}} días cocinando",
+    "streakNone": "Cocina algo hoy para empezar una racha",
+    "badgesTitle": "Insignias",
+    "badges": {
+      "firstDish": "Primer plato",
+      "streak3": "3 días seguidos",
+      "streak7": "7 días seguidos",
+      "dishes10": "10 platos",
+      "days30": "30 días cocinando",
+      "worldTour": "Las 6 cocinas"
+    },
+    "badgeEarned": "Nueva insignia: {{name}} {{emoji}}",
+    "myDishes": "Mis platos",
+    "addDish": "Añadir mi plato"
   },
   "shopping": {
     "title": "Lista de la compra",
@@ -155,12 +210,26 @@
     "language": "Idioma",
     "version": "Versión",
     "environment": "Entorno",
-    "colorScheme": { "system": "Sistema", "light": "Claro", "dark": "Oscuro" },
+    "colorScheme": {
+      "system": "Sistema",
+      "light": "Claro",
+      "dark": "Oscuro"
+    },
     "reminders": "Recordatorios de comidas",
     "remindersHint": "Un aviso suave a las 10:30 y a las 16:30",
     "remindersDenied": "Las notificaciones están desactivadas. Actívalas en los ajustes del teléfono.",
     "privacy": "Privacidad de anuncios",
-    "disclaimer": "Las recetas son una guía para cocinar en casa. Revisa los alérgenos y cocina bien la carne y los huevos."
+    "disclaimer": "Las recetas son una guía para cocinar en casa. Revisa los alérgenos y cocina bien la carne y los huevos.",
+    "food": "Preferencias de comida",
+    "diet": "Mi dieta",
+    "household": "Familia",
+    "units": "Unidades",
+    "unitsMetric": "Métrico (g, ml)",
+    "unitsUs": "EE. UU. (oz, tazas)",
+    "weather": "Ideas según el tiempo",
+    "weatherHint": "Usa tu ubicación aproximada",
+    "weatherDenied": "La ubicación está desactivada. Actívala en los ajustes del teléfono.",
+    "premium": "MealSpin Plus"
   },
   "reminders": {
     "lunchTitle": "¿Qué comemos hoy? 🍜",
@@ -168,7 +237,9 @@
     "dinnerTitle": "¿Qué cenamos? 🍲",
     "dinnerBody": "¿No sabes qué cocinar? Deja que la ruleta elija."
   },
-  "validation": { "required": "Este campo es obligatorio" },
+  "validation": {
+    "required": "Este campo es obligatorio"
+  },
   "errors": {
     "network": "Sin conexión a internet. Revisa tu red.",
     "timeout": "La solicitud tardó demasiado. Inténtalo de nuevo.",
@@ -189,5 +260,98 @@
     "message": "Se descargó una nueva versión. ¿Reiniciar para usarla?",
     "restart": "Reiniciar",
     "later": "Más tarde"
+  },
+  "occasions": {
+    "lunarNewYear": {
+      "title": "Festín de Año Nuevo Lunar",
+      "subtitle": "Platos para la mesa familiar"
+    },
+    "ramadan": {
+      "title": "Ideas para el iftar de Ramadán",
+      "subtitle": "Platos aptos halal, sin cerdo ni alcohol"
+    },
+    "valentine": {
+      "title": "Cena de San Valentín",
+      "subtitle": "Cocinen algo especial juntos"
+    },
+    "christmas": {
+      "title": "Mesa de Navidad",
+      "subtitle": "Platos acogedores para las fiestas"
+    }
+  },
+  "plan": {
+    "title": "Menú semanal",
+    "subtitle": "Planificamos desayuno, almuerzo y cena para 7 días según tu dieta y tu familia.",
+    "generate": "Planificar mi semana",
+    "regenerate": "Nuevo plan",
+    "addAll": "Añadir los ingredientes de la semana a la lista",
+    "today": "Hoy",
+    "swap": "Cambiar este plato",
+    "empty": "Aún no hay menú"
+  },
+  "newRecipe": {
+    "title": "Añadir mi plato",
+    "editTitle": "Editar mi plato",
+    "name": "Nombre del plato",
+    "namePlaceholder": "El arroz frito de la abuela",
+    "emoji": "Icono",
+    "cuisine": "Cocina",
+    "meals": "Ideal para",
+    "minutes": "Minutos",
+    "ingredients": "Ingredientes",
+    "ingredientsHint": "Uno por línea, p. ej. 2 huevos",
+    "steps": "Pasos",
+    "stepsHint": "Un paso por línea",
+    "vegetarian": "Vegetariano",
+    "spicy": "Picante",
+    "save": "Guardar plato",
+    "nameRequired": "Ponle nombre a tu plato",
+    "mealRequired": "Elige al menos una comida"
+  },
+  "diet": {
+    "title": "No como",
+    "hint": "La ruleta, el menú semanal y la nevera los omiten. Las salsas cuentan (la salsa de pescado es marisco, la soja tiene gluten).",
+    "tags": {
+      "pork": "Cerdo",
+      "beef": "Ternera",
+      "poultry": "Pollo y aves",
+      "seafood": "Pescado y marisco",
+      "egg": "Huevos",
+      "dairy": "Lácteos",
+      "peanut": "Cacahuetes",
+      "gluten": "Gluten",
+      "alcohol": "Alcohol (vino, mirin)"
+    },
+    "noSpicy": "Comida picante",
+    "halal": "Halal: marca cerdo y alcohol"
+  },
+  "household": {
+    "title": "Familia",
+    "hint": "Añade a las personas para las que cocinas. En Hoy, elige quién come y la ruleta omite lo que no pueden comer.",
+    "add": "Añadir miembro",
+    "name": "Nombre",
+    "avoid": "No come",
+    "noSpicy": "Sin picante",
+    "delete": "Quitar",
+    "deleteConfirm": "¿Quitar a {{name}}?",
+    "empty": "Aún no hay miembros"
+  },
+  "premium": {
+    "title": "MealSpin Plus",
+    "subtitle": "Apoya una pequeña app independiente y cocina sin interrupciones.",
+    "benefits": {
+      "noAds": "Sin anuncios",
+      "unlimitedSpins": "Giros ilimitados",
+      "support": "Apoya nuevas recetas e idiomas"
+    },
+    "buy": "Obtener Plus",
+    "restore": "Restaurar compra",
+    "comingSoon": "Plus estará disponible cuando la app llegue a la tienda. ¡Gracias por tu paciencia!",
+    "active": "Eres miembro Plus 💛",
+    "unlimited": "Giros ilimitados con Plus"
+  },
+  "widget": {
+    "title": "Idea de hoy",
+    "tap": "Toca para girar"
   }
 }

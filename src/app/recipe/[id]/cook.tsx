@@ -1,7 +1,17 @@
 import { useKeepAwake } from 'expo-keep-awake'
 import { router, useLocalSearchParams } from 'expo-router'
-import { ChevronLeft, ChevronRight, Pause, Play, RotateCcw, X } from 'lucide-react-native'
-import { useState } from 'react'
+import * as Speech from 'expo-speech'
+import {
+  ChevronLeft,
+  ChevronRight,
+  Pause,
+  Play,
+  RotateCcw,
+  Volume2,
+  VolumeX,
+  X,
+} from 'lucide-react-native'
+import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Pressable, ScrollView, View } from 'react-native'
 import Animated, { FadeIn, SlideInRight, ZoomIn } from 'react-native-reanimated'
@@ -10,11 +20,25 @@ import { SafeAreaView } from 'react-native-safe-area-context'
 import { dialog, toast } from '@/components/feedback'
 import { Button, Icon, Text } from '@/components/ui'
 import { formatClock, useCountdown } from '@/features/cook'
-import { useKitchenStore } from '@/features/kitchen'
+import { computeBadges, currentStreak, useKitchenStore } from '@/features/kitchen'
 import { EmojiText, getRecipe, useRecipeText } from '@/features/recipes'
 import { maybeShowInterstitial } from '@/lib/ads'
 import { analytics } from '@/lib/analytics'
 import { entering } from '@/lib/utils'
+
+const SPEECH_LOCALE = {
+  en: 'en-US',
+  vi: 'vi-VN',
+  es: 'es-ES',
+  ko: 'ko-KR',
+  ja: 'ja-JP',
+  zh: 'zh-CN',
+} as const
+
+function badgesNow() {
+  const { history, cookDays } = useKitchenStore.getState()
+  return computeBadges(history, cookDays, currentStreak(cookDays))
+}
 
 export default function CookScreen() {
   useKeepAwake()
@@ -24,6 +48,14 @@ export default function CookScreen() {
   const { text } = useRecipeText()
   const [index, setIndex] = useState(0)
   const [done, setDone] = useState(false)
+  const [speaking, setSpeaking] = useState(false)
+  const { language } = useRecipeText()
+
+  // Stop reading when the step changes or the screen closes (onStopped resets the state)
+  useEffect(() => {
+    void Speech.stop()
+  }, [index])
+  useEffect(() => () => void Speech.stop(), [])
 
   if (!recipe) return null
   const steps = recipe.steps
@@ -40,8 +72,34 @@ export default function CookScreen() {
     if (confirmed) router.back()
   }
 
+  const readAloud = () => {
+    if (speaking) {
+      void Speech.stop()
+      setSpeaking(false)
+      return
+    }
+    // Speak in the language the step is actually written in
+    const spoken = step.text[language] ? language : 'en'
+    setSpeaking(true)
+    Speech.speak(text(step.text), {
+      language: SPEECH_LOCALE[spoken],
+      rate: 0.95,
+      onDone: () => setSpeaking(false),
+      onStopped: () => setSpeaking(false),
+    })
+  }
+
   const finish = () => {
+    const before = badgesNow()
     useKitchenStore.getState().markCooked(recipe.id)
+    const fresh = badgesNow().filter(
+      (badge) => badge.earned && !before.find((item) => item.id === badge.id)?.earned,
+    )
+    for (const badge of fresh) {
+      toast.success(
+        t('saved.badgeEarned', { name: t(`saved.badges.${badge.id}`), emoji: badge.emoji }),
+      )
+    }
     analytics.track({ name: 'cook_finished', recipe: recipe.id })
     setDone(true)
   }
@@ -93,6 +151,15 @@ export default function CookScreen() {
             />
           </View>
         </View>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={speaking ? t('cook.stopReading') : t('cook.readAloud')}
+          onPress={readAloud}
+          className="size-11 items-center justify-center rounded-full bg-secondary active:scale-90"
+          testID="read-aloud"
+        >
+          <Icon as={speaking ? VolumeX : Volume2} size={22} color="secondary-foreground" />
+        </Pressable>
       </View>
 
       <ScrollView contentContainerClassName="grow justify-center gap-8 px-6 py-8">

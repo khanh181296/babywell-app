@@ -59,4 +59,8 @@ export type Recipe = {
   servings: number
   ingredients: RecipeIngredient[]
   steps: Step[]
+  /** Free-text ingredient lines for dishes the user created */
+  customIngredients?: string[]
+  /** Created by the user on this device */
+  custom?: boolean
 }

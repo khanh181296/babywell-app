@@ -3,7 +3,8 @@ import { useTranslation } from 'react-i18next'
 
 import { useLanguage } from '@/lib/i18n'
 
-import { formatAmount, getIngredient, localize, scaleAmount } from './catalog'
+import { convertUnit, formatAmount, getIngredient, localize, scaleAmount } from './catalog'
+import { useDisplayPrefs } from './custom-store'
 import type { Localized, RecipeIngredient } from './types'
 
 /** Localize recipe text and format amounts in the current language */
@@ -31,14 +32,16 @@ export function useRecipeText() {
     [language],
   )
 
+  const unitSystem = useDisplayPrefs((state) => state.unitSystem)
+
   const amount = useCallback(
     (item: Pick<RecipeIngredient, 'amount' | 'unit'>, from = 1, to = 1) => {
-      const scaled = scaleAmount(item.amount, from, to)
-      const unit = t(`units.${item.unit}`)
-      if (scaled == null) return unit
-      return [formatAmount(scaled), unit].filter(Boolean).join(' ')
+      const converted = convertUnit(scaleAmount(item.amount, from, to), item.unit, unitSystem)
+      const unit = t(`units.${converted.unit}`)
+      if (converted.amount == null) return unit
+      return [formatAmount(converted.amount), unit].filter(Boolean).join(' ')
     },
-    [t],
+    [t, unitSystem],
   )
 
   return { language, text, duration, ingredientName, amount }

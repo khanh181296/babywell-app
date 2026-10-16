@@ -78,6 +78,7 @@ jest.mock('@/lib/ads', () => ({
   maybeShowInterstitial: jest.fn(async () => {}),
   privacyOptionsRequired: jest.fn(async () => false),
   showPrivacyOptions: jest.fn(async () => {}),
+  setAdsEnabled: jest.fn(),
 }))
 jest.mock('@/lib/reminders', () => ({
   enableMealReminders: jest.fn(async () => true),

@@ -1,13 +1,17 @@
 import {
+  convertUnit,
+  estimateCalories,
   filterRecipes,
   formatAmount,
   getRecipe,
+  isLazy,
   matchFridge,
   mealForHour,
   pickRecipe,
+  recipeTags,
   scaleAmount,
 } from './catalog'
-import { INGREDIENTS, RECIPES } from './data'
+import { INGREDIENTS, NUTRITION, RECIPES } from './data'
 
 describe('recipe data', () => {
   it('has unique ids', () => {
@@ -115,5 +119,69 @@ describe('amounts', () => {
     expect(formatAmount(0.25)).toBe('¼')
     expect(formatAmount(1.5)).toBe('1½')
     expect(formatAmount(3)).toBe('3')
+  })
+})
+
+describe('diet and lazy filters', () => {
+  it('derives tags from ingredients including sauces', () => {
+    const tags = recipeTags(getRecipe('pho-bo')!)
+    expect(tags.has('beef')).toBe(true)
+    expect(tags.has('seafood')).toBe(true) // fish sauce
+    expect(recipeTags(getRecipe('tomato-egg')!).has('pork')).toBe(false)
+  })
+
+  it('excludes dishes with an excluded tag', () => {
+    const noPork = filterRecipes({ exclude: ['pork'] })
+    expect(noPork.some((recipe) => recipeTags(recipe).has('pork'))).toBe(false)
+    expect(noPork.length).toBeGreaterThan(0)
+  })
+
+  it('lazy dishes are quick with few main ingredients', () => {
+    const lazy = filterRecipes({ lazy: true })
+    expect(lazy.map((recipe) => recipe.id)).toContain('tomato-egg')
+    for (const recipe of lazy) {
+      expect(recipe.minutes).toBeLessThanOrEqual(15)
+      expect(isLazy(recipe)).toBe(true)
+    }
+  })
+
+  it('can hide spicy dishes', () => {
+    expect(filterRecipes({ noSpicy: true }).some((recipe) => recipe.spicy)).toBe(false)
+  })
+})
+
+describe('estimateCalories', () => {
+  it('gives plausible per-serving numbers', () => {
+    for (const recipe of RECIPES) {
+      const kcal = estimateCalories(recipe)!
+      expect(kcal).toBeGreaterThan(50)
+      expect(kcal).toBeLessThan(2000)
+    }
+  })
+
+  it('counts every ingredient in the nutrition table', () => {
+    const missing = Object.keys(INGREDIENTS).filter((id) => !NUTRITION[id])
+    expect(missing).toEqual([])
+  })
+})
+
+describe('convertUnit', () => {
+  it('keeps metric as is', () => {
+    expect(convertUnit(500, 'g', 'metric')).toEqual({ amount: 500, unit: 'g' })
+  })
+
+  it('converts to US units', () => {
+    expect(convertUnit(225, 'g', 'us')).toEqual({ amount: 8, unit: 'oz' })
+    expect(convertUnit(900, 'g', 'us')).toEqual({ amount: 2, unit: 'lb' })
+    expect(convertUnit(240, 'ml', 'us')).toEqual({ amount: 1, unit: 'cup' })
+    expect(convertUnit(30, 'ml', 'us')).toEqual({ amount: 2, unit: 'tbsp' })
+    expect(convertUnit(2, 'tbsp', 'us')).toEqual({ amount: 2, unit: 'tbsp' })
+  })
+})
+
+describe('matchFridge urgent ingredients', () => {
+  it('puts dishes that use ingredients about to spoil first', () => {
+    const results = matchFridge(['egg', 'tomato', 'spinach'], RECIPES, ['spinach'])
+    expect(results[0]?.usesUrgent).toBeGreaterThan(0)
   })
 })

@@ -1,5 +1,5 @@
 import { Tabs } from 'expo-router'
-import { Compass, Heart, Settings, Sparkles } from 'lucide-react-native'
+import { CalendarDays, Compass, Heart, Settings, Sparkles } from 'lucide-react-native'
 import { useTranslation } from 'react-i18next'
 
 import { useThemeColors } from '@/lib/theme'
@@ -29,6 +29,14 @@ export default function AppLayout() {
           title: t('tabs.today'),
           tabBarButtonTestID: 'tab-today',
           tabBarIcon: ({ color, size }) => <Sparkles color={color} size={size} />,
+        }}
+      />
+      <Tabs.Screen
+        name="plan"
+        options={{
+          title: t('tabs.plan'),
+          tabBarButtonTestID: 'tab-plan',
+          tabBarIcon: ({ color, size }) => <CalendarDays color={color} size={size} />,
         }}
       />
       <Tabs.Screen

@@ -21,7 +21,8 @@
     "today": "Today",
     "explore": "Explore",
     "saved": "Saved",
-    "settings": "Settings"
+    "settings": "Settings",
+    "plan": "Menu"
   },
   "meals": {
     "breakfast": "Breakfast",
@@ -62,7 +63,10 @@
     "slice": "slices",
     "cup": "cups",
     "pinch": "pinch",
-    "toTaste": "to taste"
+    "toTaste": "to taste",
+    "oz": "oz",
+    "lb": "lb",
+    "flOz": "fl oz"
   },
   "today": {
     "greeting": {
@@ -91,7 +95,18 @@
     "fridgeSubtitle": "Pick what you have, we'll find dishes",
     "shoppingTitle": "Shopping list",
     "shoppingSubtitle_one": "{{count}} item to buy",
-    "shoppingSubtitle_other": "{{count}} items to buy"
+    "shoppingSubtitle_other": "{{count}} items to buy",
+    "lazy": "Lazy mode",
+    "weather": {
+      "cold": "{{temp}}° outside, warming dishes first",
+      "hot": "{{temp}}° outside, light dishes first",
+      "mild": "{{temp}}° outside, enjoy anything"
+    },
+    "whoIsEating": "Who's eating?",
+    "me": "Me",
+    "occasionCta": "See dishes",
+    "planTitle": "Weekly menu",
+    "planSubtitle": "Breakfast, lunch and dinner for 7 days"
   },
   "recipe": {
     "ingredients": "Ingredients",
@@ -105,7 +120,15 @@
     "favoriteAdded": "Saved to favorites",
     "favoriteRemoved": "Removed from favorites",
     "notFound": "This recipe could not be found.",
-    "translationNote": "Steps are shown in English until this language is translated."
+    "translationNote": "Steps are shown in English until this language is translated.",
+    "kcal": "≈ {{count}} kcal per serving",
+    "share": "Share",
+    "shareMessage": "{{name}} 🍽️ What should we eat today? Found with MealSpin",
+    "edit": "Edit",
+    "delete": "Delete dish",
+    "deleteConfirm": "Delete this dish?",
+    "myDish": "My dish",
+    "readAloud": "Read aloud"
   },
   "cook": {
     "step": "Step {{current}} of {{total}}",
@@ -119,7 +142,9 @@
     "doneTitle": "Enjoy your meal! 🎉",
     "doneMessage": "You cooked {{name}}. It's saved in your history.",
     "exit": "Exit cooking mode?",
-    "exitMessage": "Your progress on this recipe will not be saved."
+    "exitMessage": "Your progress on this recipe will not be saved.",
+    "readAloud": "Read aloud",
+    "stopReading": "Stop"
   },
   "fridge": {
     "title": "What's in my fridge?",
@@ -140,7 +165,9 @@
     "missing": "Missing: {{items}}",
     "resultsTitle": "Dishes you can make",
     "noResults": "No match yet. Add a few more ingredients.",
-    "pickPrompt": "Pick at least one ingredient to see dishes"
+    "pickPrompt": "Pick at least one ingredient to see dishes",
+    "urgentHint": "Long-press an ingredient to mark it ⏰ use soon. Dishes that use it come first.",
+    "usesUp": "⏰ Uses up: {{items}}"
   },
   "explore": {
     "title": "Explore",
@@ -154,7 +181,22 @@
     "favorites": "Favorites",
     "history": "Cooked recently",
     "emptyFavorites": "Tap the heart on a recipe to keep it here",
-    "emptyHistory": "Dishes you cook will show up here"
+    "emptyHistory": "Dishes you cook will show up here",
+    "streak_one": "🔥 {{count}}-day cooking streak",
+    "streak_other": "🔥 {{count}}-day cooking streak",
+    "streakNone": "Cook something today to start a streak",
+    "badgesTitle": "Badges",
+    "badges": {
+      "firstDish": "First dish",
+      "streak3": "3 days in a row",
+      "streak7": "7 days in a row",
+      "dishes10": "10 dishes",
+      "days30": "30 cooking days",
+      "worldTour": "All 6 cuisines"
+    },
+    "badgeEarned": "New badge: {{name}} {{emoji}}",
+    "myDishes": "My dishes",
+    "addDish": "Add my dish"
   },
   "shopping": {
     "title": "Shopping list",
@@ -177,7 +219,17 @@
     "remindersHint": "A gentle nudge at 10:30 and 16:30",
     "remindersDenied": "Notifications are off. Turn them on in your phone settings.",
     "privacy": "Ad privacy choices",
-    "disclaimer": "Recipes are for home cooking guidance. Check allergens and cook meat and eggs thoroughly."
+    "disclaimer": "Recipes are for home cooking guidance. Check allergens and cook meat and eggs thoroughly.",
+    "food": "Food preferences",
+    "diet": "My diet",
+    "household": "Family",
+    "units": "Units",
+    "unitsMetric": "Metric (g, ml)",
+    "unitsUs": "US (oz, cups)",
+    "weather": "Weather-based ideas",
+    "weatherHint": "Uses your approximate location",
+    "weatherDenied": "Location is off. Turn it on in your phone settings.",
+    "premium": "MealSpin Plus"
   },
   "reminders": {
     "lunchTitle": "What's for lunch? 🍜",
@@ -208,5 +260,98 @@
     "message": "A new version has been downloaded. Restart to use it?",
     "restart": "Restart",
     "later": "Later"
+  },
+  "occasions": {
+    "lunarNewYear": {
+      "title": "Lunar New Year feast",
+      "subtitle": "Dishes for the family table"
+    },
+    "ramadan": {
+      "title": "Ramadan iftar ideas",
+      "subtitle": "Halal-friendly dishes, no pork or alcohol"
+    },
+    "valentine": {
+      "title": "Valentine's dinner",
+      "subtitle": "Cook something special together"
+    },
+    "christmas": {
+      "title": "Christmas table",
+      "subtitle": "Cozy dishes for the holidays"
+    }
+  },
+  "plan": {
+    "title": "Weekly menu",
+    "subtitle": "We plan breakfast, lunch and dinner for 7 days, following your diet and family.",
+    "generate": "Plan my week",
+    "regenerate": "New plan",
+    "addAll": "Add the week's ingredients to the shopping list",
+    "today": "Today",
+    "swap": "Swap this dish",
+    "empty": "No menu yet"
+  },
+  "newRecipe": {
+    "title": "Add my dish",
+    "editTitle": "Edit my dish",
+    "name": "Dish name",
+    "namePlaceholder": "Grandma's fried rice",
+    "emoji": "Icon",
+    "cuisine": "Cuisine",
+    "meals": "Good for",
+    "minutes": "Minutes",
+    "ingredients": "Ingredients",
+    "ingredientsHint": "One per line, e.g. 2 eggs",
+    "steps": "Steps",
+    "stepsHint": "One step per line",
+    "vegetarian": "Vegetarian",
+    "spicy": "Spicy",
+    "save": "Save dish",
+    "nameRequired": "Please name your dish",
+    "mealRequired": "Pick at least one meal"
+  },
+  "diet": {
+    "title": "I don't eat",
+    "hint": "The wheel, weekly menu and fridge skip these. Sauces count too (fish sauce is seafood, soy sauce has gluten).",
+    "tags": {
+      "pork": "Pork",
+      "beef": "Beef",
+      "poultry": "Chicken & poultry",
+      "seafood": "Fish & seafood",
+      "egg": "Eggs",
+      "dairy": "Dairy",
+      "peanut": "Peanuts",
+      "gluten": "Gluten",
+      "alcohol": "Alcohol (wine, mirin)"
+    },
+    "noSpicy": "Spicy food",
+    "halal": "Halal: turn off pork and alcohol"
+  },
+  "household": {
+    "title": "Family",
+    "hint": "Add the people you cook for. On Today, pick who's eating and the wheel skips what they can't eat.",
+    "add": "Add member",
+    "name": "Name",
+    "avoid": "Doesn't eat",
+    "noSpicy": "No spicy food",
+    "delete": "Remove",
+    "deleteConfirm": "Remove {{name}}?",
+    "empty": "No family members yet"
+  },
+  "premium": {
+    "title": "MealSpin Plus",
+    "subtitle": "Support a small indie app and cook without interruptions.",
+    "benefits": {
+      "noAds": "No ads, ever",
+      "unlimitedSpins": "Unlimited spins",
+      "support": "Support new recipes and languages"
+    },
+    "buy": "Get Plus",
+    "restore": "Restore purchase",
+    "comingSoon": "Plus opens once the app is on the store. Thanks for your patience!",
+    "active": "You're a Plus member 💛",
+    "unlimited": "Unlimited spins with Plus"
+  },
+  "widget": {
+    "title": "Today's idea",
+    "tap": "Tap to spin"
   }
 }

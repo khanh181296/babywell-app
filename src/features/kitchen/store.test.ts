@@ -1,11 +1,19 @@
-import { FREE_SPINS_PER_DAY, spinsLeft, useKitchenStore } from './store'
+import { localDateKey } from '@/lib/utils'
+
+import {
+  activeExclusions,
+  currentStreak,
+  FREE_SPINS_PER_DAY,
+  spinsLeft,
+  useKitchenStore,
+} from './store'
 
 const reset = () =>
   useKitchenStore.setState({
     favorites: [],
     history: [],
     shopping: [],
-    spins: { day: new Date().toISOString().slice(0, 10), used: 0, bonus: 0 },
+    spins: { day: localDateKey(), used: 0, bonus: 0 },
   })
 
 describe('kitchen store', () => {
@@ -46,5 +54,28 @@ describe('kitchen store', () => {
   it('resets spins on a new day', () => {
     useKitchenStore.setState({ spins: { day: '2000-01-01', used: 99, bonus: 0 } })
     expect(spinsLeft(useKitchenStore.getState().spins)).toBe(FREE_SPINS_PER_DAY)
+  })
+})
+
+describe('streaks and exclusions', () => {
+  it('counts consecutive cooking days ending today or yesterday', () => {
+    const now = new Date('2026-10-17T12:00:00Z')
+    expect(currentStreak(['2026-10-15', '2026-10-16', '2026-10-17'], now)).toBe(3)
+    expect(currentStreak(['2026-10-15', '2026-10-16'], now)).toBe(2)
+    expect(currentStreak(['2026-10-14'], now)).toBe(0)
+  })
+
+  it('combines my exclusions with members eating today', () => {
+    const result = activeExclusions({
+      exclude: ['pork'],
+      noSpicy: false,
+      members: [
+        { id: 'a', name: 'A', emoji: '👧', avoid: ['seafood'], noSpicy: true },
+        { id: 'b', name: 'B', emoji: '👦', avoid: ['peanut'], noSpicy: false },
+      ],
+      eatingToday: ['a'],
+    })
+    expect(result.exclude.sort()).toEqual(['pork', 'seafood'])
+    expect(result.noSpicy).toBe(true)
   })
 })

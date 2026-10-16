@@ -16,8 +16,18 @@
     "hoursMinutes": "{{hours}} 小时 {{minutes}} 分钟",
     "servings_other": "{{count}} 人份"
   },
-  "tabs": { "today": "今天", "explore": "发现", "saved": "收藏", "settings": "设置" },
-  "meals": { "breakfast": "早餐", "lunch": "午餐", "dinner": "晚餐" },
+  "tabs": {
+    "today": "今天",
+    "explore": "发现",
+    "saved": "收藏",
+    "settings": "设置",
+    "plan": "菜单"
+  },
+  "meals": {
+    "breakfast": "早餐",
+    "lunch": "午餐",
+    "dinner": "晚餐"
+  },
   "cuisines": {
     "all": "全部",
     "vietnamese": "越南菜",
@@ -35,7 +45,11 @@
     "salad": "沙拉",
     "snack": "小吃"
   },
-  "difficulty": { "1": "简单", "2": "中等", "3": "有挑战" },
+  "difficulty": {
+    "1": "简单",
+    "2": "中等",
+    "3": "有挑战"
+  },
   "units": {
     "g": "克",
     "ml": "毫升",
@@ -48,10 +62,17 @@
     "slice": "片",
     "cup": "杯",
     "pinch": "撮",
-    "toTaste": "适量"
+    "toTaste": "适量",
+    "oz": "盎司",
+    "lb": "磅",
+    "flOz": "液盎司"
   },
   "today": {
-    "greeting": { "morning": "早上好", "afternoon": "下午好", "evening": "晚上好" },
+    "greeting": {
+      "morning": "早上好",
+      "afternoon": "下午好",
+      "evening": "晚上好"
+    },
     "question": {
       "breakfast": "早餐吃什么？",
       "lunch": "午饭吃什么？",
@@ -71,7 +92,18 @@
     "fridgeTitle": "冰箱里有什么？",
     "fridgeSubtitle": "选出现有食材，帮你找菜",
     "shoppingTitle": "购物清单",
-    "shoppingSubtitle_other": "要买 {{count}} 样"
+    "shoppingSubtitle_other": "要买 {{count}} 样",
+    "lazy": "懒人模式",
+    "weather": {
+      "cold": "外面 {{temp}}°，优先暖身的菜",
+      "hot": "外面 {{temp}}°，优先清爽的菜",
+      "mild": "外面 {{temp}}°，吃什么都合适"
+    },
+    "whoIsEating": "今天谁吃饭？",
+    "me": "我",
+    "occasionCta": "看看菜品",
+    "planTitle": "一周菜单",
+    "planSubtitle": "7 天的早餐、午餐和晚餐"
   },
   "recipe": {
     "ingredients": "食材",
@@ -84,7 +116,15 @@
     "favoriteAdded": "已收藏",
     "favoriteRemoved": "已取消收藏",
     "notFound": "找不到这道菜。",
-    "translationNote": "在翻译完成前，做法会以英文显示。"
+    "translationNote": "在翻译完成前，做法会以英文显示。",
+    "kcal": "每份约 {{count}} 千卡",
+    "share": "分享",
+    "shareMessage": "{{name}} 🍽️ 今天吃什么？用 MealSpin 找到的",
+    "edit": "编辑",
+    "delete": "删除菜品",
+    "deleteConfirm": "删除这道菜？",
+    "myDish": "我的菜",
+    "readAloud": "朗读"
   },
   "cook": {
     "step": "第 {{current}} 步，共 {{total}} 步",
@@ -98,7 +138,9 @@
     "doneTitle": "开饭啦！🎉",
     "doneMessage": "你做好了{{name}}，已保存到记录中。",
     "exit": "退出烹饪模式？",
-    "exitMessage": "这道菜的进度不会被保存。"
+    "exitMessage": "这道菜的进度不会被保存。",
+    "readAloud": "朗读",
+    "stopReading": "停止"
   },
   "fridge": {
     "title": "冰箱里有什么？",
@@ -118,7 +160,9 @@
     "missing": "还缺：{{items}}",
     "resultsTitle": "你可以做的菜",
     "noResults": "暂时没有合适的菜，再多选几样食材吧。",
-    "pickPrompt": "至少选择一样食材来查看菜品"
+    "pickPrompt": "至少选择一样食材来查看菜品",
+    "urgentHint": "长按食材可标记 ⏰ 尽快用掉，用到它的菜会排在前面。",
+    "usesUp": "⏰ 用掉：{{items}}"
   },
   "explore": {
     "title": "发现",
@@ -131,7 +175,21 @@
     "favorites": "我的收藏",
     "history": "最近做过",
     "emptyFavorites": "点一下菜谱上的爱心即可收藏到这里",
-    "emptyHistory": "你做过的菜会显示在这里"
+    "emptyHistory": "你做过的菜会显示在这里",
+    "streak_other": "🔥 连续做饭 {{count}} 天",
+    "streakNone": "今天做一道菜，开始连续记录",
+    "badgesTitle": "徽章",
+    "badges": {
+      "firstDish": "第一道菜",
+      "streak3": "连续 3 天",
+      "streak7": "连续 7 天",
+      "dishes10": "10 道菜",
+      "days30": "做饭 30 天",
+      "worldTour": "6 种菜系全尝遍"
+    },
+    "badgeEarned": "新徽章：{{name}} {{emoji}}",
+    "myDishes": "我的菜",
+    "addDish": "添加我的菜"
   },
   "shopping": {
     "title": "购物清单",
@@ -145,12 +203,26 @@
     "language": "语言",
     "version": "版本",
     "environment": "环境",
-    "colorScheme": { "system": "跟随系统", "light": "浅色", "dark": "深色" },
+    "colorScheme": {
+      "system": "跟随系统",
+      "light": "浅色",
+      "dark": "深色"
+    },
     "reminders": "用餐提醒",
     "remindersHint": "在 10:30 和 16:30 轻轻提醒你",
     "remindersDenied": "通知已关闭，请在手机设置中开启。",
     "privacy": "广告隐私选项",
-    "disclaimer": "菜谱仅供家庭烹饪参考。请注意过敏原，肉类和蛋类请彻底煮熟。"
+    "disclaimer": "菜谱仅供家庭烹饪参考。请注意过敏原，肉类和蛋类请彻底煮熟。",
+    "food": "饮食偏好",
+    "diet": "我的饮食",
+    "household": "家人",
+    "units": "单位",
+    "unitsMetric": "公制（克、毫升）",
+    "unitsUs": "美制（盎司、杯）",
+    "weather": "根据天气推荐",
+    "weatherHint": "使用你的大致位置",
+    "weatherDenied": "位置权限已关闭，请在手机设置中开启。",
+    "premium": "MealSpin Plus"
   },
   "reminders": {
     "lunchTitle": "午饭吃什么？🍜",
@@ -158,7 +230,9 @@
     "dinnerTitle": "晚饭吃什么？🍲",
     "dinnerBody": "不知道做什么？让转盘帮你选。"
   },
-  "validation": { "required": "此项为必填" },
+  "validation": {
+    "required": "此项为必填"
+  },
   "errors": {
     "network": "没有网络连接，请检查网络。",
     "timeout": "请求超时，请重试。",
@@ -179,5 +253,98 @@
     "message": "新版本已下载完成，是否重启以使用？",
     "restart": "重启",
     "later": "稍后"
+  },
+  "occasions": {
+    "lunarNewYear": {
+      "title": "春节年夜饭",
+      "subtitle": "全家团圆的菜"
+    },
+    "ramadan": {
+      "title": "斋月开斋饭灵感",
+      "subtitle": "清真友好，不含猪肉和酒"
+    },
+    "valentine": {
+      "title": "情人节晚餐",
+      "subtitle": "一起做一道特别的菜"
+    },
+    "christmas": {
+      "title": "圣诞餐桌",
+      "subtitle": "节日里的温暖菜肴"
+    }
+  },
+  "plan": {
+    "title": "一周菜单",
+    "subtitle": "根据你和家人的饮食习惯，安排 7 天的早餐、午餐和晚餐。",
+    "generate": "安排本周菜单",
+    "regenerate": "重新安排",
+    "addAll": "把本周食材加入购物清单",
+    "today": "今天",
+    "swap": "换一道菜",
+    "empty": "还没有菜单"
+  },
+  "newRecipe": {
+    "title": "添加我的菜",
+    "editTitle": "编辑我的菜",
+    "name": "菜名",
+    "namePlaceholder": "外婆的炒饭",
+    "emoji": "图标",
+    "cuisine": "菜系",
+    "meals": "适合",
+    "minutes": "分钟",
+    "ingredients": "食材",
+    "ingredientsHint": "每行一样，例如：鸡蛋 2 个",
+    "steps": "做法",
+    "stepsHint": "每行一个步骤",
+    "vegetarian": "素食",
+    "spicy": "辣",
+    "save": "保存菜品",
+    "nameRequired": "给你的菜起个名字吧",
+    "mealRequired": "至少选择一个餐次"
+  },
+  "diet": {
+    "title": "我不吃",
+    "hint": "转盘、一周菜单和冰箱都会跳过这些。酱料也算（鱼露属于海鲜，酱油含麸质）。",
+    "tags": {
+      "pork": "猪肉",
+      "beef": "牛肉",
+      "poultry": "鸡肉禽类",
+      "seafood": "鱼和海鲜",
+      "egg": "鸡蛋",
+      "dairy": "奶制品",
+      "peanut": "花生",
+      "gluten": "麸质",
+      "alcohol": "酒（红酒、味醂）"
+    },
+    "noSpicy": "辣的食物",
+    "halal": "清真：选择猪肉和酒"
+  },
+  "household": {
+    "title": "家人",
+    "hint": "添加你为之做饭的人。在“今天”页选择谁吃饭，转盘会跳过他们不能吃的菜。",
+    "add": "添加成员",
+    "name": "名字",
+    "avoid": "不吃",
+    "noSpicy": "不吃辣",
+    "delete": "移除",
+    "deleteConfirm": "移除 {{name}}？",
+    "empty": "还没有家庭成员"
+  },
+  "premium": {
+    "title": "MealSpin Plus",
+    "subtitle": "支持独立小应用，安心做饭不被打扰。",
+    "benefits": {
+      "noAds": "无广告",
+      "unlimitedSpins": "转盘无限次",
+      "support": "支持更多菜谱和语言"
+    },
+    "buy": "开通 Plus",
+    "restore": "恢复购买",
+    "comingSoon": "应用上架后即可开通 Plus，感谢耐心等待！",
+    "active": "你已是 Plus 会员 💛",
+    "unlimited": "开通 Plus 转盘无限次"
+  },
+  "widget": {
+    "title": "今日推荐",
+    "tap": "点一下转盘"
   }
 }

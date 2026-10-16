@@ -1,3 +1,4 @@
+import { useQuery } from '@tanstack/react-query'
 import * as Haptics from 'expo-haptics'
 import { router } from 'expo-router'
 import { Heart, Refrigerator, ShoppingBasket, Sparkles } from 'lucide-react-native'
@@ -8,12 +9,15 @@ import Animated, { FadeInDown, ZoomIn } from 'react-native-reanimated'
 
 import { toast } from '@/components/feedback'
 import { Button, Icon, Text } from '@/components/ui'
-import { SPINS_PER_AD, spinsLeft, useKitchenStore } from '@/features/kitchen'
+import { activeExclusions, SPINS_PER_AD, spinsLeft, useKitchenStore } from '@/features/kitchen'
+import { activeOccasions } from '@/features/occasions'
+import { usePremium } from '@/features/premium'
 import {
   Chip,
   type Cuisine,
   CUISINE_STYLE,
   CUISINES,
+  type DishType,
   EmojiTile,
   filterRecipes,
   type Meal,
@@ -21,18 +25,26 @@ import {
   MEALS,
   type Recipe,
   RecipeMeta,
+  useCustomRecipes,
   useRecipeText,
 } from '@/features/recipes'
 import { AdBanner, showRewardedAd } from '@/lib/ads'
 import { analytics } from '@/lib/analytics'
 import { useThemeColors } from '@/lib/theme'
 import { entering } from '@/lib/utils'
+import { fetchWeather, weatherEmoji, type WeatherMood } from '@/lib/weather'
 
 import { sampleForWheel, seededRandom } from '../sample'
 import { SpinWheel, type SpinWheelRef, type WheelSlice } from './spin-wheel'
 
 const MEAL_EMOJI: Record<Meal, string> = { breakfast: '🌅', lunch: '☀️', dinner: '🌙' }
 const RECENT_DAYS = 3
+
+const WEATHER_TYPES: Record<WeatherMood, DishType[]> = {
+  cold: ['soup', 'noodles'],
+  hot: ['salad', 'snack'],
+  mild: [],
+}
 
 const WHEEL_COLORS = {
   light: ['#FFD6C2', '#FFF0B8', '#CDEFD9', '#D3E4FF', '#FFD5E5', '#E6DBFF', '#C9F0EE', '#FFE3C2'],
@@ -56,14 +68,44 @@ export function TodayView() {
   const cuisines = useKitchenStore((state) => state.cuisines)
   const vegetarian = useKitchenStore((state) => state.vegetarian)
   const quick = useKitchenStore((state) => state.quick)
+  const lazy = useKitchenStore((state) => state.lazy)
+  const exclude = useKitchenStore((state) => state.exclude)
+  const noSpicy = useKitchenStore((state) => state.noSpicy)
+  const members = useKitchenStore((state) => state.members)
+  const eatingToday = useKitchenStore((state) => state.eatingToday)
+  const weatherEnabled = useKitchenStore((state) => state.weatherEnabled)
+  const customRecipes = useCustomRecipes((state) => state.recipes)
+  const plus = usePremium((state) => state.plus)
+  const { data: weather } = useQuery({
+    queryKey: ['weather'],
+    queryFn: fetchWeather,
+    enabled: weatherEnabled,
+    staleTime: 60 * 60_000,
+  })
+  const occasions = useMemo(() => activeOccasions(now), [now])
   const history = useKitchenStore((state) => state.history)
   const spins = useKitchenStore((state) => state.spins)
   const { consumeSpin, addBonusSpins } = useKitchenStore.getState()
 
-  const candidates = useMemo(
-    () => filterRecipes({ meal, cuisines, vegetarian, maxMinutes: quick ? 30 : undefined }),
-    [meal, cuisines, vegetarian, quick],
+  const exclusions = useMemo(
+    () => activeExclusions({ exclude, noSpicy, members, eatingToday }),
+    [exclude, noSpicy, members, eatingToday],
   )
+  const candidates = useMemo(
+    () =>
+      filterRecipes({
+        meal,
+        cuisines,
+        vegetarian,
+        lazy,
+        maxMinutes: quick ? 30 : undefined,
+        ...exclusions,
+      }),
+    // customRecipes: re-filter when the user adds a dish
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [meal, cuisines, vegetarian, quick, lazy, exclusions, customRecipes],
+  )
+  const prefer = weather ? WEATHER_TYPES[weather.mood] : []
   const recent = useMemo(() => {
     const since = now.getTime() - RECENT_DAYS * 24 * 60 * 60 * 1000
     return history.filter((entry) => entry.at >= since).map((entry) => entry.recipeId)
@@ -71,8 +113,10 @@ export function TodayView() {
 
   const [seed, setSeed] = useState(1)
   const wheel = useMemo(
-    () => sampleForWheel(candidates, recent, 8, seededRandom(seed)),
-    [candidates, recent, seed],
+    () => sampleForWheel(candidates, recent, 8, seededRandom(seed), prefer),
+    // prefer only changes with the weather
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [candidates, recent, seed, weather?.mood],
   )
   const [spinning, setSpinning] = useState(false)
   const [result, setResult] = useState<Recipe | null>(null)
@@ -94,6 +138,14 @@ export function TodayView() {
     useKitchenStore.getState().setQuick(value)
     setResult(null)
   }
+  const setLazy = (value: boolean) => {
+    useKitchenStore.getState().setLazy(value)
+    setResult(null)
+  }
+  const toggleEater = (id: string) => {
+    useKitchenStore.getState().toggleEatingToday(id)
+    setResult(null)
+  }
 
   const palette = WHEEL_COLORS[scheme]
   const slices: WheelSlice[] = wheel.map((recipe, index) => ({
@@ -102,13 +154,13 @@ export function TodayView() {
     color: palette[index % palette.length]!,
   }))
 
-  const left = spinsLeft(spins)
+  const left = plus ? Infinity : spinsLeft(spins)
 
   const spin = () => {
     if (spinning || !candidates.length) return
-    if (!consumeSpin()) return
+    if (!plus && !consumeSpin()) return
     const nextSeed = Math.floor(Math.random() * 2 ** 31)
-    const next = sampleForWheel(candidates, recent, 8, seededRandom(nextSeed))
+    const next = sampleForWheel(candidates, recent, 8, seededRandom(nextSeed), prefer)
     const index = Math.floor(Math.random() * next.length)
     setResult(null)
     setSpinning(true)
@@ -185,7 +237,12 @@ export function TodayView() {
         ))}
       </ScrollView>
 
-      <View className="flex-row gap-2 px-5">
+      <ScrollView
+        horizontal
+        showsHorizontalScrollIndicator={false}
+        contentContainerClassName="gap-2 px-5"
+      >
+        <Chip label={t('today.lazy')} emoji="😴" selected={lazy} onPress={() => setLazy(!lazy)} />
         <Chip
           label={t('today.vegetarian')}
           emoji="🥬"
@@ -198,7 +255,38 @@ export function TodayView() {
           selected={quick}
           onPress={() => setQuick(!quick)}
         />
-      </View>
+      </ScrollView>
+
+      {members.length > 0 && (
+        <View className="gap-2">
+          <Text variant="label" tone="muted" className="px-5">
+            {t('today.whoIsEating')}
+          </Text>
+          <ScrollView
+            horizontal
+            showsHorizontalScrollIndicator={false}
+            contentContainerClassName="gap-2 px-5"
+          >
+            <Chip label={t('today.me')} emoji="🙋" selected />
+            {members.map((member) => (
+              <Chip
+                key={member.id}
+                label={member.name}
+                emoji={member.emoji}
+                selected={eatingToday.includes(member.id)}
+                onPress={() => toggleEater(member.id)}
+              />
+            ))}
+          </ScrollView>
+        </View>
+      )}
+
+      {weather && (
+        <Text variant="caption" tone="muted" className="px-5">
+          {weatherEmoji(weather)}{' '}
+          {t(`today.weather.${weather.mood}`, { temp: weather.temperature })}
+        </Text>
+      )}
 
       {candidates.length ? (
         <View className="items-center gap-4 px-5">
@@ -224,7 +312,11 @@ export function TodayView() {
             />
           )}
           <Text variant="caption" tone="muted">
-            {left > 0 ? t('today.spinsLeft', { count: left }) : t('today.outOfSpins')}
+            {plus
+              ? t('premium.unlimited')
+              : left > 0
+                ? t('today.spinsLeft', { count: left })
+                : t('today.outOfSpins')}
           </Text>
         </View>
       ) : (
@@ -244,6 +336,23 @@ export function TodayView() {
       )}
 
       <View className="gap-3 px-5">
+        {occasions.map((occasion) => (
+          <Shortcut
+            key={occasion.id}
+            icon={Refrigerator}
+            emoji={occasion.emoji}
+            title={t(`occasions.${occasion.id}.title`)}
+            subtitle={t(`occasions.${occasion.id}.subtitle`)}
+            onPress={() => router.push(`/occasion/${occasion.id}`)}
+          />
+        ))}
+        <Shortcut
+          icon={Refrigerator}
+          emoji="📅"
+          title={t('today.planTitle')}
+          subtitle={t('today.planSubtitle')}
+          onPress={() => router.push('/plan')}
+        />
         <Shortcut
           icon={Refrigerator}
           emoji="🧊"

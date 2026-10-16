@@ -1,4 +1,5 @@
 export * from './cn'
+export * from './date'
 export * from './format'
 export * from './motion'
 export * from './version'

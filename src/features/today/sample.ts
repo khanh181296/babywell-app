@@ -1,20 +1,28 @@
-import type { Recipe } from '@/features/recipes'
+import type { DishType, Recipe } from '@/features/recipes'
 
-/** Up to `size` recipes for the wheel, preferring ones not eaten recently. */
+/**
+ * Up to `size` recipes for the wheel, preferring ones not eaten recently and,
+ * when the weather says so, dish types that suit it (soups on a cold day).
+ */
 export function sampleForWheel(
   candidates: Recipe[],
   avoid: string[],
   size = 8,
   random: () => number = Math.random,
+  prefer: DishType[] = [],
 ) {
   const shuffle = (items: Recipe[]) =>
     items
       .map((item) => ({ item, key: random() }))
       .sort((a, b) => a.key - b.key)
       .map(({ item }) => item)
+  const preferred = (recipe: Recipe) => prefer.includes(recipe.type)
   const fresh = shuffle(candidates.filter((recipe) => !avoid.includes(recipe.id)))
   const recent = shuffle(candidates.filter((recipe) => avoid.includes(recipe.id)))
-  return [...fresh, ...recent].slice(0, size)
+  // Weather favorites fill about half the wheel so it still feels random
+  const favorites = fresh.filter(preferred).slice(0, Math.ceil(size / 2))
+  const rest = fresh.filter((recipe) => !favorites.includes(recipe))
+  return [...favorites, ...rest, ...recent].slice(0, size)
 }
 
 /** Small deterministic PRNG so a wheel can be re-created from its seed during render */

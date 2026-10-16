@@ -1,6 +1,7 @@
 import { screen, userEvent } from '@testing-library/react-native'
 
 import { useKitchenStore } from '@/features/kitchen'
+import { localDateKey } from '@/lib/utils'
 import { renderScreen } from '@/test/render'
 
 import { TodayView } from './today-view'
@@ -21,13 +22,13 @@ describe('TodayView', () => {
   it('explains when no dish matches the filters', async () => {
     useKitchenStore.setState({ cuisines: ['thai'], vegetarian: true, quick: true })
     await renderScreen(<TodayView />)
-    await userEvent.setup().press(screen.getByRole('button', { name: /Breakfast/ }))
+    await userEvent.setup().press(screen.getAllByRole('button', { name: /Breakfast$/ })[0]!)
     expect(screen.getByText(/No dish matches/)).toBeTruthy()
   })
 
   it('offers a rewarded ad when free spins run out', async () => {
     useKitchenStore.setState({
-      spins: { day: new Date().toISOString().slice(0, 10), used: 99, bonus: 0 },
+      spins: { day: localDateKey(), used: 99, bonus: 0 },
     })
     await renderScreen(<TodayView />)
     expect(screen.getByText(/Watch a short ad/)).toBeTruthy()

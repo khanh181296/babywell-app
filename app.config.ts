@@ -42,6 +42,8 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
       monochromeImage: './assets/images/android-icon-monochrome.png',
     },
     predictiveBackGestureEnabled: false,
+    // Weather suggestions only need a rough location
+    blockedPermissions: ['android.permission.ACCESS_FINE_LOCATION'],
   },
   web: {
     output: 'single',
@@ -72,6 +74,32 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
         delayAppMeasurementInit: true,
         userTrackingUsageDescription:
           'This identifier is used to show you more relevant ads. Your recipes and lists stay on your device.',
+      },
+    ],
+    [
+      'react-native-android-widget',
+      {
+        widgets: [
+          {
+            name: 'TodayIdea',
+            label: 'MealSpin',
+            description: "Today's dish idea",
+            minWidth: '250dp',
+            minHeight: '90dp',
+            targetCellWidth: 4,
+            targetCellHeight: 1,
+            resizeMode: 'horizontal|vertical',
+            // Android's minimum; the dish follows the meal of the day
+            updatePeriodMillis: 1800000,
+          },
+        ],
+      },
+    ],
+    [
+      'expo-location',
+      {
+        locationWhenInUsePermission:
+          'Your approximate location is used to check the weather and suggest suitable dishes.',
       },
     ],
     [

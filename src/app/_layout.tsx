@@ -16,7 +16,8 @@ import { useTranslation } from 'react-i18next'
 
 import { ErrorFallback } from '@/components/error-fallback'
 import { useKitchenStore } from '@/features/kitchen'
-import { initAds } from '@/lib/ads'
+import { usePremium } from '@/features/premium'
+import { initAds, setAdsEnabled } from '@/lib/ads'
 import { analytics } from '@/lib/analytics'
 import { setupQueryManagers } from '@/lib/api'
 import { initFirebase } from '@/lib/firebase'
@@ -41,6 +42,7 @@ function RootLayout() {
   const pathname = usePathname()
   const { i18n } = useTranslation()
   const remindersEnabled = useKitchenStore((state) => state.remindersEnabled)
+  const plus = usePremium((state) => state.plus)
   const [fontsLoaded, fontError] = useFonts({
     Nunito_500Medium,
     Nunito_600SemiBold,
@@ -64,6 +66,10 @@ function RootLayout() {
     void initAds()
   }, [fontsLoaded, fontError])
 
+  useEffect(() => {
+    setAdsEnabled(!plus)
+  }, [plus])
+
   // Reminder text follows the app language
   useEffect(() => {
     if (remindersEnabled) void scheduleMealReminders()
@@ -82,6 +88,11 @@ function RootLayout() {
         />
         <Stack.Screen name="fridge" />
         <Stack.Screen name="shopping" />
+        <Stack.Screen name="occasion/[id]" />
+        <Stack.Screen name="recipe/new" />
+        <Stack.Screen name="diet" />
+        <Stack.Screen name="household" />
+        <Stack.Screen name="premium" options={{ presentation: 'modal' }} />
       </Stack>
     </AppProviders>
   )

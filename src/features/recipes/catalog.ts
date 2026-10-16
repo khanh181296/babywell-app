@@ -1,7 +1,15 @@
 import type { Language } from '@/lib/i18n'
 
-import { INGREDIENTS, RECIPES } from './data'
-import type { Cuisine, Ingredient, Localized, Meal, Recipe } from './types'
+import { useCustomRecipes } from './custom-store'
+import {
+  DEFAULT_UNIT_GRAMS,
+  type DietTag,
+  INGREDIENT_TAGS,
+  INGREDIENTS,
+  NUTRITION,
+  RECIPES,
+} from './data'
+import type { Cuisine, Ingredient, Localized, Meal, Recipe, Unit } from './types'
 
 export const CUISINES: Cuisine[] = [
   'vietnamese',
@@ -15,9 +23,70 @@ export const MEALS: Meal[] = ['breakfast', 'lunch', 'dinner']
 
 const byId = new Map(RECIPES.map((recipe) => [recipe.id, recipe]))
 
-export const getRecipe = (id: string) => byId.get(id)
+/** Built-in plus the user's own dishes */
+export const allRecipes = () => [...RECIPES, ...useCustomRecipes.getState().recipes]
+export const builtInRecipes = () => RECIPES
+
+export const getRecipe = (id: string) =>
+  byId.get(id) ?? useCustomRecipes.getState().recipes.find((recipe) => recipe.id === id)
 export const getIngredient = (id: string): Ingredient | undefined => INGREDIENTS[id]
-export const allRecipes = () => RECIPES
+
+/** Ingredients that are not pantry staples or seasonings */
+export const mainIngredients = (recipe: Recipe) => [
+  ...new Set(
+    recipe.ingredients
+      .map((item) => item.id)
+      .filter((id) => !INGREDIENTS[id]?.pantry && INGREDIENTS[id]?.group !== 'seasoning'),
+  ),
+]
+
+/** Diet and allergy tags of a dish, derived from its ingredients */
+export function recipeTags(recipe: Recipe): Set<DietTag> {
+  return new Set(recipe.ingredients.flatMap((item) => INGREDIENT_TAGS[item.id] ?? []))
+}
+
+/** "Lazy" dishes: 15 minutes or less and at most 5 main ingredients */
+export const isLazy = (recipe: Recipe) =>
+  recipe.minutes <= 15 && mainIngredients(recipe).length <= 5
+
+/** Estimated kcal per serving, rounded to 10. Null for user dishes without structured ingredients. */
+export function estimateCalories(recipe: Recipe): number | null {
+  if (!recipe.ingredients.length) return null
+  let total = 0
+  for (const item of recipe.ingredients) {
+    const nutrition = NUTRITION[item.id]
+    if (!nutrition || item.amount == null) continue
+    const grams = item.amount * (nutrition.unitGrams[item.unit] ?? DEFAULT_UNIT_GRAMS[item.unit])
+    // Deep-frying oil is mostly left in the pan; count about a tenth of it.
+    const eaten =
+      (item.id === 'oil' || item.id === 'olive_oil') && grams > 100 ? grams * 0.1 : grams
+    total += (eaten * nutrition.kcal) / 100
+  }
+  return Math.round(total / recipe.servings / 10) * 10
+}
+
+export type UnitSystem = 'metric' | 'us'
+
+/** Convert metric weights and volumes for US users; spoons, cups and counts stay as they are. */
+export function convertUnit(
+  amount: number | null,
+  unit: Unit,
+  system: UnitSystem,
+): { amount: number | null; unit: Unit | 'oz' | 'lb' | 'flOz' } {
+  if (system === 'metric' || amount == null) return { amount, unit }
+  if (unit === 'g') {
+    const ounces = amount / 28.35
+    return ounces >= 16
+      ? { amount: Math.round((ounces / 16) * 10) / 10, unit: 'lb' }
+      : { amount: Math.round(ounces * 2) / 2 || 0.5, unit: 'oz' }
+  }
+  if (unit === 'ml') {
+    if (amount >= 60) return { amount: Math.round((amount / 240) * 4) / 4, unit: 'cup' }
+    if (amount >= 15) return { amount: Math.round(amount / 15), unit: 'tbsp' }
+    return { amount: Math.round((amount / 5) * 2) / 2 || 0.5, unit: 'tsp' }
+  }
+  return { amount, unit }
+}
 
 /** Ingredients worth picking in the fridge screen: used by a recipe, not a seasoning or pantry staple */
 export function fridgeIngredients(): Ingredient[] {
@@ -46,15 +115,28 @@ export type RecipeFilter = {
   maxMinutes?: number
   query?: string
   language?: Language
+  /** Hide dishes with any of these tags (allergies, diets, household members) */
+  exclude?: DietTag[]
+  noSpicy?: boolean
+  lazy?: boolean
+  /** Only these ids (an occasion collection) */
+  ids?: string[]
 }
 
-export function filterRecipes(filter: RecipeFilter, recipes: Recipe[] = RECIPES) {
+export function filterRecipes(filter: RecipeFilter, recipes: Recipe[] = allRecipes()) {
   const query = filter.query?.trim().toLowerCase()
   return recipes.filter((recipe) => {
     if (filter.meal && !recipe.meals.includes(filter.meal)) return false
     if (filter.cuisines?.length && !filter.cuisines.includes(recipe.cuisine)) return false
     if (filter.vegetarian && !recipe.vegetarian) return false
     if (filter.maxMinutes && recipe.minutes > filter.maxMinutes) return false
+    if (filter.noSpicy && recipe.spicy) return false
+    if (filter.lazy && !isLazy(recipe)) return false
+    if (filter.ids && !filter.ids.includes(recipe.id)) return false
+    if (filter.exclude?.length) {
+      const tags = recipeTags(recipe)
+      if (filter.exclude.some((tag) => tags.has(tag))) return false
+    }
     if (query) {
       const names = Object.values(recipe.name).join(' ').toLowerCase()
       if (!names.includes(query)) return false
@@ -85,25 +167,35 @@ export type FridgeMatch = {
   missing: string[]
   /** Share of non-pantry ingredients the user has, 0..1 */
   coverage: number
+  /** How many ingredients marked "use soon" this dish uses */
+  usesUrgent: number
 }
 
-/** Rank recipes by how much of them the user can cook with what is at home. */
-export function matchFridge(have: string[], recipes: Recipe[] = RECIPES): FridgeMatch[] {
+/**
+ * Rank recipes by how much of them the user can cook with what is at home.
+ * Dishes that use up ingredients about to spoil (`urgent`) come first.
+ */
+export function matchFridge(
+  have: string[],
+  recipes: Recipe[] = RECIPES,
+  urgent: string[] = [],
+): FridgeMatch[] {
   if (!have.length) return []
   const owned = new Set(have)
+  const soon = new Set(urgent)
   return recipes
+    .filter((recipe) => recipe.ingredients.length)
     .map((recipe) => {
-      const needed = recipe.ingredients
-        .map((item) => item.id)
-        .filter((id) => !INGREDIENTS[id]?.pantry && INGREDIENTS[id]?.group !== 'seasoning')
-      const unique = [...new Set(needed)]
+      const unique = mainIngredients(recipe)
       const missing = unique.filter((id) => !owned.has(id))
       const coverage = unique.length ? (unique.length - missing.length) / unique.length : 0
-      return { recipe, missing, coverage }
+      const usesUrgent = unique.filter((id) => soon.has(id)).length
+      return { recipe, missing, coverage, usesUrgent }
     })
     .filter((match) => match.coverage > 0)
     .sort(
       (a, b) =>
+        b.usesUrgent - a.usesUrgent ||
         a.missing.length - b.missing.length ||
         b.coverage - a.coverage ||
         a.recipe.minutes - b.recipe.minutes,

@@ -11,7 +11,7 @@ import {
   recipeTags,
   scaleAmount,
 } from './catalog'
-import { INGREDIENTS, NUTRITION, RECIPES } from './data'
+import { INGREDIENTS, NUTRITION, RECIPE_TRANSLATIONS, RECIPES } from './data'
 
 describe('recipe data', () => {
   it('has unique ids', () => {
@@ -35,6 +35,19 @@ describe('recipe data', () => {
       for (const step of recipe.steps) expect(step.text.vi).toBeTruthy()
     }
   })
+
+  it.each(Object.keys(RECIPE_TRANSLATIONS))(
+    '%s translates every recipe description and step',
+    (language) => {
+      const table = RECIPE_TRANSLATIONS[language as keyof typeof RECIPE_TRANSLATIONS]!
+      const problems = RECIPES.filter(
+        (recipe) => table[recipe.id]?.length !== recipe.steps.length + 1,
+      ).map(
+        (recipe) => `${recipe.id}: ${table[recipe.id]?.length ?? 0} vs ${recipe.steps.length + 1}`,
+      )
+      expect(problems).toEqual([])
+    },
+  )
 
   it('names every recipe in all supported languages', () => {
     for (const recipe of RECIPES) {

@@ -27,10 +27,13 @@ const clientSchema = z.object({
   USE_MOCK_API: booleanString,
   SENTRY_DSN: z.union([z.url(), z.literal('')]).default(''),
   FIREBASE_ENABLED: z.boolean(),
-  /** OAuth client IDs from Google Cloud / Firebase (Web client is required for idToken) */
-  GOOGLE_WEB_CLIENT_ID: z.string().default(''),
-  GOOGLE_IOS_CLIENT_ID: z.string().default(''),
-  APPLE_SIGN_IN: booleanString,
+  /** AdMob ad unit IDs. Empty uses Google's test ads (always the case in development). */
+  ADMOB_BANNER_ANDROID: z.string().default(''),
+  ADMOB_BANNER_IOS: z.string().default(''),
+  ADMOB_REWARDED_ANDROID: z.string().default(''),
+  ADMOB_REWARDED_IOS: z.string().default(''),
+  ADMOB_INTERSTITIAL_ANDROID: z.string().default(''),
+  ADMOB_INTERSTITIAL_IOS: z.string().default(''),
 })
 
 const buildTimeSchema = z.object({
@@ -40,6 +43,9 @@ const buildTimeSchema = z.object({
   SENTRY_PROJECT: z.string().optional(),
   GOOGLE_SERVICES_JSON: z.string().optional(),
   GOOGLE_SERVICE_INFO_PLIST: z.string().optional(),
+  // Google's sample app IDs until the real AdMob apps exist.
+  ADMOB_ANDROID_APP_ID: z.string().default('ca-app-pub-3940256099942544~3347511713'),
+  ADMOB_IOS_APP_ID: z.string().default('ca-app-pub-3940256099942544~1458002511'),
 })
 
 /**
@@ -69,9 +75,12 @@ const clientEnv = parse(clientSchema, {
   FIREBASE_ENABLED: Boolean(
     process.env.GOOGLE_SERVICES_JSON && process.env.GOOGLE_SERVICE_INFO_PLIST,
   ),
-  GOOGLE_WEB_CLIENT_ID: process.env.GOOGLE_WEB_CLIENT_ID,
-  GOOGLE_IOS_CLIENT_ID: process.env.GOOGLE_IOS_CLIENT_ID,
-  APPLE_SIGN_IN: process.env.APPLE_SIGN_IN,
+  ADMOB_BANNER_ANDROID: process.env.ADMOB_BANNER_ANDROID,
+  ADMOB_BANNER_IOS: process.env.ADMOB_BANNER_IOS,
+  ADMOB_REWARDED_ANDROID: process.env.ADMOB_REWARDED_ANDROID,
+  ADMOB_REWARDED_IOS: process.env.ADMOB_REWARDED_IOS,
+  ADMOB_INTERSTITIAL_ANDROID: process.env.ADMOB_INTERSTITIAL_ANDROID,
+  ADMOB_INTERSTITIAL_IOS: process.env.ADMOB_INTERSTITIAL_IOS,
 })
 
 const buildTimeEnv = parse(buildTimeSchema, {
@@ -82,14 +91,16 @@ const buildTimeEnv = parse(buildTimeSchema, {
   // Paths to the Firebase files. On EAS use file environment variables with these names.
   GOOGLE_SERVICES_JSON: process.env.GOOGLE_SERVICES_JSON || undefined,
   GOOGLE_SERVICE_INFO_PLIST: process.env.GOOGLE_SERVICE_INFO_PLIST || undefined,
+  ADMOB_ANDROID_APP_ID: process.env.ADMOB_ANDROID_APP_ID || undefined,
+  ADMOB_IOS_APP_ID: process.env.ADMOB_IOS_APP_ID || undefined,
 })
 
 /** Static app identity. Non-production builds get a suffix so all variants install side by side. */
 const BASE = {
-  name: 'Expo Base',
-  slug: 'expo-base',
-  scheme: 'expobase',
-  bundleId: 'com.example.expobase',
+  name: 'Hôm Nay Ăn Gì',
+  slug: 'homnayangi',
+  scheme: 'homnayangi',
+  bundleId: 'com.khanhduc.homnayangi',
 }
 
 const VARIANTS = {

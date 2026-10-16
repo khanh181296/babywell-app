@@ -5,11 +5,11 @@
 import { isDev } from '@/lib/env'
 
 export type AnalyticsEvent =
-  | { name: 'sign_in'; method: 'email' | 'google' | 'apple' }
-  | { name: 'sign_up'; method: 'email' }
-  | { name: 'sign_out' }
-  | { name: 'note_created' }
-  | { name: 'note_deleted' }
+  | { name: 'wheel_spin'; meal: string }
+  | { name: 'rewarded_spins' }
+  | { name: 'recipe_view'; recipe: string }
+  | { name: 'cook_finished'; recipe: string }
+  | { name: 'fridge_search'; count: number }
 
 type Properties = Record<string, string | number | boolean | undefined>
 

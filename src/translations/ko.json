@@ -1,0 +1,187 @@
+{
+  "common": {
+    "ok": "확인",
+    "cancel": "취소",
+    "confirm": "확인",
+    "retry": "다시 시도",
+    "loading": "불러오는 중…",
+    "back": "뒤로",
+    "save": "저장",
+    "delete": "삭제",
+    "close": "닫기",
+    "clear": "모두 지우기",
+    "done": "완료",
+    "dateFormatHint": "날짜를 YYYY-MM-DD 형식으로 입력하세요",
+    "minutes": "{{count}}분",
+    "hoursMinutes": "{{hours}}시간 {{minutes}}분",
+    "servings_other": "{{count}}인분"
+  },
+  "tabs": { "today": "오늘", "explore": "둘러보기", "saved": "저장됨", "settings": "설정" },
+  "meals": { "breakfast": "아침", "lunch": "점심", "dinner": "저녁" },
+  "cuisines": {
+    "all": "전체",
+    "vietnamese": "베트남",
+    "chinese": "중국",
+    "korean": "한국",
+    "japanese": "일본",
+    "thai": "태국",
+    "western": "양식"
+  },
+  "dishTypes": {
+    "noodles": "면 요리",
+    "rice": "밥 요리",
+    "soup": "국·찌개",
+    "main": "메인 요리",
+    "salad": "샐러드",
+    "snack": "간식"
+  },
+  "difficulty": { "1": "쉬움", "2": "보통", "3": "어려움" },
+  "units": {
+    "g": "g",
+    "ml": "ml",
+    "piece": "",
+    "tbsp": "큰술",
+    "tsp": "작은술",
+    "clove": "쪽",
+    "stalk": "대",
+    "bunch": "단",
+    "slice": "조각",
+    "cup": "컵",
+    "pinch": "꼬집",
+    "toTaste": "기호에 맞게"
+  },
+  "today": {
+    "greeting": {
+      "morning": "좋은 아침이에요",
+      "afternoon": "좋은 오후예요",
+      "evening": "좋은 저녁이에요"
+    },
+    "question": {
+      "breakfast": "아침 뭐 먹지?",
+      "lunch": "점심 뭐 먹지?",
+      "dinner": "저녁 뭐 먹지?"
+    },
+    "spin": "돌리기!",
+    "spinAgain": "다시 돌리기",
+    "spinsLeft_other": "오늘 무료 돌리기 {{count}}회 남음",
+    "outOfSpins": "오늘의 무료 돌리기를 모두 사용했어요",
+    "watchAd": "짧은 광고를 보고 {{count}}회 더 받기",
+    "adUnavailable": "지금은 광고가 없어요. 잠시 후 다시 시도해 주세요.",
+    "vegetarian": "채식",
+    "quick": "30분 이내",
+    "noMatch": "조건에 맞는 요리가 없어요. 다른 나라나 식사를 골라 보세요.",
+    "seeRecipe": "레시피 보기",
+    "tapToSpin": "버튼을 누르면 오늘의 메뉴를 골라 드려요",
+    "fridgeTitle": "냉장고에 뭐가 있지?",
+    "fridgeSubtitle": "가진 재료를 고르면 요리를 찾아 드려요",
+    "shoppingTitle": "장보기 목록",
+    "shoppingSubtitle_other": "살 것 {{count}}개"
+  },
+  "recipe": {
+    "ingredients": "재료",
+    "steps": "만드는 법",
+    "people": "인원",
+    "startCooking": "요리 시작",
+    "addMissing": "장보기 목록에 추가",
+    "addedToShopping_other": "장보기 목록에 {{count}}개를 추가했어요",
+    "marinate": "+ 재우기 {{time}}",
+    "favoriteAdded": "즐겨찾기에 저장했어요",
+    "favoriteRemoved": "즐겨찾기에서 삭제했어요",
+    "notFound": "레시피를 찾을 수 없어요.",
+    "translationNote": "번역이 준비될 때까지 조리 과정은 영어로 표시돼요."
+  },
+  "cook": {
+    "step": "{{total}}단계 중 {{current}}단계",
+    "previous": "이전",
+    "next": "다음 단계",
+    "finish": "완료",
+    "startTimer": "타이머 시작",
+    "pauseTimer": "일시정지",
+    "resetTimer": "초기화",
+    "timerDone": "시간이 다 됐어요!",
+    "doneTitle": "맛있게 드세요! 🎉",
+    "doneMessage": "{{name}} 완성! 기록에 저장했어요.",
+    "exit": "요리 모드를 종료할까요?",
+    "exitMessage": "이 레시피의 진행 상황은 저장되지 않아요."
+  },
+  "fridge": {
+    "title": "냉장고에 뭐가 있지?",
+    "subtitle": "가진 재료를 골라 주세요. 소금, 설탕, 기름, 마늘 같은 기본 재료는 있다고 가정해요.",
+    "search": "재료 검색",
+    "selected_other": "{{count}}개 선택됨",
+    "find": "요리 찾기",
+    "groups": {
+      "protein": "고기·생선·달걀",
+      "vegetable": "채소·과일",
+      "staple": "쌀·면 등",
+      "dairy": "유제품",
+      "seasoning": "소스·양념"
+    },
+    "readyToCook": "바로 만들 수 있어요",
+    "almost": "거의 다 있어요",
+    "missing": "부족한 재료: {{items}}",
+    "resultsTitle": "만들 수 있는 요리",
+    "noResults": "아직 맞는 요리가 없어요. 재료를 더 골라 보세요.",
+    "pickPrompt": "재료를 하나 이상 골라 주세요"
+  },
+  "explore": {
+    "title": "둘러보기",
+    "search": "요리 검색",
+    "count_other": "요리 {{count}}개",
+    "empty": "요리를 찾을 수 없어요"
+  },
+  "saved": {
+    "title": "저장됨",
+    "favorites": "즐겨찾기",
+    "history": "최근 만든 요리",
+    "emptyFavorites": "레시피의 하트를 누르면 여기에 저장돼요",
+    "emptyHistory": "만든 요리가 여기에 표시돼요"
+  },
+  "shopping": {
+    "title": "장보기 목록",
+    "empty": "목록이 비어 있어요. 레시피에서 부족한 재료를 추가해 보세요.",
+    "clearChecked": "체크한 항목 삭제",
+    "clearAll": "목록 비우기"
+  },
+  "settings": {
+    "title": "설정",
+    "appearance": "화면 모드",
+    "language": "언어",
+    "version": "버전",
+    "environment": "환경",
+    "colorScheme": { "system": "시스템", "light": "라이트", "dark": "다크" },
+    "reminders": "식사 알림",
+    "remindersHint": "10:30과 16:30에 살짝 알려 드려요",
+    "remindersDenied": "알림이 꺼져 있어요. 휴대폰 설정에서 켜 주세요.",
+    "privacy": "광고 개인정보 설정",
+    "disclaimer": "레시피는 가정 요리를 위한 참고용입니다. 알레르기 성분을 확인하고 고기와 달걀은 충분히 익혀 주세요."
+  },
+  "reminders": {
+    "lunchTitle": "점심 뭐 먹지? 🍜",
+    "lunchBody": "룰렛을 돌려서 몇 초 만에 정해 보세요.",
+    "dinnerTitle": "저녁 뭐 먹지? 🍲",
+    "dinnerBody": "뭘 요리할지 고민될 땐 룰렛에 맡겨 보세요."
+  },
+  "validation": { "required": "필수 입력 항목이에요" },
+  "errors": {
+    "network": "인터넷에 연결되어 있지 않아요. 네트워크를 확인해 주세요.",
+    "timeout": "요청 시간이 초과됐어요. 다시 시도해 주세요.",
+    "unauthorized": "세션이 만료됐어요.",
+    "server": "서버에 문제가 생겼어요. 잠시 후 다시 시도해 주세요.",
+    "unknown": "문제가 발생했어요. 다시 시도해 주세요.",
+    "notFound": "존재하지 않는 화면이에요.",
+    "goHome": "홈으로 가기",
+    "boundaryTitle": "문제가 발생했어요"
+  },
+  "states": {
+    "errorTitle": "데이터를 불러올 수 없어요",
+    "offline": "오프라인 상태예요",
+    "emptyTitle": "아직 아무것도 없어요"
+  },
+  "ota": {
+    "title": "업데이트 준비 완료",
+    "message": "새 버전을 받았어요. 다시 시작해서 적용할까요?",
+    "restart": "다시 시작",
+    "later": "나중에"
+  }
+}

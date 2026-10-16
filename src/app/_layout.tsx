@@ -2,84 +2,88 @@ import '@/global.css'
 import '@/lib/theme/interop'
 import '@/lib/i18n'
 
+import {
+  Nunito_500Medium,
+  Nunito_600SemiBold,
+  Nunito_700Bold,
+  Nunito_800ExtraBold,
+  useFonts,
+} from '@expo-google-fonts/nunito'
 import { Stack, useNavigationContainerRef, usePathname } from 'expo-router'
 import * as SplashScreen from 'expo-splash-screen'
 import { useEffect } from 'react'
+import { useTranslation } from 'react-i18next'
 
 import { ErrorFallback } from '@/components/error-fallback'
-import { AppGate } from '@/features/app-config'
-import { registerAuthSession, useAuthStore } from '@/features/auth'
+import { useKitchenStore } from '@/features/kitchen'
+import { initAds } from '@/lib/ads'
 import { analytics } from '@/lib/analytics'
 import { setupQueryManagers } from '@/lib/api'
 import { initFirebase } from '@/lib/firebase'
-import {
-  initMonitoring,
-  navigationIntegration,
-  setMonitoringUser,
-  wrapRoot,
-} from '@/lib/monitoring'
+import { initMonitoring, navigationIntegration, wrapRoot } from '@/lib/monitoring'
 import { useOtaUpdates } from '@/lib/ota'
+import { scheduleMealReminders } from '@/lib/reminders'
 import { loadColorSchemePreference } from '@/lib/theme'
 import { AppProviders } from '@/providers/app-providers'
 
 export const ErrorBoundary = ErrorFallback
+
+export const unstable_settings = { initialRouteName: '(app)' }
 
 initMonitoring()
 initFirebase()
 void SplashScreen.preventAutoHideAsync()
 loadColorSchemePreference()
 setupQueryManagers()
-void registerAuthSession()
 
 function RootLayout() {
   const navigationRef = useNavigationContainerRef()
-  const user = useAuthStore((state) => state.user)
+  const pathname = usePathname()
+  const { i18n } = useTranslation()
+  const remindersEnabled = useKitchenStore((state) => state.remindersEnabled)
+  const [fontsLoaded, fontError] = useFonts({
+    Nunito_500Medium,
+    Nunito_600SemiBold,
+    Nunito_700Bold,
+    Nunito_800ExtraBold,
+  })
+  useOtaUpdates()
 
   useEffect(() => {
     navigationIntegration.registerNavigationContainer(navigationRef)
   }, [navigationRef])
 
-  const pathname = usePathname()
-
-  useEffect(() => {
-    setMonitoringUser(user)
-    analytics.identify(user?.id ?? null)
-  }, [user])
-
   useEffect(() => {
     analytics.screen(pathname)
   }, [pathname])
 
+  useEffect(() => {
+    if (!fontsLoaded && !fontError) return
+    void SplashScreen.hideAsync()
+    // Consent form (where required) and the iOS tracking prompt, once the UI is visible
+    void initAds()
+  }, [fontsLoaded, fontError])
+
+  // Reminder text follows the app language
+  useEffect(() => {
+    if (remindersEnabled) void scheduleMealReminders()
+  }, [remindersEnabled, i18n.language])
+
+  if (!fontsLoaded && !fontError) return null
+
   return (
     <AppProviders>
-      <AppGate>
-        <RootNavigator />
-      </AppGate>
-    </AppProviders>
-  )
-}
-
-function RootNavigator() {
-  const status = useAuthStore((state) => state.status)
-  useOtaUpdates()
-
-  useEffect(() => {
-    if (status !== 'loading') void SplashScreen.hideAsync()
-  }, [status])
-
-  const signedIn = status === 'signedIn'
-
-  return (
-    <Stack screenOptions={{ headerShown: false }}>
-      <Stack.Protected guard={signedIn}>
+      <Stack screenOptions={{ headerShown: false }}>
         <Stack.Screen name="(app)" />
-      </Stack.Protected>
-      <Stack.Protected guard={!signedIn}>
-        <Stack.Screen name="sign-in" />
-        <Stack.Screen name="sign-up" />
-        <Stack.Screen name="forgot-password" />
-      </Stack.Protected>
-    </Stack>
+        <Stack.Screen name="recipe/[id]/index" />
+        <Stack.Screen
+          name="recipe/[id]/cook"
+          options={{ presentation: 'fullScreenModal', gestureEnabled: false }}
+        />
+        <Stack.Screen name="fridge" />
+        <Stack.Screen name="shopping" />
+      </Stack>
+    </AppProviders>
   )
 }
 

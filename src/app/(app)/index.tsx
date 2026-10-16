@@ -1,18 +1,11 @@
-import { useTranslation } from 'react-i18next'
+import { SafeAreaView } from 'react-native-safe-area-context'
 
-import { Card, Screen, Text } from '@/components/ui'
-import { useAuthStore } from '@/features/auth'
+import { TodayView } from '@/features/today'
 
-export default function HomeScreen() {
-  const { t } = useTranslation()
-  const user = useAuthStore((state) => state.user)
-
+export default function TodayScreen() {
   return (
-    <Screen scroll contentClassName="gap-4">
-      <Text variant="h1">{t('home.greeting', { name: user?.name ?? '' })}</Text>
-      <Card className="p-4">
-        <Text tone="muted">{t('home.subtitle')}</Text>
-      </Card>
-    </Screen>
+    <SafeAreaView edges={['top', 'left', 'right']} className="flex-1 bg-background">
+      <TodayView />
+    </SafeAreaView>
   )
 }

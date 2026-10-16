@@ -1,0 +1,183 @@
+{
+  "common": {
+    "ok": "好的",
+    "cancel": "取消",
+    "confirm": "确认",
+    "retry": "重试",
+    "loading": "加载中…",
+    "back": "返回",
+    "save": "保存",
+    "delete": "删除",
+    "close": "关闭",
+    "clear": "清空",
+    "done": "完成",
+    "dateFormatHint": "请按 YYYY-MM-DD 格式输入日期",
+    "minutes": "{{count}} 分钟",
+    "hoursMinutes": "{{hours}} 小时 {{minutes}} 分钟",
+    "servings_other": "{{count}} 人份"
+  },
+  "tabs": { "today": "今天", "explore": "发现", "saved": "收藏", "settings": "设置" },
+  "meals": { "breakfast": "早餐", "lunch": "午餐", "dinner": "晚餐" },
+  "cuisines": {
+    "all": "全部",
+    "vietnamese": "越南菜",
+    "chinese": "中餐",
+    "korean": "韩餐",
+    "japanese": "日料",
+    "thai": "泰餐",
+    "western": "西餐"
+  },
+  "dishTypes": {
+    "noodles": "面食",
+    "rice": "饭类",
+    "soup": "汤",
+    "main": "主菜",
+    "salad": "沙拉",
+    "snack": "小吃"
+  },
+  "difficulty": { "1": "简单", "2": "中等", "3": "有挑战" },
+  "units": {
+    "g": "克",
+    "ml": "毫升",
+    "piece": "",
+    "tbsp": "汤匙",
+    "tsp": "茶匙",
+    "clove": "瓣",
+    "stalk": "根",
+    "bunch": "把",
+    "slice": "片",
+    "cup": "杯",
+    "pinch": "撮",
+    "toTaste": "适量"
+  },
+  "today": {
+    "greeting": { "morning": "早上好", "afternoon": "下午好", "evening": "晚上好" },
+    "question": {
+      "breakfast": "早餐吃什么？",
+      "lunch": "午饭吃什么？",
+      "dinner": "晚饭吃什么？"
+    },
+    "spin": "转一转！",
+    "spinAgain": "再转一次",
+    "spinsLeft_other": "今天还剩 {{count}} 次免费转盘",
+    "outOfSpins": "今天的免费次数已用完",
+    "watchAd": "看一段短广告，再得 {{count}} 次",
+    "adUnavailable": "暂时没有广告，请稍后再试。",
+    "vegetarian": "素食",
+    "quick": "30 分钟以内",
+    "noMatch": "没有符合条件的菜。换个菜系或餐次试试吧。",
+    "seeRecipe": "查看做法",
+    "tapToSpin": "点一下按钮，让转盘帮你决定吃什么",
+    "fridgeTitle": "冰箱里有什么？",
+    "fridgeSubtitle": "选出现有食材，帮你找菜",
+    "shoppingTitle": "购物清单",
+    "shoppingSubtitle_other": "要买 {{count}} 样"
+  },
+  "recipe": {
+    "ingredients": "食材",
+    "steps": "做法",
+    "people": "人数",
+    "startCooking": "开始做菜",
+    "addMissing": "加入购物清单",
+    "addedToShopping_other": "已将 {{count}} 样加入购物清单",
+    "marinate": "+ 腌制 {{time}}",
+    "favoriteAdded": "已收藏",
+    "favoriteRemoved": "已取消收藏",
+    "notFound": "找不到这道菜。",
+    "translationNote": "在翻译完成前，做法会以英文显示。"
+  },
+  "cook": {
+    "step": "第 {{current}} 步，共 {{total}} 步",
+    "previous": "上一步",
+    "next": "下一步",
+    "finish": "完成",
+    "startTimer": "开始计时",
+    "pauseTimer": "暂停",
+    "resetTimer": "重置",
+    "timerDone": "时间到！",
+    "doneTitle": "开饭啦！🎉",
+    "doneMessage": "你做好了{{name}}，已保存到记录中。",
+    "exit": "退出烹饪模式？",
+    "exitMessage": "这道菜的进度不会被保存。"
+  },
+  "fridge": {
+    "title": "冰箱里有什么？",
+    "subtitle": "选出你现有的食材。盐、糖、油、蒜等基础调料默认已有。",
+    "search": "搜索食材",
+    "selected_other": "已选 {{count}} 样",
+    "find": "找菜",
+    "groups": {
+      "protein": "肉、鱼、蛋",
+      "vegetable": "蔬菜水果",
+      "staple": "米面等主食",
+      "dairy": "奶制品",
+      "seasoning": "酱料调味"
+    },
+    "readyToCook": "马上能做",
+    "almost": "差一点点",
+    "missing": "还缺：{{items}}",
+    "resultsTitle": "你可以做的菜",
+    "noResults": "暂时没有合适的菜，再多选几样食材吧。",
+    "pickPrompt": "至少选择一样食材来查看菜品"
+  },
+  "explore": {
+    "title": "发现",
+    "search": "搜索菜品",
+    "count_other": "{{count}} 道菜",
+    "empty": "没有找到菜品"
+  },
+  "saved": {
+    "title": "收藏",
+    "favorites": "我的收藏",
+    "history": "最近做过",
+    "emptyFavorites": "点一下菜谱上的爱心即可收藏到这里",
+    "emptyHistory": "你做过的菜会显示在这里"
+  },
+  "shopping": {
+    "title": "购物清单",
+    "empty": "清单是空的。可以从菜谱里加入缺少的食材。",
+    "clearChecked": "删除已勾选",
+    "clearAll": "清空清单"
+  },
+  "settings": {
+    "title": "设置",
+    "appearance": "外观",
+    "language": "语言",
+    "version": "版本",
+    "environment": "环境",
+    "colorScheme": { "system": "跟随系统", "light": "浅色", "dark": "深色" },
+    "reminders": "用餐提醒",
+    "remindersHint": "在 10:30 和 16:30 轻轻提醒你",
+    "remindersDenied": "通知已关闭，请在手机设置中开启。",
+    "privacy": "广告隐私选项",
+    "disclaimer": "菜谱仅供家庭烹饪参考。请注意过敏原，肉类和蛋类请彻底煮熟。"
+  },
+  "reminders": {
+    "lunchTitle": "午饭吃什么？🍜",
+    "lunchBody": "转一下转盘，几秒钟就决定。",
+    "dinnerTitle": "晚饭吃什么？🍲",
+    "dinnerBody": "不知道做什么？让转盘帮你选。"
+  },
+  "validation": { "required": "此项为必填" },
+  "errors": {
+    "network": "没有网络连接，请检查网络。",
+    "timeout": "请求超时，请重试。",
+    "unauthorized": "登录已过期。",
+    "server": "服务器出了点问题，请稍后再试。",
+    "unknown": "出错了，请重试。",
+    "notFound": "此页面不存在。",
+    "goHome": "返回首页",
+    "boundaryTitle": "出错了"
+  },
+  "states": {
+    "errorTitle": "无法加载数据",
+    "offline": "当前处于离线状态",
+    "emptyTitle": "这里还没有内容"
+  },
+  "ota": {
+    "title": "更新已就绪",
+    "message": "新版本已下载完成，是否重启以使用？",
+    "restart": "重启",
+    "later": "稍后"
+  }
+}

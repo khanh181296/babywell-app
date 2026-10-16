@@ -6,28 +6,10 @@ const firebasePlugins: NonNullable<ExpoConfig['plugins']> = clientEnv.FIREBASE_E
   ? [
       '@react-native-firebase/app',
       ['@react-native-firebase/analytics', { ios: { withoutAdIdSupport: true } }],
-      '@react-native-firebase/auth',
       // React Native Firebase resolves the Apple SDK with SPM, which needs dynamic frameworks.
       ['expo-build-properties', { ios: { useFrameworks: 'dynamic' } }],
     ]
   : []
-
-// Google Sign-In on iOS needs the reversed iOS client ID as a URL scheme.
-const googleIosUrlScheme = clientEnv.GOOGLE_IOS_CLIENT_ID
-  ? `com.googleusercontent.apps.${clientEnv.GOOGLE_IOS_CLIENT_ID.replace('.apps.googleusercontent.com', '')}`
-  : undefined
-
-const socialPlugins: NonNullable<ExpoConfig['plugins']> = [
-  ...(googleIosUrlScheme
-    ? [
-        ['@react-native-google-signin/google-signin', { iosUrlScheme: googleIosUrlScheme }] as [
-          string,
-          unknown,
-        ],
-      ]
-    : []),
-  ...(clientEnv.APPLE_SIGN_IN ? ['expo-apple-authentication'] : []),
-]
 
 export default ({ config }: ConfigContext): ExpoConfig => ({
   ...config,
@@ -47,16 +29,14 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   ios: {
     bundleIdentifier: appIdentity.bundleId,
     googleServicesFile: buildTimeEnv.GOOGLE_SERVICE_INFO_PLIST,
-    icon: './assets/expo.icon',
     supportsTablet: false,
-    usesAppleSignIn: clientEnv.APPLE_SIGN_IN,
     config: { usesNonExemptEncryption: false },
   },
   android: {
     package: appIdentity.bundleId,
     googleServicesFile: buildTimeEnv.GOOGLE_SERVICES_JSON,
     adaptiveIcon: {
-      backgroundColor: '#E6F4FE',
+      backgroundColor: '#FF7F55',
       foregroundImage: './assets/images/android-icon-foreground.png',
       backgroundImage: './assets/images/android-icon-background.png',
       monochromeImage: './assets/images/android-icon-monochrome.png',
@@ -72,10 +52,10 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     [
       'expo-splash-screen',
       {
-        backgroundColor: '#FFFFFF',
+        backgroundColor: '#FFFAF3',
         image: './assets/images/splash-icon.png',
         imageWidth: 76,
-        dark: { backgroundColor: '#020617', image: './assets/images/splash-icon.png' },
+        dark: { backgroundColor: '#1E1714', image: './assets/images/splash-icon.png' },
       },
     ],
     [
@@ -83,9 +63,25 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
       { organization: buildTimeEnv.SENTRY_ORG, project: buildTimeEnv.SENTRY_PROJECT },
     ],
     'expo-secure-store',
-    ['expo-notifications', { color: '#2563EB' }],
+    ['expo-notifications', { color: '#FF7849' }],
+    [
+      'react-native-google-mobile-ads',
+      {
+        androidAppId: buildTimeEnv.ADMOB_ANDROID_APP_ID,
+        iosAppId: buildTimeEnv.ADMOB_IOS_APP_ID,
+        delayAppMeasurementInit: true,
+        userTrackingUsageDescription:
+          'This identifier is used to show you more relevant ads. Your recipes and lists stay on your device.',
+      },
+    ],
+    [
+      'expo-tracking-transparency',
+      {
+        userTrackingPermission:
+          'This identifier is used to show you more relevant ads. Your recipes and lists stay on your device.',
+      },
+    ],
     ...firebasePlugins,
-    ...socialPlugins,
     'expo-localization',
   ],
   experiments: {

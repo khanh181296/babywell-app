@@ -1,17 +1,12 @@
 import { Tabs } from 'expo-router'
-import { House, NotebookPen, Settings } from 'lucide-react-native'
+import { Compass, Heart, Settings, Sparkles } from 'lucide-react-native'
 import { useTranslation } from 'react-i18next'
 
-import { useMe } from '@/features/auth'
-import { useNotificationNavigation, usePushRegistration } from '@/features/notifications'
 import { useThemeColors } from '@/lib/theme'
 
 export default function AppLayout() {
   const { t } = useTranslation()
   const { colors } = useThemeColors()
-  useMe()
-  usePushRegistration()
-  useNotificationNavigation()
 
   return (
     <Tabs
@@ -19,22 +14,37 @@ export default function AppLayout() {
         headerShown: false,
         tabBarActiveTintColor: colors.primary,
         tabBarInactiveTintColor: colors['muted-foreground'],
-        tabBarStyle: { backgroundColor: colors.card, borderTopColor: colors.border },
+        tabBarLabelStyle: { fontFamily: 'Nunito_700Bold', fontSize: 12 },
+        tabBarStyle: {
+          backgroundColor: colors.card,
+          borderTopColor: colors.border,
+          height: 64,
+          paddingTop: 6,
+        },
       }}
     >
       <Tabs.Screen
         name="index"
         options={{
-          title: t('tabs.home'),
-          tabBarIcon: ({ color, size }) => <House color={color} size={size} />,
+          title: t('tabs.today'),
+          tabBarButtonTestID: 'tab-today',
+          tabBarIcon: ({ color, size }) => <Sparkles color={color} size={size} />,
         }}
       />
       <Tabs.Screen
-        name="notes"
+        name="explore"
         options={{
-          title: t('tabs.notes'),
-          tabBarButtonTestID: 'tab-notes',
-          tabBarIcon: ({ color, size }) => <NotebookPen color={color} size={size} />,
+          title: t('tabs.explore'),
+          tabBarButtonTestID: 'tab-explore',
+          tabBarIcon: ({ color, size }) => <Compass color={color} size={size} />,
+        }}
+      />
+      <Tabs.Screen
+        name="saved"
+        options={{
+          title: t('tabs.saved'),
+          tabBarButtonTestID: 'tab-saved',
+          tabBarIcon: ({ color, size }) => <Heart color={color} size={size} />,
         }}
       />
       <Tabs.Screen

@@ -10,9 +10,12 @@ jest.mock('expo-constants', () => ({
           USE_MOCK_API: false,
           SENTRY_DSN: '',
           FIREBASE_ENABLED: false,
-          GOOGLE_WEB_CLIENT_ID: '',
-          GOOGLE_IOS_CLIENT_ID: '',
-          APPLE_SIGN_IN: false,
+          ADMOB_BANNER_ANDROID: '',
+          ADMOB_BANNER_IOS: '',
+          ADMOB_REWARDED_ANDROID: '',
+          ADMOB_REWARDED_IOS: '',
+          ADMOB_INTERSTITIAL_ANDROID: '',
+          ADMOB_INTERSTITIAL_IOS: '',
         },
       },
     },
@@ -66,3 +69,18 @@ jest.mock('react-native-reanimated', () => require('react-native-reanimated/mock
 
 // Icons are irrelevant in unit tests and lucide ships ESM-only builds.
 jest.mock('lucide-react-native', () => new Proxy({}, { get: () => () => null }))
+
+// Native-only services; screens just need them to be callable.
+jest.mock('@/lib/ads', () => ({
+  AdBanner: () => null,
+  initAds: jest.fn(async () => false),
+  showRewardedAd: jest.fn(async () => false),
+  maybeShowInterstitial: jest.fn(async () => {}),
+  privacyOptionsRequired: jest.fn(async () => false),
+  showPrivacyOptions: jest.fn(async () => {}),
+}))
+jest.mock('@/lib/reminders', () => ({
+  enableMealReminders: jest.fn(async () => true),
+  scheduleMealReminders: jest.fn(async () => {}),
+  disableMealReminders: jest.fn(async () => {}),
+}))

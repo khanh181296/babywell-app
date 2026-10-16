@@ -3,10 +3,10 @@ import { useTranslation } from 'react-i18next'
 import { Card, Divider, Screen, Text } from '@/components/ui'
 import {
   AboutSection,
-  AccountSection,
   AppearanceSection,
   LanguageItem,
-  NotificationsItem,
+  PrivacyItem,
+  RemindersItem,
 } from '@/features/settings'
 
 export default function SettingsScreen() {
@@ -19,10 +19,13 @@ export default function SettingsScreen() {
       <Card>
         <LanguageItem />
         <Divider className="ml-12" />
-        <NotificationsItem />
+        <RemindersItem />
+        <PrivacyItem />
       </Card>
-      <AccountSection />
       <AboutSection />
+      <Text variant="caption" tone="muted" className="px-2 text-center">
+        {t('settings.disclaimer')}
+      </Text>
     </Screen>
   )
 }

@@ -1,5 +1,5 @@
 export { AboutSection } from './components/about-section'
-export { AccountSection } from './components/account-section'
 export { AppearanceSection } from './components/appearance-section'
 export { LanguageItem } from './components/language-item'
-export { NotificationsItem } from './components/notifications-item'
+export { PrivacyItem } from './components/privacy-item'
+export { RemindersItem } from './components/reminders-item'

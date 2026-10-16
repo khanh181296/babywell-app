@@ -1,0 +1,187 @@
+{
+  "common": {
+    "ok": "OK",
+    "cancel": "キャンセル",
+    "confirm": "確認",
+    "retry": "再試行",
+    "loading": "読み込み中…",
+    "back": "戻る",
+    "save": "保存",
+    "delete": "削除",
+    "close": "閉じる",
+    "clear": "クリア",
+    "done": "完了",
+    "dateFormatHint": "日付は YYYY-MM-DD の形式で入力してください",
+    "minutes": "{{count}}分",
+    "hoursMinutes": "{{hours}}時間{{minutes}}分",
+    "servings_other": "{{count}}人分"
+  },
+  "tabs": { "today": "今日", "explore": "さがす", "saved": "保存済み", "settings": "設定" },
+  "meals": { "breakfast": "朝ごはん", "lunch": "昼ごはん", "dinner": "夜ごはん" },
+  "cuisines": {
+    "all": "すべて",
+    "vietnamese": "ベトナム",
+    "chinese": "中華",
+    "korean": "韓国",
+    "japanese": "和食",
+    "thai": "タイ",
+    "western": "洋食"
+  },
+  "dishTypes": {
+    "noodles": "麺",
+    "rice": "ごはんもの",
+    "soup": "スープ・汁物",
+    "main": "おかず",
+    "salad": "サラダ",
+    "snack": "軽食"
+  },
+  "difficulty": { "1": "かんたん", "2": "ふつう", "3": "むずかしい" },
+  "units": {
+    "g": "g",
+    "ml": "ml",
+    "piece": "",
+    "tbsp": "大さじ",
+    "tsp": "小さじ",
+    "clove": "かけ",
+    "stalk": "本",
+    "bunch": "束",
+    "slice": "枚",
+    "cup": "カップ",
+    "pinch": "ひとつまみ",
+    "toTaste": "適量"
+  },
+  "today": {
+    "greeting": {
+      "morning": "おはようございます",
+      "afternoon": "こんにちは",
+      "evening": "こんばんは"
+    },
+    "question": {
+      "breakfast": "朝ごはん、何にする？",
+      "lunch": "お昼、何にする？",
+      "dinner": "夜ごはん、何にする？"
+    },
+    "spin": "回す！",
+    "spinAgain": "もう一回",
+    "spinsLeft_other": "今日の無料ルーレット：残り{{count}}回",
+    "outOfSpins": "今日の無料ルーレットを使い切りました",
+    "watchAd": "短い広告を見て{{count}}回追加",
+    "adUnavailable": "現在、広告がありません。少し時間をおいてお試しください。",
+    "vegetarian": "ベジタリアン",
+    "quick": "30分以内",
+    "noMatch": "条件に合う料理がありません。別の国や食事を選んでみてください。",
+    "seeRecipe": "レシピを見る",
+    "tapToSpin": "ボタンを押して、今日のごはんを運まかせで決めよう",
+    "fridgeTitle": "冷蔵庫に何がある？",
+    "fridgeSubtitle": "ある材料を選ぶと料理を探します",
+    "shoppingTitle": "買い物リスト",
+    "shoppingSubtitle_other": "買うもの{{count}}点"
+  },
+  "recipe": {
+    "ingredients": "材料",
+    "steps": "作り方",
+    "people": "人数",
+    "startCooking": "料理をはじめる",
+    "addMissing": "買い物リストに追加",
+    "addedToShopping_other": "買い物リストに{{count}}点追加しました",
+    "marinate": "+ 漬け込み{{time}}",
+    "favoriteAdded": "お気に入りに保存しました",
+    "favoriteRemoved": "お気に入りから削除しました",
+    "notFound": "このレシピは見つかりません。",
+    "translationNote": "翻訳が完了するまで、作り方は英語で表示されます。"
+  },
+  "cook": {
+    "step": "ステップ {{current}}/{{total}}",
+    "previous": "前へ",
+    "next": "次のステップ",
+    "finish": "完成",
+    "startTimer": "タイマー開始",
+    "pauseTimer": "一時停止",
+    "resetTimer": "リセット",
+    "timerDone": "時間です！",
+    "doneTitle": "めしあがれ！🎉",
+    "doneMessage": "{{name}}が完成しました。履歴に保存しました。",
+    "exit": "料理モードを終了しますか？",
+    "exitMessage": "このレシピの進み具合は保存されません。"
+  },
+  "fridge": {
+    "title": "冷蔵庫に何がある？",
+    "subtitle": "手元にある材料を選んでください。塩・砂糖・油・にんにくなどの基本はあるものとします。",
+    "search": "材料を検索",
+    "selected_other": "{{count}}個選択中",
+    "find": "料理を探す",
+    "groups": {
+      "protein": "肉・魚・卵",
+      "vegetable": "野菜・果物",
+      "staple": "米・麺など",
+      "dairy": "乳製品",
+      "seasoning": "ソース・調味料"
+    },
+    "readyToCook": "すぐ作れる",
+    "almost": "あと少し",
+    "missing": "足りないもの：{{items}}",
+    "resultsTitle": "作れる料理",
+    "noResults": "まだ合う料理がありません。材料をもう少し追加してください。",
+    "pickPrompt": "材料を1つ以上選んでください"
+  },
+  "explore": {
+    "title": "さがす",
+    "search": "料理を検索",
+    "count_other": "{{count}}品",
+    "empty": "料理が見つかりません"
+  },
+  "saved": {
+    "title": "保存済み",
+    "favorites": "お気に入り",
+    "history": "最近作った料理",
+    "emptyFavorites": "レシピのハートをタップするとここに保存されます",
+    "emptyHistory": "作った料理がここに表示されます"
+  },
+  "shopping": {
+    "title": "買い物リスト",
+    "empty": "リストは空です。レシピから足りない材料を追加しましょう。",
+    "clearChecked": "チェック済みを削除",
+    "clearAll": "リストを空にする"
+  },
+  "settings": {
+    "title": "設定",
+    "appearance": "外観",
+    "language": "言語",
+    "version": "バージョン",
+    "environment": "環境",
+    "colorScheme": { "system": "システム", "light": "ライト", "dark": "ダーク" },
+    "reminders": "ごはんリマインダー",
+    "remindersHint": "10:30と16:30にそっとお知らせ",
+    "remindersDenied": "通知がオフです。端末の設定でオンにしてください。",
+    "privacy": "広告のプライバシー設定",
+    "disclaimer": "レシピは家庭料理の参考です。アレルギーに注意し、肉や卵は十分に加熱してください。"
+  },
+  "reminders": {
+    "lunchTitle": "お昼、何にする？🍜",
+    "lunchBody": "ルーレットを回して数秒で決めよう。",
+    "dinnerTitle": "夜ごはん、何にする？🍲",
+    "dinnerBody": "迷ったらルーレットにおまかせ。"
+  },
+  "validation": { "required": "必須項目です" },
+  "errors": {
+    "network": "インターネットに接続されていません。ネットワークを確認してください。",
+    "timeout": "タイムアウトしました。もう一度お試しください。",
+    "unauthorized": "セッションの有効期限が切れました。",
+    "server": "サーバーで問題が発生しました。しばらくしてからお試しください。",
+    "unknown": "問題が発生しました。もう一度お試しください。",
+    "notFound": "この画面は存在しません。",
+    "goHome": "ホームへ",
+    "boundaryTitle": "問題が発生しました"
+  },
+  "states": {
+    "errorTitle": "データを読み込めませんでした",
+    "offline": "オフラインです",
+    "emptyTitle": "まだ何もありません"
+  },
+  "ota": {
+    "title": "アップデートの準備ができました",
+    "message": "新しいバージョンをダウンロードしました。再起動して適用しますか？",
+    "restart": "再起動",
+    "later": "あとで"
+  }
+}

@@ -8,56 +8,164 @@
     "back": "Back",
     "save": "Save",
     "delete": "Delete",
-    "dateFormatHint": "Type the date as YYYY-MM-DD"
+    "close": "Close",
+    "clear": "Clear",
+    "done": "Done",
+    "dateFormatHint": "Type the date as YYYY-MM-DD",
+    "minutes": "{{count}} min",
+    "hoursMinutes": "{{hours}} h {{minutes}} min",
+    "servings_one": "{{count}} serving",
+    "servings_other": "{{count}} servings"
   },
   "tabs": {
-    "home": "Home",
-    "settings": "Settings",
-    "notes": "Notes"
+    "today": "Today",
+    "explore": "Explore",
+    "saved": "Saved",
+    "settings": "Settings"
   },
-  "auth": {
-    "signInTitle": "Welcome back",
-    "signInSubtitle": "Sign in to continue",
-    "email": "Email",
-    "emailPlaceholder": "you@example.com",
-    "password": "Password",
-    "passwordPlaceholder": "Your password",
-    "signIn": "Sign in",
-    "signOut": "Sign out",
-    "signOutConfirm": "Do you want to sign out?",
-    "mockHint": "Mock API is on: any email and an 8+ character password works.",
-    "forgotPasswordLink": "Forgot password?",
-    "noAccount": "Don't have an account?",
-    "signUpLink": "Sign up",
-    "haveAccount": "Already have an account?",
-    "signInLink": "Sign in",
-    "signUpTitle": "Create an account",
-    "signUpSubtitle": "Start in less than a minute",
-    "name": "Full name",
-    "namePlaceholder": "Your name",
-    "confirmPassword": "Confirm password",
-    "confirmPasswordPlaceholder": "Re-enter your password",
-    "signUp": "Create account",
-    "forgotTitle": "Forgot password",
-    "forgotSubtitle": "Enter your email and we will send you a link to reset your password.",
-    "sendResetLink": "Send reset link",
-    "resetSentTitle": "Check your email",
-    "resetSentMessage": "If an account exists for {{email}}, a password reset link is on its way.",
-    "backToSignIn": "Back to sign in",
-    "mockSignUpHint": "Mock API: taken@example.com simulates an email that is already registered.",
-    "continueWithGoogle": "Continue with Google",
-    "continueWithApple": "Continue with Apple",
-    "or": "or"
+  "meals": {
+    "breakfast": "Breakfast",
+    "lunch": "Lunch",
+    "dinner": "Dinner"
   },
-  "home": {
-    "greeting": "Hello, {{name}}",
-    "subtitle": "Your app starts here."
+  "cuisines": {
+    "all": "All",
+    "vietnamese": "Vietnamese",
+    "chinese": "Chinese",
+    "korean": "Korean",
+    "japanese": "Japanese",
+    "thai": "Thai",
+    "western": "Western"
+  },
+  "dishTypes": {
+    "noodles": "Noodles",
+    "rice": "Rice",
+    "soup": "Soup",
+    "main": "Main",
+    "salad": "Salad",
+    "snack": "Snack"
+  },
+  "difficulty": {
+    "1": "Easy",
+    "2": "Medium",
+    "3": "Challenging"
+  },
+  "units": {
+    "g": "g",
+    "ml": "ml",
+    "piece": "",
+    "tbsp": "tbsp",
+    "tsp": "tsp",
+    "clove": "cloves",
+    "stalk": "stalks",
+    "bunch": "bunch",
+    "slice": "slices",
+    "cup": "cups",
+    "pinch": "pinch",
+    "toTaste": "to taste"
+  },
+  "today": {
+    "greeting": {
+      "morning": "Good morning",
+      "afternoon": "Good afternoon",
+      "evening": "Good evening"
+    },
+    "question": {
+      "breakfast": "What's for breakfast?",
+      "lunch": "What's for lunch?",
+      "dinner": "What's for dinner?"
+    },
+    "spin": "Spin!",
+    "spinAgain": "Spin again",
+    "spinsLeft_one": "{{count}} free spin left today",
+    "spinsLeft_other": "{{count}} free spins left today",
+    "outOfSpins": "You're out of free spins for today",
+    "watchAd": "Watch a short ad for {{count}} more spins",
+    "adUnavailable": "No ad is available right now. Please try again in a moment.",
+    "vegetarian": "Vegetarian",
+    "quick": "Under 30 min",
+    "noMatch": "No dish matches these choices. Try another cuisine or meal.",
+    "seeRecipe": "See recipe",
+    "tapToSpin": "Tap the button and let fate pick your meal",
+    "fridgeTitle": "What's in my fridge?",
+    "fridgeSubtitle": "Pick what you have, we'll find dishes",
+    "shoppingTitle": "Shopping list",
+    "shoppingSubtitle_one": "{{count}} item to buy",
+    "shoppingSubtitle_other": "{{count}} items to buy"
+  },
+  "recipe": {
+    "ingredients": "Ingredients",
+    "steps": "Steps",
+    "people": "People",
+    "startCooking": "Start cooking",
+    "addMissing": "Add to shopping list",
+    "addedToShopping_one": "Added {{count}} item to your shopping list",
+    "addedToShopping_other": "Added {{count}} items to your shopping list",
+    "marinate": "+ {{time}} marinating",
+    "favoriteAdded": "Saved to favorites",
+    "favoriteRemoved": "Removed from favorites",
+    "notFound": "This recipe could not be found.",
+    "translationNote": "Steps are shown in English until this language is translated."
+  },
+  "cook": {
+    "step": "Step {{current}} of {{total}}",
+    "previous": "Previous",
+    "next": "Next step",
+    "finish": "Finish",
+    "startTimer": "Start timer",
+    "pauseTimer": "Pause",
+    "resetTimer": "Reset",
+    "timerDone": "Time's up!",
+    "doneTitle": "Enjoy your meal! 🎉",
+    "doneMessage": "You cooked {{name}}. It's saved in your history.",
+    "exit": "Exit cooking mode?",
+    "exitMessage": "Your progress on this recipe will not be saved."
+  },
+  "fridge": {
+    "title": "What's in my fridge?",
+    "subtitle": "Select what you have. Basics like salt, sugar, oil and garlic are assumed.",
+    "search": "Search ingredients",
+    "selected_one": "{{count}} selected",
+    "selected_other": "{{count}} selected",
+    "find": "Find dishes",
+    "groups": {
+      "protein": "Meat, fish & eggs",
+      "vegetable": "Vegetables & fruit",
+      "staple": "Rice, noodles & more",
+      "dairy": "Dairy",
+      "seasoning": "Sauces & spices"
+    },
+    "readyToCook": "Ready to cook",
+    "almost": "Almost there",
+    "missing": "Missing: {{items}}",
+    "resultsTitle": "Dishes you can make",
+    "noResults": "No match yet. Add a few more ingredients.",
+    "pickPrompt": "Pick at least one ingredient to see dishes"
+  },
+  "explore": {
+    "title": "Explore",
+    "search": "Search dishes",
+    "count_one": "{{count}} dish",
+    "count_other": "{{count}} dishes",
+    "empty": "No dishes found"
+  },
+  "saved": {
+    "title": "Saved",
+    "favorites": "Favorites",
+    "history": "Cooked recently",
+    "emptyFavorites": "Tap the heart on a recipe to keep it here",
+    "emptyHistory": "Dishes you cook will show up here"
+  },
+  "shopping": {
+    "title": "Shopping list",
+    "empty": "Your list is empty. Add missing ingredients from a recipe.",
+    "clearChecked": "Remove checked items",
+    "clearAll": "Clear list"
   },
   "settings": {
     "title": "Settings",
     "appearance": "Appearance",
     "language": "Language",
-    "account": "Account",
     "version": "Version",
     "environment": "Environment",
     "colorScheme": {
@@ -65,20 +173,25 @@
       "light": "Light",
       "dark": "Dark"
     },
-    "notifications": "Notifications"
+    "reminders": "Meal reminders",
+    "remindersHint": "A gentle nudge at 10:30 and 16:30",
+    "remindersDenied": "Notifications are off. Turn them on in your phone settings.",
+    "privacy": "Ad privacy choices",
+    "disclaimer": "Recipes are for home cooking guidance. Check allergens and cook meat and eggs thoroughly."
+  },
+  "reminders": {
+    "lunchTitle": "What's for lunch? 🍜",
+    "lunchBody": "Spin the wheel and decide in seconds.",
+    "dinnerTitle": "What's for dinner? 🍲",
+    "dinnerBody": "Not sure what to cook? Let the wheel choose."
   },
   "validation": {
-    "required": "This field is required",
-    "email": "Invalid email address",
-    "passwordMin": "Password must be at least 8 characters",
-    "nameMin": "Name must be at least 2 characters",
-    "passwordMismatch": "Passwords do not match",
-    "tooLong": "This is too long"
+    "required": "This field is required"
   },
   "errors": {
     "network": "No internet connection. Please check your network.",
     "timeout": "The request timed out. Please try again.",
-    "unauthorized": "Your session has expired. Please sign in again.",
+    "unauthorized": "Your session has expired.",
     "server": "The server ran into a problem. Please try again later.",
     "unknown": "Something went wrong. Please try again.",
     "notFound": "This screen does not exist.",
@@ -90,32 +203,10 @@
     "offline": "You are offline",
     "emptyTitle": "Nothing here yet"
   },
-  "notes": {
-    "title": "Notes",
-    "detailTitle": "Edit note",
-    "create": "New note",
-    "titleLabel": "Title",
-    "titlePlaceholder": "What is it about?",
-    "contentLabel": "Content",
-    "contentPlaceholder": "Write something…",
-    "emptyTitle": "No notes yet",
-    "emptyDescription": "Your notes will show up here.",
-    "created": "Note created",
-    "updated": "Note saved",
-    "deleteTitle": "Delete this note?",
-    "deleteMessage": "This cannot be undone."
-  },
   "ota": {
     "title": "Update ready",
     "message": "A new version has been downloaded. Restart to use it?",
     "restart": "Restart",
     "later": "Later"
-  },
-  "appGate": {
-    "updateTitle": "Update required",
-    "updateMessage": "This version is no longer supported. Please update to continue.",
-    "updateAction": "Update now",
-    "maintenanceTitle": "Under maintenance",
-    "maintenanceMessage": "We are improving the service. Please come back shortly."
   }
 }

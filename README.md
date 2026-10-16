@@ -1,19 +1,41 @@
-# Expo Base
+# MealSpin – What to eat today (Hôm Nay Ăn Gì)
 
-Base React Native dùng Expo, tổ chức theo feature, sẵn sàng làm production.
+App giúp trả lời câu hỏi "hôm nay ăn gì": vòng quay chọn món theo bữa và theo nền ẩm thực,
+tìm món từ nguyên liệu trong tủ lạnh, chế độ nấu từng bước có hẹn giờ, danh sách đi chợ.
+Không cần tài khoản, không cần server. Kiếm tiền bằng quảng cáo AdMob.
 
-|              |                                                                                                 |
-| ------------ | ----------------------------------------------------------------------------------------------- |
-| Runtime      | Expo SDK 57 · React Native 0.86 (New Architecture) · React 19.2 · React Compiler                |
-| Điều hướng   | Expo Router (typed routes, `Stack.Protected` cho auth)                                          |
-| Style        | NativeWind 4 + Tailwind 3, token màu light/dark qua CSS variables                               |
-| State        | Zustand 5 (client state) · TanStack Query 5 (server state)                                      |
-| API          | Axios: interceptor gắn token, refresh token single-flight, lỗi chuẩn hoá `ApiError`             |
-| Form         | react-hook-form + zod 4                                                                         |
-| Storage      | `expo-secure-store` cho token · MMKV 4 cho cache và cài đặt                                     |
-| i18n         | i18next, có type an toàn, tự nhận ngôn ngữ máy (en, vi)                                         |
-| Theo dõi lỗi | Sentry (chỉ bật ở staging/production khi có DSN)                                                |
-| Tooling      | pnpm 10 · TypeScript strict · ESLint 9 flat + Prettier · Jest + RNTL · husky + commitlint · EAS |
+Dựng từ [expo-base](https://github.com/khanh181296/expo-base) (remote `base` để kéo cập nhật: `git fetch base && git merge base/main`).
+
+## Tính năng
+
+| Màn            | Mô tả                                                                                                                                                                   |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Hôm nay        | Vòng quay 8 món theo bữa (tự chọn theo giờ), lọc theo nước, món chay, dưới 30 phút. 5 lượt miễn phí/ngày, xem quảng cáo thưởng +5 lượt. Tránh món đã nấu 3 ngày gần đây |
+| Khám phá       | Tìm kiếm theo tên (mọi ngôn ngữ), lọc nước và bữa                                                                                                                       |
+| Chi tiết món   | Chỉnh số người ăn (định lượng tự tính), đánh dấu đồ đã có, thêm phần thiếu vào danh sách đi chợ                                                                         |
+| Chế độ nấu     | Từng bước chữ to, hẹn giờ theo bước, giữ màn hình sáng, lưu lịch sử khi xong                                                                                            |
+| Tủ lạnh có gì? | Chọn nguyên liệu, xếp hạng món nấu được ngay / thiếu ít nhất (bỏ qua gia vị cơ bản)                                                                                     |
+| Đã lưu         | Món yêu thích và đã nấu gần đây                                                                                                                                         |
+| Cài đặt        | Sáng/tối, 6 ngôn ngữ, nhắc giờ ăn 10:30 và 16:30, quyền riêng tư quảng cáo (EU)                                                                                         |
+
+- **Ngôn ngữ:** tiếng Anh (mặc định), Việt, Tây Ban Nha, Hàn, Nhật, Trung giản thể. Giao diện và tên món đủ 6 thứ tiếng;
+  mô tả và cách làm có tiếng Anh + tiếng Việt, ngôn ngữ khác tạm hiện tiếng Anh (có ghi chú). Test bắt buộc 6 file dịch đủ khoá.
+- **Dữ liệu món:** `src/features/recipes/data/recipes/<cuisine>.ts` (36 món). Mỗi món là phiên bản riêng, định lượng đối chiếu nhiều nguồn,
+  câu chữ tự viết. Ghi chú nguồn đã tham khảo (nội bộ, không hiện trong app): `docs/recipe-research.md`.
+  Thêm món: thêm vào file của nền ẩm thực, nguyên liệu mới thêm vào `data/ingredients.ts` (6 ngôn ngữ). Test kiểm tra id và nguyên liệu.
+- **Quảng cáo:** `src/lib/ads` (UMP consent → ATT → SDK). Mặc định mã test của Google; bản dev luôn dùng mã test.
+  Điền `ADMOB_*` trong `.env.production` khi có tài khoản AdMob.
+- **Ảnh món:** emoji trên nền pastel theo nước (không dùng ảnh có bản quyền). Icon app sinh từ SVG (vòng quay mặt cười).
+
+## Trước khi lên store
+
+- [ ] Tạo app trên AdMob, điền `ADMOB_ANDROID_APP_ID` và 3 mã quảng cáo Android vào `.env.production`
+- [ ] `eas init` cho project này (đang chưa gắn EAS), rồi `pnpm build:production`
+- [ ] Trang chính sách quyền riêng tư (bắt buộc khi có quảng cáo)
+- [ ] Ảnh chụp màn hình store, mô tả ngắn/dài theo từng ngôn ngữ
+- [ ] Google Play: tài khoản cá nhân mới cần thử nghiệm kín 12 người trong 14 ngày
+
+## Từ expo-base
 
 ## Bắt đầu
 

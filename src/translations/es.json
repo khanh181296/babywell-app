@@ -1,0 +1,193 @@
+{
+  "common": {
+    "ok": "OK",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "retry": "Reintentar",
+    "loading": "Cargando…",
+    "back": "Atrás",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "close": "Cerrar",
+    "clear": "Borrar",
+    "done": "Listo",
+    "dateFormatHint": "Escribe la fecha como AAAA-MM-DD",
+    "minutes": "{{count}} min",
+    "hoursMinutes": "{{hours}} h {{minutes}} min",
+    "servings_one": "{{count}} porción",
+    "servings_other": "{{count}} porciones"
+  },
+  "tabs": { "today": "Hoy", "explore": "Explorar", "saved": "Guardados", "settings": "Ajustes" },
+  "meals": { "breakfast": "Desayuno", "lunch": "Almuerzo", "dinner": "Cena" },
+  "cuisines": {
+    "all": "Todas",
+    "vietnamese": "Vietnamita",
+    "chinese": "China",
+    "korean": "Coreana",
+    "japanese": "Japonesa",
+    "thai": "Tailandesa",
+    "western": "Occidental"
+  },
+  "dishTypes": {
+    "noodles": "Fideos",
+    "rice": "Arroz",
+    "soup": "Sopa",
+    "main": "Plato principal",
+    "salad": "Ensalada",
+    "snack": "Snack"
+  },
+  "difficulty": { "1": "Fácil", "2": "Media", "3": "Difícil" },
+  "units": {
+    "g": "g",
+    "ml": "ml",
+    "piece": "",
+    "tbsp": "cda",
+    "tsp": "cdta",
+    "clove": "dientes",
+    "stalk": "tallos",
+    "bunch": "manojo",
+    "slice": "rodajas",
+    "cup": "tazas",
+    "pinch": "pizca",
+    "toTaste": "al gusto"
+  },
+  "today": {
+    "greeting": {
+      "morning": "Buenos días",
+      "afternoon": "Buenas tardes",
+      "evening": "Buenas noches"
+    },
+    "question": {
+      "breakfast": "¿Qué desayunamos?",
+      "lunch": "¿Qué comemos hoy?",
+      "dinner": "¿Qué cenamos?"
+    },
+    "spin": "¡Girar!",
+    "spinAgain": "Girar otra vez",
+    "spinsLeft_one": "Te queda {{count}} giro gratis hoy",
+    "spinsLeft_other": "Te quedan {{count}} giros gratis hoy",
+    "outOfSpins": "Ya no te quedan giros gratis hoy",
+    "watchAd": "Mira un anuncio corto para {{count}} giros más",
+    "adUnavailable": "No hay anuncios disponibles ahora. Inténtalo en un momento.",
+    "vegetarian": "Vegetariano",
+    "quick": "Menos de 30 min",
+    "noMatch": "Ningún plato coincide. Prueba otra cocina u otra comida.",
+    "seeRecipe": "Ver receta",
+    "tapToSpin": "Pulsa el botón y deja que el destino elija tu comida",
+    "fridgeTitle": "¿Qué hay en mi nevera?",
+    "fridgeSubtitle": "Elige lo que tienes y te buscamos platos",
+    "shoppingTitle": "Lista de la compra",
+    "shoppingSubtitle_one": "{{count}} artículo por comprar",
+    "shoppingSubtitle_other": "{{count}} artículos por comprar"
+  },
+  "recipe": {
+    "ingredients": "Ingredientes",
+    "steps": "Pasos",
+    "people": "Personas",
+    "startCooking": "Empezar a cocinar",
+    "addMissing": "Añadir a la lista de la compra",
+    "addedToShopping_one": "Se añadió {{count}} artículo a tu lista",
+    "addedToShopping_other": "Se añadieron {{count}} artículos a tu lista",
+    "marinate": "+ {{time}} de marinado",
+    "favoriteAdded": "Guardado en favoritos",
+    "favoriteRemoved": "Eliminado de favoritos",
+    "notFound": "No se encontró esta receta.",
+    "translationNote": "Los pasos se muestran en inglés hasta que se traduzcan a este idioma."
+  },
+  "cook": {
+    "step": "Paso {{current}} de {{total}}",
+    "previous": "Anterior",
+    "next": "Siguiente paso",
+    "finish": "Terminar",
+    "startTimer": "Iniciar temporizador",
+    "pauseTimer": "Pausar",
+    "resetTimer": "Reiniciar",
+    "timerDone": "¡Se acabó el tiempo!",
+    "doneTitle": "¡Buen provecho! 🎉",
+    "doneMessage": "Cocinaste {{name}}. Se guardó en tu historial.",
+    "exit": "¿Salir del modo cocina?",
+    "exitMessage": "No se guardará tu progreso en esta receta."
+  },
+  "fridge": {
+    "title": "¿Qué hay en mi nevera?",
+    "subtitle": "Elige lo que tienes. Damos por hecho lo básico: sal, azúcar, aceite y ajo.",
+    "search": "Buscar ingredientes",
+    "selected_one": "{{count}} seleccionado",
+    "selected_other": "{{count}} seleccionados",
+    "find": "Buscar platos",
+    "groups": {
+      "protein": "Carne, pescado y huevos",
+      "vegetable": "Verduras y frutas",
+      "staple": "Arroz, fideos y más",
+      "dairy": "Lácteos",
+      "seasoning": "Salsas y especias"
+    },
+    "readyToCook": "Listo para cocinar",
+    "almost": "Casi lo tienes",
+    "missing": "Falta: {{items}}",
+    "resultsTitle": "Platos que puedes preparar",
+    "noResults": "Aún no hay coincidencias. Añade algunos ingredientes más.",
+    "pickPrompt": "Elige al menos un ingrediente para ver platos"
+  },
+  "explore": {
+    "title": "Explorar",
+    "search": "Buscar platos",
+    "count_one": "{{count}} plato",
+    "count_other": "{{count}} platos",
+    "empty": "No se encontraron platos"
+  },
+  "saved": {
+    "title": "Guardados",
+    "favorites": "Favoritos",
+    "history": "Cocinado recientemente",
+    "emptyFavorites": "Toca el corazón en una receta para guardarla aquí",
+    "emptyHistory": "Los platos que cocines aparecerán aquí"
+  },
+  "shopping": {
+    "title": "Lista de la compra",
+    "empty": "Tu lista está vacía. Añade los ingredientes que faltan desde una receta.",
+    "clearChecked": "Quitar los marcados",
+    "clearAll": "Vaciar lista"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "appearance": "Apariencia",
+    "language": "Idioma",
+    "version": "Versión",
+    "environment": "Entorno",
+    "colorScheme": { "system": "Sistema", "light": "Claro", "dark": "Oscuro" },
+    "reminders": "Recordatorios de comidas",
+    "remindersHint": "Un aviso suave a las 10:30 y a las 16:30",
+    "remindersDenied": "Las notificaciones están desactivadas. Actívalas en los ajustes del teléfono.",
+    "privacy": "Privacidad de anuncios",
+    "disclaimer": "Las recetas son una guía para cocinar en casa. Revisa los alérgenos y cocina bien la carne y los huevos."
+  },
+  "reminders": {
+    "lunchTitle": "¿Qué comemos hoy? 🍜",
+    "lunchBody": "Gira la ruleta y decide en segundos.",
+    "dinnerTitle": "¿Qué cenamos? 🍲",
+    "dinnerBody": "¿No sabes qué cocinar? Deja que la ruleta elija."
+  },
+  "validation": { "required": "Este campo es obligatorio" },
+  "errors": {
+    "network": "Sin conexión a internet. Revisa tu red.",
+    "timeout": "La solicitud tardó demasiado. Inténtalo de nuevo.",
+    "unauthorized": "Tu sesión ha caducado.",
+    "server": "El servidor tuvo un problema. Inténtalo más tarde.",
+    "unknown": "Algo salió mal. Inténtalo de nuevo.",
+    "notFound": "Esta pantalla no existe.",
+    "goHome": "Ir al inicio",
+    "boundaryTitle": "Algo salió mal"
+  },
+  "states": {
+    "errorTitle": "No se pudieron cargar los datos",
+    "offline": "Sin conexión",
+    "emptyTitle": "Aún no hay nada aquí"
+  },
+  "ota": {
+    "title": "Actualización lista",
+    "message": "Se descargó una nueva versión. ¿Reiniciar para usarla?",
+    "restart": "Reiniciar",
+    "later": "Más tarde"
+  }
+}

@@ -11,8 +11,8 @@ import { Text } from './text'
 
 const buttonVariants = tv({
   slots: {
-    container: 'flex-row items-center justify-center gap-2 rounded active:opacity-80',
-    label: 'font-semibold',
+    container: 'flex-row items-center justify-center gap-2 rounded-full active:opacity-80',
+    label: 'font-nunito-bold',
   },
   variants: {
     variant: {
@@ -83,7 +83,9 @@ export function Button({
           </View>
         )
       )}
-      <Text className={styles.label()}>{label}</Text>
+      <Text className={styles.label()} numberOfLines={1}>
+        {label}
+      </Text>
     </Pressable>
   )
 }

@@ -8,7 +8,7 @@ module.exports = {
   collectCoverageFrom: ['src/**/*.{ts,tsx}', '!src/**/*.d.ts', '!src/app/**'],
   // A floor that only goes up: raise it when coverage improves. Core API code stays near full.
   coverageThreshold: {
-    global: { statements: 35, branches: 29, functions: 32, lines: 36 },
+    global: { statements: 48, branches: 43, functions: 43, lines: 48 },
     './src/lib/api/client.ts': { statements: 90, branches: 80, lines: 90 },
     './src/lib/api/errors.ts': { statements: 85, branches: 80, lines: 85 },
   },

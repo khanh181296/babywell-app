@@ -8,56 +8,164 @@
     "back": "Quay lại",
     "save": "Lưu",
     "delete": "Xoá",
-    "dateFormatHint": "Nhập ngày theo dạng YYYY-MM-DD"
+    "close": "Đóng",
+    "clear": "Xoá hết",
+    "done": "Xong",
+    "dateFormatHint": "Nhập ngày theo dạng YYYY-MM-DD",
+    "minutes": "{{count}} phút",
+    "hoursMinutes": "{{hours}} giờ {{minutes}} phút",
+    "servings_one": "{{count}} người ăn",
+    "servings_other": "{{count}} người ăn"
   },
   "tabs": {
-    "home": "Trang chủ",
-    "settings": "Cài đặt",
-    "notes": "Ghi chú"
+    "today": "Hôm nay",
+    "explore": "Khám phá",
+    "saved": "Đã lưu",
+    "settings": "Cài đặt"
   },
-  "auth": {
-    "signInTitle": "Chào mừng trở lại",
-    "signInSubtitle": "Đăng nhập để tiếp tục",
-    "email": "Email",
-    "emailPlaceholder": "ban@example.com",
-    "password": "Mật khẩu",
-    "passwordPlaceholder": "Nhập mật khẩu",
-    "signIn": "Đăng nhập",
-    "signOut": "Đăng xuất",
-    "signOutConfirm": "Bạn có muốn đăng xuất không?",
-    "mockHint": "Đang bật mock API: nhập email bất kỳ và mật khẩu từ 8 ký tự.",
-    "forgotPasswordLink": "Quên mật khẩu?",
-    "noAccount": "Chưa có tài khoản?",
-    "signUpLink": "Đăng ký",
-    "haveAccount": "Đã có tài khoản?",
-    "signInLink": "Đăng nhập",
-    "signUpTitle": "Tạo tài khoản",
-    "signUpSubtitle": "Bắt đầu chưa tới một phút",
-    "name": "Họ tên",
-    "namePlaceholder": "Nhập họ tên",
-    "confirmPassword": "Nhập lại mật khẩu",
-    "confirmPasswordPlaceholder": "Nhập lại mật khẩu",
-    "signUp": "Tạo tài khoản",
-    "forgotTitle": "Quên mật khẩu",
-    "forgotSubtitle": "Nhập email, chúng tôi sẽ gửi link để bạn đặt lại mật khẩu.",
-    "sendResetLink": "Gửi link đặt lại",
-    "resetSentTitle": "Kiểm tra email",
-    "resetSentMessage": "Nếu {{email}} đã có tài khoản, link đặt lại mật khẩu đang được gửi tới.",
-    "backToSignIn": "Quay lại đăng nhập",
-    "mockSignUpHint": "Mock API: taken@example.com giả lập email đã được đăng ký.",
-    "continueWithGoogle": "Tiếp tục với Google",
-    "continueWithApple": "Tiếp tục với Apple",
-    "or": "hoặc"
+  "meals": {
+    "breakfast": "Bữa sáng",
+    "lunch": "Bữa trưa",
+    "dinner": "Bữa tối"
   },
-  "home": {
-    "greeting": "Xin chào, {{name}}",
-    "subtitle": "Ứng dụng của bạn bắt đầu từ đây."
+  "cuisines": {
+    "all": "Tất cả",
+    "vietnamese": "Việt Nam",
+    "chinese": "Trung Hoa",
+    "korean": "Hàn Quốc",
+    "japanese": "Nhật Bản",
+    "thai": "Thái Lan",
+    "western": "Âu - Mỹ"
+  },
+  "dishTypes": {
+    "noodles": "Món sợi",
+    "rice": "Món cơm",
+    "soup": "Canh, súp",
+    "main": "Món mặn",
+    "salad": "Gỏi, salad",
+    "snack": "Ăn vặt"
+  },
+  "difficulty": {
+    "1": "Dễ",
+    "2": "Vừa",
+    "3": "Khó"
+  },
+  "units": {
+    "g": "g",
+    "ml": "ml",
+    "piece": "",
+    "tbsp": "muỗng canh",
+    "tsp": "muỗng cà phê",
+    "clove": "tép",
+    "stalk": "nhánh",
+    "bunch": "bó",
+    "slice": "lát",
+    "cup": "chén",
+    "pinch": "nhúm",
+    "toTaste": "tuỳ khẩu vị"
+  },
+  "today": {
+    "greeting": {
+      "morning": "Chào buổi sáng",
+      "afternoon": "Chào buổi chiều",
+      "evening": "Chào buổi tối"
+    },
+    "question": {
+      "breakfast": "Sáng nay ăn gì?",
+      "lunch": "Trưa nay ăn gì?",
+      "dinner": "Tối nay ăn gì?"
+    },
+    "spin": "Quay!",
+    "spinAgain": "Quay lại",
+    "spinsLeft_one": "Còn {{count}} lượt quay miễn phí hôm nay",
+    "spinsLeft_other": "Còn {{count}} lượt quay miễn phí hôm nay",
+    "outOfSpins": "Bạn đã hết lượt quay miễn phí hôm nay",
+    "watchAd": "Xem quảng cáo ngắn để nhận thêm {{count}} lượt",
+    "adUnavailable": "Hiện chưa có quảng cáo. Bạn thử lại sau ít phút nhé.",
+    "vegetarian": "Món chay",
+    "quick": "Dưới 30 phút",
+    "noMatch": "Chưa có món hợp lựa chọn này. Thử chọn nước khác hoặc bữa khác nhé.",
+    "seeRecipe": "Xem cách làm",
+    "tapToSpin": "Bấm nút và để vòng quay chọn món giúp bạn",
+    "fridgeTitle": "Tủ lạnh có gì?",
+    "fridgeSubtitle": "Chọn nguyên liệu đang có, app tìm món cho bạn",
+    "shoppingTitle": "Danh sách đi chợ",
+    "shoppingSubtitle_one": "Cần mua {{count}} món",
+    "shoppingSubtitle_other": "Cần mua {{count}} món"
+  },
+  "recipe": {
+    "ingredients": "Nguyên liệu",
+    "steps": "Cách làm",
+    "people": "Số người",
+    "startCooking": "Bắt đầu nấu",
+    "addMissing": "Thêm vào danh sách đi chợ",
+    "addedToShopping_one": "Đã thêm {{count}} món vào danh sách đi chợ",
+    "addedToShopping_other": "Đã thêm {{count}} món vào danh sách đi chợ",
+    "marinate": "+ {{time}} ướp",
+    "favoriteAdded": "Đã lưu vào yêu thích",
+    "favoriteRemoved": "Đã bỏ khỏi yêu thích",
+    "notFound": "Không tìm thấy món này.",
+    "translationNote": "Các bước đang hiển thị bằng tiếng Anh cho tới khi có bản dịch."
+  },
+  "cook": {
+    "step": "Bước {{current}}/{{total}}",
+    "previous": "Bước trước",
+    "next": "Bước tiếp",
+    "finish": "Hoàn thành",
+    "startTimer": "Hẹn giờ",
+    "pauseTimer": "Tạm dừng",
+    "resetTimer": "Đặt lại",
+    "timerDone": "Hết giờ rồi!",
+    "doneTitle": "Chúc ngon miệng! 🎉",
+    "doneMessage": "Bạn đã nấu xong {{name}}. Món này đã được lưu vào lịch sử.",
+    "exit": "Thoát chế độ nấu?",
+    "exitMessage": "Tiến độ nấu món này sẽ không được lưu."
+  },
+  "fridge": {
+    "title": "Tủ lạnh có gì?",
+    "subtitle": "Chọn nguyên liệu bạn đang có. Muối, đường, dầu ăn, tỏi... coi như đã có sẵn.",
+    "search": "Tìm nguyên liệu",
+    "selected_one": "Đã chọn {{count}}",
+    "selected_other": "Đã chọn {{count}}",
+    "find": "Tìm món",
+    "groups": {
+      "protein": "Thịt, cá, trứng",
+      "vegetable": "Rau củ, trái cây",
+      "staple": "Gạo, bún, mì...",
+      "dairy": "Sữa, bơ, phô mai",
+      "seasoning": "Nước chấm, gia vị"
+    },
+    "readyToCook": "Nấu được ngay",
+    "almost": "Thiếu một chút",
+    "missing": "Còn thiếu: {{items}}",
+    "resultsTitle": "Món bạn có thể nấu",
+    "noResults": "Chưa có món phù hợp. Chọn thêm vài nguyên liệu nhé.",
+    "pickPrompt": "Chọn ít nhất một nguyên liệu để xem món"
+  },
+  "explore": {
+    "title": "Khám phá",
+    "search": "Tìm món ăn",
+    "count_one": "{{count}} món",
+    "count_other": "{{count}} món",
+    "empty": "Không tìm thấy món nào"
+  },
+  "saved": {
+    "title": "Đã lưu",
+    "favorites": "Món yêu thích",
+    "history": "Đã nấu gần đây",
+    "emptyFavorites": "Bấm trái tim ở một món để lưu vào đây",
+    "emptyHistory": "Các món bạn nấu sẽ hiện ở đây"
+  },
+  "shopping": {
+    "title": "Danh sách đi chợ",
+    "empty": "Danh sách đang trống. Thêm nguyên liệu còn thiếu từ một món ăn.",
+    "clearChecked": "Xoá các món đã mua",
+    "clearAll": "Xoá cả danh sách"
   },
   "settings": {
     "title": "Cài đặt",
     "appearance": "Giao diện",
     "language": "Ngôn ngữ",
-    "account": "Tài khoản",
     "version": "Phiên bản",
     "environment": "Môi trường",
     "colorScheme": {
@@ -65,20 +173,25 @@
       "light": "Sáng",
       "dark": "Tối"
     },
-    "notifications": "Thông báo"
+    "reminders": "Nhắc giờ ăn",
+    "remindersHint": "Nhắc nhẹ lúc 10:30 và 16:30",
+    "remindersDenied": "Thông báo đang tắt. Hãy bật lại trong cài đặt điện thoại.",
+    "privacy": "Quyền riêng tư quảng cáo",
+    "disclaimer": "Công thức mang tính tham khảo khi nấu ở nhà. Lưu ý dị ứng và nấu chín kỹ thịt, trứng."
+  },
+  "reminders": {
+    "lunchTitle": "Trưa nay ăn gì? 🍜",
+    "lunchBody": "Quay một vòng, chọn món trong vài giây.",
+    "dinnerTitle": "Tối nay ăn gì? 🍲",
+    "dinnerBody": "Chưa biết nấu gì? Để vòng quay chọn giúp bạn."
   },
   "validation": {
-    "required": "Không được để trống",
-    "email": "Email không hợp lệ",
-    "passwordMin": "Mật khẩu tối thiểu 8 ký tự",
-    "nameMin": "Họ tên tối thiểu 2 ký tự",
-    "passwordMismatch": "Mật khẩu nhập lại không khớp",
-    "tooLong": "Nội dung quá dài"
+    "required": "Không được để trống"
   },
   "errors": {
     "network": "Không có kết nối mạng. Vui lòng kiểm tra lại.",
     "timeout": "Yêu cầu quá thời gian. Vui lòng thử lại.",
-    "unauthorized": "Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.",
+    "unauthorized": "Phiên làm việc đã hết hạn.",
     "server": "Máy chủ đang gặp sự cố. Vui lòng thử lại sau.",
     "unknown": "Đã có lỗi xảy ra. Vui lòng thử lại.",
     "notFound": "Màn hình này không tồn tại.",
@@ -90,32 +203,10 @@
     "offline": "Đang mất kết nối mạng",
     "emptyTitle": "Chưa có dữ liệu"
   },
-  "notes": {
-    "title": "Ghi chú",
-    "detailTitle": "Sửa ghi chú",
-    "create": "Ghi chú mới",
-    "titleLabel": "Tiêu đề",
-    "titlePlaceholder": "Ghi chú về điều gì?",
-    "contentLabel": "Nội dung",
-    "contentPlaceholder": "Viết gì đó…",
-    "emptyTitle": "Chưa có ghi chú",
-    "emptyDescription": "Ghi chú của bạn sẽ hiện ở đây.",
-    "created": "Đã tạo ghi chú",
-    "updated": "Đã lưu ghi chú",
-    "deleteTitle": "Xoá ghi chú này?",
-    "deleteMessage": "Không thể hoàn tác."
-  },
   "ota": {
     "title": "Đã có bản cập nhật",
     "message": "Phiên bản mới đã tải xong. Khởi động lại để dùng ngay?",
     "restart": "Khởi động lại",
     "later": "Để sau"
-  },
-  "appGate": {
-    "updateTitle": "Cần cập nhật ứng dụng",
-    "updateMessage": "Phiên bản này không còn được hỗ trợ. Vui lòng cập nhật để tiếp tục.",
-    "updateAction": "Cập nhật ngay",
-    "maintenanceTitle": "Đang bảo trì",
-    "maintenanceMessage": "Hệ thống đang được nâng cấp. Vui lòng quay lại sau ít phút."
   }
 }

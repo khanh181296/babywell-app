@@ -1,0 +1,29 @@
+import type { Recipe } from '@/features/recipes'
+
+/** Up to `size` recipes for the wheel, preferring ones not eaten recently. */
+export function sampleForWheel(
+  candidates: Recipe[],
+  avoid: string[],
+  size = 8,
+  random: () => number = Math.random,
+) {
+  const shuffle = (items: Recipe[]) =>
+    items
+      .map((item) => ({ item, key: random() }))
+      .sort((a, b) => a.key - b.key)
+      .map(({ item }) => item)
+  const fresh = shuffle(candidates.filter((recipe) => !avoid.includes(recipe.id)))
+  const recent = shuffle(candidates.filter((recipe) => avoid.includes(recipe.id)))
+  return [...fresh, ...recent].slice(0, size)
+}
+
+/** Small deterministic PRNG so a wheel can be re-created from its seed during render */
+export function seededRandom(seed: number) {
+  let state = seed >>> 0
+  return () => {
+    state = (state + 0x6d2b79f5) >>> 0
+    let value = Math.imul(state ^ (state >>> 15), 1 | state)
+    value = (value + Math.imul(value ^ (value >>> 7), 61 | value)) ^ value
+    return ((value ^ (value >>> 14)) >>> 0) / 4294967296
+  }
+}

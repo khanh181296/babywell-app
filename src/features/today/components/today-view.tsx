@@ -1,13 +1,21 @@
 import { useQuery } from '@tanstack/react-query'
 import * as Haptics from 'expo-haptics'
 import { router } from 'expo-router'
-import { Heart, Refrigerator, ShoppingBasket, Sparkles } from 'lucide-react-native'
+import {
+  Heart,
+  Refrigerator,
+  ShoppingBasket,
+  Sparkles,
+  Volume2,
+  VolumeX,
+} from 'lucide-react-native'
 import { useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Pressable, ScrollView, useWindowDimensions, View } from 'react-native'
 import Animated, { FadeInDown, ZoomIn } from 'react-native-reanimated'
 
 import { toast } from '@/components/feedback'
+import { Confetti, EmojiPop, Pulse } from '@/components/motion'
 import { Button, Icon, Text } from '@/components/ui'
 import { CalorieFit, useDailyTarget } from '@/features/health'
 import { activeExclusions, SPINS_PER_AD, spinsLeft, useKitchenStore } from '@/features/kitchen'
@@ -31,6 +39,7 @@ import {
 } from '@/features/recipes'
 import { AdBanner, showRewardedAd } from '@/lib/ads'
 import { analytics } from '@/lib/analytics'
+import { playEffect, stopEffect, useScreenMusic, useSoundPrefs } from '@/lib/sound'
 import { useThemeColors } from '@/lib/theme'
 import { entering } from '@/lib/utils'
 import { fetchWeather, weatherEmoji, type WeatherMood } from '@/lib/weather'
@@ -77,6 +86,8 @@ export function TodayView() {
   const weatherEnabled = useKitchenStore((state) => state.weatherEnabled)
   const customRecipes = useCustomRecipes((state) => state.recipes)
   const plus = usePremium((state) => state.plus)
+  const musicOn = useSoundPrefs((state) => state.music)
+  useScreenMusic(cuisines.at(-1) ?? 'world')
   const { data: weather } = useQuery({
     queryKey: ['weather'],
     queryFn: fetchWeather,
@@ -168,12 +179,15 @@ export function TodayView() {
     setSeed(nextSeed)
     // Let the new wheel render before it starts turning
     setTimeout(() => wheelRef.current?.spinTo(index), 60)
+    playEffect('spin')
     analytics.track({ name: 'wheel_spin', meal })
   }
 
   const onSpinEnd = (index: number) => {
     setSpinning(false)
     void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success)
+    stopEffect('spin')
+    playEffect('win')
     setResult(wheel[index] ?? null)
   }
 
@@ -195,12 +209,30 @@ export function TodayView() {
     )
 
   const wheelSize = Math.min(width - 64, 320)
+  const cuisineKey = cuisines.join(',') || 'all'
 
   return (
     <ScrollView contentContainerClassName="gap-5 pb-8 pt-2" showsVerticalScrollIndicator={false}>
-      <View className="gap-1 px-5">
-        <Text tone="muted">{t(`today.greeting.${greetingKey(now.getHours())}`)} 👋</Text>
-        <Text variant="h1">{t(`today.question.${meal}`)}</Text>
+      <View className="flex-row items-start gap-3 px-5">
+        <View className="flex-1 gap-1">
+          <Text tone="muted">{t(`today.greeting.${greetingKey(now.getHours())}`)} 👋</Text>
+          <Text variant="h1">{t(`today.question.${meal}`)}</Text>
+        </View>
+        <Pressable
+          accessibilityRole="switch"
+          accessibilityState={{ checked: musicOn }}
+          accessibilityLabel={t('settings.music')}
+          hitSlop={8}
+          onPress={() => useSoundPrefs.getState().setMusic(!musicOn)}
+          className="mt-1 size-11 items-center justify-center rounded-full bg-secondary active:scale-90"
+          testID="music-toggle"
+        >
+          <Icon
+            as={musicOn ? Volume2 : VolumeX}
+            size={20}
+            color={musicOn ? 'primary' : 'muted-foreground'}
+          />
+        </Pressable>
       </View>
 
       <View className="flex-row gap-2 px-5">
@@ -291,18 +323,29 @@ export function TodayView() {
 
       {candidates.length ? (
         <View className="items-center gap-4 px-5">
-          <SpinWheel ref={wheelRef} slices={slices} size={wheelSize} onSpinEnd={onSpinEnd} />
+          <View className="items-center justify-center">
+            <Animated.View key={cuisineKey} entering={entering(ZoomIn.springify().damping(13))}>
+              <SpinWheel ref={wheelRef} slices={slices} size={wheelSize} onSpinEnd={onSpinEnd} />
+            </Animated.View>
+            <EmojiPop
+              popKey={cuisineKey}
+              emoji={cuisines.length ? CUISINE_STYLE[cuisines.at(-1)!].flag : '🌏'}
+            />
+            {result && <Confetti burstKey={result.id + seed} />}
+          </View>
 
           {left > 0 ? (
-            <Button
-              size="lg"
-              className="w-full"
-              icon={Sparkles}
-              label={result ? t('today.spinAgain') : t('today.spin')}
-              loading={spinning}
-              onPress={spin}
-              testID="spin-button"
-            />
+            <Pulse active={!spinning && !result}>
+              <Button
+                size="lg"
+                className="w-full"
+                icon={Sparkles}
+                label={result ? t('today.spinAgain') : t('today.spin')}
+                loading={spinning}
+                onPress={spin}
+                testID="spin-button"
+              />
+            </Pulse>
           ) : (
             <Button
               size="lg"

@@ -1,4 +1,11 @@
+import { useEffect } from 'react'
 import { View } from 'react-native'
+import Animated, {
+  Easing,
+  useAnimatedStyle,
+  useSharedValue,
+  withTiming,
+} from 'react-native-reanimated'
 
 import { cn } from '@/lib/utils'
 
@@ -10,7 +17,7 @@ const FILL: Record<FitLevel, string> = {
   hearty: 'bg-amber-500',
 }
 
-/** Rounded progress bar of kcal against a budget; the fill caps at the end */
+/** Rounded progress bar of kcal against a budget; fills in on mount and caps at the end */
 export function KcalBar({
   value,
   budget,
@@ -23,12 +30,14 @@ export function KcalBar({
   className?: string
 }) {
   const ratio = Math.min(value / budget, 1)
+  const width = useSharedValue(0)
+  useEffect(() => {
+    width.value = withTiming(ratio, { duration: 800, easing: Easing.out(Easing.cubic) })
+  }, [ratio, width])
+  const style = useAnimatedStyle(() => ({ width: `${width.value * 100}%` }))
   return (
     <View className={cn('h-2.5 overflow-hidden rounded-full bg-muted', className)}>
-      <View
-        className={cn('h-full rounded-full', FILL[level])}
-        style={{ width: `${ratio * 100}%` }}
-      />
+      <Animated.View className={cn('h-full rounded-full', FILL[level])} style={style} />
     </View>
   )
 }

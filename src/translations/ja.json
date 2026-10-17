@@ -223,7 +223,10 @@
     "weatherHint": "おおよその位置情報を使います",
     "weatherDenied": "位置情報がオフです。端末の設定でオンにしてください。",
     "premium": "MealSpin Plus",
-    "body": "わたしのカロリー"
+    "body": "わたしのカロリー",
+    "music": "BGM",
+    "musicHint": "国ごとのちいさなメロディー",
+    "effects": "効果音"
   },
   "reminders": {
     "lunchTitle": "お昼、何にする？🍜",

@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next'
 import { View } from 'react-native'
 
 import { SubScreen } from '@/components/layout/sub-screen'
+import { CountUp, Float } from '@/components/motion'
 import { Button, Card, Divider, Input, SegmentedControl, Text } from '@/components/ui'
 import {
   ACTIVITIES,
@@ -227,13 +228,17 @@ function BodyResult({ profile, onEdit }: { profile: BodyProfile; onEdit: () => v
   return (
     <SubScreen title={t('body.title')}>
       <View className="items-center gap-1 rounded-2xl bg-secondary p-6">
-        <Text className="text-5xl">{GOAL_EMOJI[profile.goal]}</Text>
+        <Float>
+          <Text className="text-5xl">{GOAL_EMOJI[profile.goal]}</Text>
+        </Float>
         <Text variant="caption" tone="muted">
           {t('body.dailyLabel')}
         </Text>
-        <Text className="font-nunito-black text-5xl text-primary" testID="body-daily">
-          {daily.toLocaleString()}
-        </Text>
+        <CountUp
+          value={daily}
+          className="font-nunito-black text-5xl text-primary"
+          testID="body-daily"
+        />
         <Text variant="label" tone="muted">
           {t('body.kcalPerDay')}
         </Text>

@@ -15,6 +15,7 @@ import { Pressable, ScrollView, View } from 'react-native'
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context'
 
 import { dialog, toast } from '@/components/feedback'
+import { Float } from '@/components/motion'
 import { Button, Checkbox, EmptyState, Icon, Text } from '@/components/ui'
 import { CalorieCard } from '@/features/health'
 import { useKitchenStore } from '@/features/kitchen'
@@ -32,6 +33,7 @@ import {
 } from '@/features/recipes'
 import { AdBanner } from '@/lib/ads'
 import { analytics } from '@/lib/analytics'
+import { playEffect } from '@/lib/sound'
 import { useThemeColors } from '@/lib/theme'
 
 export default function RecipeScreen() {
@@ -63,6 +65,7 @@ export default function RecipeScreen() {
   const toggleFavorite = () => {
     void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light)
     const added = useKitchenStore.getState().toggleFavorite(recipe.id)
+    if (added) playEffect('add')
     toast.success(t(added ? 'recipe.favoriteAdded' : 'recipe.favoriteRemoved'))
   }
 
@@ -85,6 +88,7 @@ export default function RecipeScreen() {
       })),
     )
     void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success)
+    playEffect('add')
     toast.success(t('recipe.addedToShopping', { count }))
   }
 
@@ -139,12 +143,14 @@ export default function RecipeScreen() {
               </RoundButton>
             </View>
           </View>
-          <EmojiTile
-            emoji={recipe.emoji}
-            cuisine={recipe.cuisine}
-            size={140}
-            className="mt-2 bg-transparent"
-          />
+          <Float>
+            <EmojiTile
+              emoji={recipe.emoji}
+              cuisine={recipe.cuisine}
+              size={140}
+              className="mt-2 bg-transparent"
+            />
+          </Float>
         </View>
 
         <View className="gap-3 px-5 pt-5">

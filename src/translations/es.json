@@ -230,7 +230,10 @@
     "weatherHint": "Usa tu ubicación aproximada",
     "weatherDenied": "La ubicación está desactivada. Actívala en los ajustes del teléfono.",
     "premium": "MealSpin Plus",
-    "body": "Mis calorías"
+    "body": "Mis calorías",
+    "music": "Música de fondo",
+    "musicHint": "Una melodía de cada país",
+    "effects": "Efectos de sonido"
   },
   "reminders": {
     "lunchTitle": "¿Qué comemos hoy? 🍜",

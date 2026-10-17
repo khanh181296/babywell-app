@@ -230,7 +230,10 @@
     "weatherHint": "Uses your approximate location",
     "weatherDenied": "Location is off. Turn it on in your phone settings.",
     "premium": "MealSpin Plus",
-    "body": "My calories"
+    "body": "My calories",
+    "music": "Background music",
+    "musicHint": "A little tune from each country",
+    "effects": "Sound effects"
   },
   "reminders": {
     "lunchTitle": "What's for lunch? 🍜",

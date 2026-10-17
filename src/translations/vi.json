@@ -230,7 +230,10 @@
     "weatherHint": "Dùng vị trí gần đúng của bạn",
     "weatherDenied": "Quyền vị trí đang tắt. Hãy bật trong cài đặt điện thoại.",
     "premium": "MealSpin Plus",
-    "body": "Calo của tôi"
+    "body": "Calo của tôi",
+    "music": "Nhạc nền",
+    "musicHint": "Giai điệu riêng cho món mỗi nước",
+    "effects": "Hiệu ứng âm thanh"
   },
   "reminders": {
     "lunchTitle": "Trưa nay ăn gì? 🍜",

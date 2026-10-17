@@ -24,6 +24,7 @@ import { initFirebase } from '@/lib/firebase'
 import { initMonitoring, navigationIntegration, wrapRoot } from '@/lib/monitoring'
 import { useOtaUpdates } from '@/lib/ota'
 import { scheduleMealReminders } from '@/lib/reminders'
+import { initSound } from '@/lib/sound'
 import { loadColorSchemePreference } from '@/lib/theme'
 import { AppProviders } from '@/providers/app-providers'
 
@@ -64,6 +65,7 @@ function RootLayout() {
     void SplashScreen.hideAsync()
     // Consent form (where required) and the iOS tracking prompt, once the UI is visible
     void initAds()
+    void initSound()
   }, [fontsLoaded, fontError])
 
   useEffect(() => {

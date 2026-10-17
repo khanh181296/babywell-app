@@ -223,7 +223,10 @@
     "weatherHint": "使用你的大致位置",
     "weatherDenied": "位置权限已关闭，请在手机设置中开启。",
     "premium": "MealSpin Plus",
-    "body": "我的卡路里"
+    "body": "我的卡路里",
+    "music": "背景音乐",
+    "musicHint": "每个国家的小旋律",
+    "effects": "音效"
   },
   "reminders": {
     "lunchTitle": "午饭吃什么？🍜",

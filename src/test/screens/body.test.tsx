@@ -1,4 +1,4 @@
-import { fireEvent, screen } from '@testing-library/react-native'
+import { fireEvent, screen, waitFor } from '@testing-library/react-native'
 
 import BodyScreen from '@/app/body'
 import { useHealthProfile } from '@/features/health'
@@ -15,7 +15,9 @@ describe('BodyScreen', () => {
     await fireEvent.changeText(screen.getByTestId('body-height'), '160')
     await fireEvent.press(screen.getByTestId('body-save'))
 
-    expect(screen.getByTestId('body-daily')).toHaveTextContent('1,700')
+    await waitFor(() => expect(screen.getByTestId('body-daily')).toHaveTextContent('1,700'), {
+      timeout: 3000,
+    })
     expect(useHealthProfile.getState().profile).toMatchObject({
       age: 30,
       heightCm: 160,

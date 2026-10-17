@@ -1,5 +1,5 @@
 import { router } from 'expo-router'
-import { CloudSun, Crown, Flame, Salad, Scale, Users } from 'lucide-react-native'
+import { CloudSun, Crown, Flame, Music, Salad, Scale, Users, Volume2 } from 'lucide-react-native'
 import { useTranslation } from 'react-i18next'
 import { View } from 'react-native'
 
@@ -9,6 +9,7 @@ import { useDailyTarget } from '@/features/health'
 import { useKitchenStore } from '@/features/kitchen'
 import { usePremium } from '@/features/premium'
 import { type UnitSystem, useDisplayPrefs } from '@/features/recipes'
+import { useSoundPrefs } from '@/lib/sound'
 import { requestWeatherPermission } from '@/lib/weather'
 
 export function FoodSection() {
@@ -19,6 +20,8 @@ export function FoodSection() {
   const unitSystem = useDisplayPrefs((state) => state.unitSystem)
   const plus = usePremium((state) => state.plus)
   const daily = useDailyTarget()
+  const music = useSoundPrefs((state) => state.music)
+  const effects = useSoundPrefs((state) => state.effects)
 
   const toggleWeather = async (value: boolean) => {
     if (!value) return useKitchenStore.getState().setWeatherEnabled(false)
@@ -71,6 +74,32 @@ export function FoodSection() {
             value={weatherEnabled}
             onValueChange={toggleWeather}
             accessibilityLabel={t('settings.weather')}
+          />
+        </View>
+      </Card>
+      <Card>
+        <View className="min-h-14 flex-row items-center gap-3 px-4 py-3">
+          <Icon as={Music} size={20} color="muted-foreground" />
+          <View className="flex-1">
+            <Text>{t('settings.music')}</Text>
+            <Text variant="caption" tone="muted">
+              {t('settings.musicHint')}
+            </Text>
+          </View>
+          <Switch
+            value={music}
+            onValueChange={(value) => useSoundPrefs.getState().setMusic(value)}
+            accessibilityLabel={t('settings.music')}
+          />
+        </View>
+        <Divider className="ml-12" />
+        <View className="min-h-14 flex-row items-center gap-3 px-4 py-3">
+          <Icon as={Volume2} size={20} color="muted-foreground" />
+          <Text className="flex-1">{t('settings.effects')}</Text>
+          <Switch
+            value={effects}
+            onValueChange={(value) => useSoundPrefs.getState().setEffects(value)}
+            accessibilityLabel={t('settings.effects')}
           />
         </View>
       </Card>

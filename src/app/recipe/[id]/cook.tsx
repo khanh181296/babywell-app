@@ -24,6 +24,7 @@ import { computeBadges, currentStreak, useKitchenStore } from '@/features/kitche
 import { EmojiText, getRecipe, useRecipeText } from '@/features/recipes'
 import { maybeShowInterstitial } from '@/lib/ads'
 import { analytics } from '@/lib/analytics'
+import { playEffect } from '@/lib/sound'
 import { entering } from '@/lib/utils'
 
 const SPEECH_LOCALE = {
@@ -103,6 +104,7 @@ export default function CookScreen() {
         t('saved.badgeEarned', { name: t(`saved.badges.${badge.id}`), emoji: badge.emoji }),
       )
     }
+    playEffect(fresh.length ? 'badge' : 'win')
     analytics.track({ name: 'cook_finished', recipe: recipe.id })
     setDone(true)
   }
@@ -210,9 +212,10 @@ export default function CookScreen() {
 
 function StepTimer({ seconds }: { seconds: number }) {
   const { t } = useTranslation()
-  const { remaining, running, start, pause, reset } = useCountdown(seconds, () =>
-    toast.success(`⏰ ${t('cook.timerDone')}`),
-  )
+  const { remaining, running, start, pause, reset } = useCountdown(seconds, () => {
+    playEffect('timer')
+    toast.success(`⏰ ${t('cook.timerDone')}`)
+  })
 
   return (
     <Animated.View

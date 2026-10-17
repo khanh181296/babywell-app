@@ -85,3 +85,18 @@ jest.mock('@/lib/reminders', () => ({
   scheduleMealReminders: jest.fn(async () => {}),
   disableMealReminders: jest.fn(async () => {}),
 }))
+
+jest.mock('@/lib/sound', () => ({
+  initSound: jest.fn(),
+  playEffect: jest.fn(),
+  stopEffect: jest.fn(),
+  playMusic: jest.fn(),
+  useScreenMusic: jest.fn(),
+  useSoundPrefs: Object.assign(
+    (selector: (state: { music: boolean; effects: boolean }) => unknown) =>
+      selector({ music: true, effects: true }),
+    {
+      getState: () => ({ music: true, effects: true, setMusic: jest.fn(), setEffects: jest.fn() }),
+    },
+  ),
+}))

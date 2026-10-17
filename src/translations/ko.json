@@ -223,7 +223,10 @@
     "weatherHint": "대략적인 위치를 사용해요",
     "weatherDenied": "위치 권한이 꺼져 있어요. 휴대폰 설정에서 켜 주세요.",
     "premium": "MealSpin Plus",
-    "body": "내 칼로리"
+    "body": "내 칼로리",
+    "music": "배경 음악",
+    "musicHint": "나라마다 다른 작은 멜로디",
+    "effects": "효과음"
   },
   "reminders": {
     "lunchTitle": "점심 뭐 먹지? 🍜",

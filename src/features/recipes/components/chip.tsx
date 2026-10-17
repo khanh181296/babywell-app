@@ -2,6 +2,7 @@ import * as Haptics from 'expo-haptics'
 import { Pressable } from 'react-native'
 
 import { Text } from '@/components/ui'
+import { playEffect } from '@/lib/sound'
 import { cn } from '@/lib/utils'
 
 type ChipProps = {
@@ -21,6 +22,7 @@ export function Chip({ label, emoji, selected, onPress, className }: ChipProps) 
       hitSlop={4}
       onPress={() => {
         void Haptics.selectionAsync()
+        playEffect('tap')
         onPress?.()
       }}
       className={cn(

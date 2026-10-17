@@ -15,7 +15,7 @@ import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Pressable, ScrollView, View } from 'react-native'
 import Animated, { FadeIn, SlideInRight, ZoomIn } from 'react-native-reanimated'
-import { SafeAreaView } from 'react-native-safe-area-context'
+import { useSafeAreaInsets } from 'react-native-safe-area-context'
 
 import { dialog, toast } from '@/components/feedback'
 import { Button, Icon, Text } from '@/components/ui'
@@ -49,6 +49,9 @@ export default function CookScreen() {
   const [index, setIndex] = useState(0)
   const [done, setDone] = useState(false)
   const [speaking, setSpeaking] = useState(false)
+  // Native SafeAreaView reports no inset inside an iOS full-screen modal, so pad manually
+  const insets = useSafeAreaInsets()
+  const safe = { paddingTop: insets.top, paddingBottom: insets.bottom }
   const { language } = useRecipeText()
 
   // Stop reading when the step changes or the screen closes (onStopped resets the state)
@@ -106,7 +109,7 @@ export default function CookScreen() {
 
   if (done) {
     return (
-      <SafeAreaView className="flex-1 items-center justify-center gap-4 bg-background px-8">
+      <View style={safe} className="flex-1 items-center justify-center gap-4 bg-background px-8">
         <Animated.View entering={entering(ZoomIn.springify())}>
           <EmojiText emoji={recipe.emoji} size={96} />
         </Animated.View>
@@ -125,12 +128,12 @@ export default function CookScreen() {
             void maybeShowInterstitial()
           }}
         />
-      </SafeAreaView>
+      </View>
     )
   }
 
   return (
-    <SafeAreaView className="flex-1 bg-background">
+    <View style={safe} className="flex-1 bg-background">
       <View className="flex-row items-center gap-3 px-4 pt-2">
         <Pressable
           accessibilityRole="button"
@@ -201,7 +204,7 @@ export default function CookScreen() {
           testID="cook-next"
         />
       </View>
-    </SafeAreaView>
+    </View>
   )
 }
 

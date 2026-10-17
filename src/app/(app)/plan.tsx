@@ -8,7 +8,7 @@ import { SafeAreaView } from 'react-native-safe-area-context'
 
 import { toast } from '@/components/feedback'
 import { Button, Icon, Text } from '@/components/ui'
-import { useDailyTarget } from '@/features/health'
+import { KcalBar, mealFit, useDailyTarget } from '@/features/health'
 import { activeExclusions, type PlanDay, useKitchenStore } from '@/features/kitchen'
 import { dayKey, generatePlan, planRecipeIds } from '@/features/plan'
 import {
@@ -117,18 +117,11 @@ export default function PlanScreen() {
             </View>
             {days.map((day) => (
               <View key={day.date} className="gap-2 rounded-2xl border border-border bg-card p-4">
-                <View className="flex-row items-center justify-between gap-2">
-                  <Text variant="h3" className="flex-1 capitalize">
-                    {day.date === today ? `⭐ ${t('plan.today')} · ` : ''}
-                    {formatDay(day.date)}
-                  </Text>
-                  <Text variant="caption" tone="muted">
-                    🔥{' '}
-                    {target
-                      ? t('plan.dayOfTarget', { count: dayCalories(day), target })
-                      : t('plan.dayKcal', { count: dayCalories(day) })}
-                  </Text>
-                </View>
+                <Text variant="h3" className="capitalize">
+                  {day.date === today ? `⭐ ${t('plan.today')} · ` : ''}
+                  {formatDay(day.date)}
+                </Text>
+                <DayCalories kcal={dayCalories(day)} target={target} />
                 {MEALS.map((meal) => (
                   <PlanSlot key={meal} day={day} meal={meal} onSwap={() => swap(day, meal)} />
                 ))}
@@ -139,6 +132,24 @@ export default function PlanScreen() {
         )}
       </ScrollView>
     </SafeAreaView>
+  )
+}
+
+function DayCalories({ kcal, target }: { kcal: number; target: number | null }) {
+  const { t } = useTranslation()
+  if (!target)
+    return (
+      <Text variant="caption" tone="muted">
+        🔥 {t('plan.dayKcal', { count: kcal })}
+      </Text>
+    )
+  return (
+    <View className="gap-1.5">
+      <Text variant="caption" tone="muted">
+        🔥 {t('plan.dayOfTarget', { count: kcal, target })}
+      </Text>
+      <KcalBar value={kcal} budget={target} level={mealFit(kcal, target)} />
+    </View>
   )
 }
 

@@ -283,7 +283,7 @@
     "swap": "换一道菜",
     "empty": "还没有菜单",
     "dayKcal": "每天约 {{count}} 千卡",
-    "dayOfTarget": "≈ {{count}} / {{target}} kcal"
+    "dayOfTarget": "≈ {{count, number}} / {{target, number}} kcal"
   },
   "newRecipe": {
     "title": "添加我的菜",
@@ -403,12 +403,17 @@
     "edit": "更新我的信息",
     "disclaimer": "这是针对健康成年人的估算，不构成医疗建议。如果你怀孕、患病或未满18岁，请咨询医生或营养师。",
     "fit": {
-      "light": "作为{{meal}}偏清淡 (≈{{budget}} kcal)",
-      "fits": "作为{{meal}}刚刚好 (≈{{budget}} kcal)",
-      "hearty": "作为{{meal}}分量偏多 (≈{{budget}} kcal)"
+      "light": "作为{{meal}}偏清淡 (≈{{budget, number}} kcal)",
+      "fits": "作为{{meal}}刚刚好 (≈{{budget, number}} kcal)",
+      "hearty": "作为{{meal}}分量偏多 (≈{{budget, number}} kcal)"
     },
     "shortcutTitle": "我该吃多少？",
     "shortcutSubtitle": "30秒算出每日卡路里",
-    "shortcutTarget": "目标：每天 {{count}} kcal"
+    "shortcutTarget": "目标：每天 {{count, number}} kcal",
+    "fitShort": {
+      "light": "偏清淡",
+      "fits": "刚刚好",
+      "hearty": "分量偏多"
+    }
   }
 }

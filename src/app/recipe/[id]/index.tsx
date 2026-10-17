@@ -16,7 +16,7 @@ import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context'
 
 import { dialog, toast } from '@/components/feedback'
 import { Button, Checkbox, EmptyState, Icon, Text } from '@/components/ui'
-import { CalorieFit } from '@/features/health'
+import { CalorieCard } from '@/features/health'
 import { useKitchenStore } from '@/features/kitchen'
 import {
   CUISINE_STYLE,
@@ -155,7 +155,7 @@ export default function RecipeScreen() {
           <Text variant="h1">{text(recipe.name)}</Text>
           <Text tone="muted">{text(recipe.description)}</Text>
           <RecipeMeta recipe={recipe} />
-          <CalorieFit recipe={recipe} meal={recipe.meals[0] ?? 'lunch'} />
+          <CalorieCard recipe={recipe} />
           {recipe.marinateMinutes ? (
             <Text variant="caption" tone="muted">
               ⏳ {t('recipe.marinate', { time: duration(recipe.marinateMinutes) })}

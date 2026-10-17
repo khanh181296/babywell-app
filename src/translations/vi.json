@@ -121,7 +121,7 @@
     "favoriteRemoved": "Đã bỏ khỏi yêu thích",
     "notFound": "Không tìm thấy món này.",
     "translationNote": "Các bước đang hiển thị bằng tiếng Anh cho tới khi có bản dịch.",
-    "kcal": "≈ {{count}} kcal mỗi phần",
+    "kcal": "≈ {{count, number}} kcal mỗi phần",
     "share": "Chia sẻ",
     "shareMessage": "{{name}} 🍽️ Hôm nay ăn gì? Tìm bằng app MealSpin",
     "edit": "Sửa",
@@ -289,8 +289,8 @@
     "today": "Hôm nay",
     "swap": "Đổi món khác",
     "empty": "Chưa có thực đơn",
-    "dayKcal": "≈ {{count}} kcal / ngày",
-    "dayOfTarget": "≈ {{count}} / {{target}} kcal"
+    "dayKcal": "≈ {{count, number}} kcal / ngày",
+    "dayOfTarget": "≈ {{count, number}} / {{target, number}} kcal"
   },
   "newRecipe": {
     "title": "Thêm món của tôi",
@@ -410,12 +410,17 @@
     "edit": "Cập nhật thông tin",
     "disclaimer": "Con số ước tính cho người trưởng thành khoẻ mạnh, không thay cho tư vấn y tế. Nếu đang mang thai, có bệnh hoặc dưới 18 tuổi, hãy hỏi bác sĩ hoặc chuyên gia dinh dưỡng.",
     "fit": {
-      "light": "Nhẹ so với {{meal}} của bạn (≈{{budget}} kcal)",
-      "fits": "Vừa đẹp cho {{meal}} của bạn (≈{{budget}} kcal)",
-      "hearty": "Hơi nhiều cho {{meal}} của bạn (≈{{budget}} kcal)"
+      "light": "Nhẹ so với {{meal}} của bạn (≈{{budget, number}} kcal)",
+      "fits": "Vừa đẹp cho {{meal}} của bạn (≈{{budget, number}} kcal)",
+      "hearty": "Hơi nhiều cho {{meal}} của bạn (≈{{budget, number}} kcal)"
     },
     "shortcutTitle": "Mình nên ăn bao nhiêu?",
     "shortcutSubtitle": "Tính calo mỗi ngày trong 30 giây",
-    "shortcutTarget": "Mục tiêu: {{count}} kcal mỗi ngày"
+    "shortcutTarget": "Mục tiêu: {{count, number}} kcal mỗi ngày",
+    "fitShort": {
+      "light": "Hơi nhẹ",
+      "fits": "Vừa đẹp",
+      "hearty": "Hơi nhiều"
+    }
   }
 }

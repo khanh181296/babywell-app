@@ -121,7 +121,7 @@
     "favoriteRemoved": "Eliminado de favoritos",
     "notFound": "No se encontró esta receta.",
     "translationNote": "Los pasos se muestran en inglés hasta que se traduzcan a este idioma.",
-    "kcal": "≈ {{count}} kcal por porción",
+    "kcal": "≈ {{count, number}} kcal por porción",
     "share": "Compartir",
     "shareMessage": "{{name}} 🍽️ ¿Qué comemos hoy? Encontrado con MealSpin",
     "edit": "Editar",
@@ -289,8 +289,8 @@
     "today": "Hoy",
     "swap": "Cambiar este plato",
     "empty": "Aún no hay menú",
-    "dayKcal": "≈ {{count}} kcal / día",
-    "dayOfTarget": "≈ {{count}} / {{target}} kcal"
+    "dayKcal": "≈ {{count, number}} kcal / día",
+    "dayOfTarget": "≈ {{count, number}} / {{target, number}} kcal"
   },
   "newRecipe": {
     "title": "Añadir mi plato",
@@ -410,12 +410,17 @@
     "edit": "Actualizar mis datos",
     "disclaimer": "Una estimación para adultos sanos, no es consejo médico. Si estás embarazada, enfermo o eres menor de 18, consulta a un médico o nutricionista.",
     "fit": {
-      "light": "Ligero para tu {{meal}} (≈{{budget}} kcal)",
-      "fits": "Justo para tu {{meal}} (≈{{budget}} kcal)",
-      "hearty": "Abundante para tu {{meal}} (≈{{budget}} kcal)"
+      "light": "Ligero para tu {{meal}} (≈{{budget, number}} kcal)",
+      "fits": "Justo para tu {{meal}} (≈{{budget, number}} kcal)",
+      "hearty": "Abundante para tu {{meal}} (≈{{budget, number}} kcal)"
     },
     "shortcutTitle": "¿Cuánto debo comer?",
     "shortcutSubtitle": "Tus calorías diarias en 30 segundos",
-    "shortcutTarget": "Tu meta: {{count}} kcal al día"
+    "shortcutTarget": "Tu meta: {{count, number}} kcal al día",
+    "fitShort": {
+      "light": "Ligero",
+      "fits": "Justo",
+      "hearty": "Abundante"
+    }
   }
 }

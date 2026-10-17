@@ -121,7 +121,7 @@
     "favoriteRemoved": "Removed from favorites",
     "notFound": "This recipe could not be found.",
     "translationNote": "Steps are shown in English until this language is translated.",
-    "kcal": "≈ {{count}} kcal per serving",
+    "kcal": "≈ {{count, number}} kcal per serving",
     "share": "Share",
     "shareMessage": "{{name}} 🍽️ What should we eat today? Found with MealSpin",
     "edit": "Edit",
@@ -289,8 +289,8 @@
     "today": "Today",
     "swap": "Swap this dish",
     "empty": "No menu yet",
-    "dayKcal": "≈ {{count}} kcal / day",
-    "dayOfTarget": "≈ {{count}} / {{target}} kcal"
+    "dayKcal": "≈ {{count, number}} kcal / day",
+    "dayOfTarget": "≈ {{count, number}} / {{target, number}} kcal"
   },
   "newRecipe": {
     "title": "Add my dish",
@@ -410,12 +410,17 @@
     "edit": "Update my info",
     "disclaimer": "An estimate for healthy adults, not medical advice. If you are pregnant, ill or under 18, ask a doctor or dietitian.",
     "fit": {
-      "light": "Light for your {{meal}} (≈{{budget}} kcal)",
-      "fits": "Just right for your {{meal}} (≈{{budget}} kcal)",
-      "hearty": "Hearty for your {{meal}} (≈{{budget}} kcal)"
+      "light": "Light for your {{meal}} (≈{{budget, number}} kcal)",
+      "fits": "Just right for your {{meal}} (≈{{budget, number}} kcal)",
+      "hearty": "Hearty for your {{meal}} (≈{{budget, number}} kcal)"
     },
     "shortcutTitle": "How much should I eat?",
     "shortcutSubtitle": "Get your daily calories in 30 seconds",
-    "shortcutTarget": "Your goal: {{count}} kcal a day"
+    "shortcutTarget": "Your goal: {{count, number}} kcal a day",
+    "fitShort": {
+      "light": "A bit light",
+      "fits": "Just right",
+      "hearty": "Hearty"
+    }
   }
 }

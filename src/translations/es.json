@@ -434,5 +434,19 @@
     "growNote": "Antes de los 18 sigues creciendo, así que mostramos la energía que necesitas para crecer bien. Para cambiar tu peso, habla con tus padres y un médico.",
     "growing": "Creciendo",
     "growingHint": "Energía para crecer bien"
+  },
+  "safety": {
+    "title": "Cocina con seguridad",
+    "poultry": "Cocina el pollo hasta 74 °C en la parte más gruesa: sin carne rosada y con jugos claros.",
+    "mince": "Cocina la carne picada hasta 71 °C, sin nada rosado por dentro.",
+    "wholeMeat": "Cocina las piezas de cerdo y res al menos a 63 °C y déjalas reposar 3 minutos.",
+    "seafood": "Cocina pescado y gambas hasta 63 °C: la carne se vuelve opaca y se separa fácilmente.",
+    "softEgg": "Este plato puede llevar huevo poco cuajado. Para niños pequeños, mayores, embarazadas o personas enfermas, cuaja bien el huevo o usa huevo pasteurizado.",
+    "rareBeef": "Res poco hecha: compra carne fresca en un lugar de confianza y mantenla fría. Para niños pequeños, mayores, embarazadas o personas enfermas, cocínala hasta 63 °C.",
+    "leftoverRice": "Enfría rápido el arroz sobrante, refrigéralo en menos de 1 hora y úsalo en 1 día. Saltéalo hasta que humee.",
+    "rawSprouts": "Los brotes de soja crudos pueden tener bacterias. Lávalos bien; para niños pequeños, mayores, embarazadas o personas enfermas, escáldalos antes.",
+    "marinate": "Marina en la nevera. Desecha la marinada que tocó carne cruda o hiérvela antes de usarla como salsa.",
+    "hygiene": "Lávate las manos y usa tablas y cuchillos distintos para carne cruda y alimentos listos para comer.",
+    "leftovers": "Refrigera las sobras en menos de 2 horas (1 hora si hace calor) y recaliéntalas hasta que humeen."
   }
 }

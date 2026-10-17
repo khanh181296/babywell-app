@@ -4,20 +4,24 @@ _Cập nhật: 2026-10-17_
 
 ## Y tế và sức khoẻ
 
-| Điểm                     | Cách app xử lý                                                                                                                                    |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Không phải thiết bị y tế | App không chẩn đoán, không điều trị. Ghi rõ "ước tính, không phải lời khuyên y tế" ở màn Calo, trên thẻ calo từng món và trong chính sách bảo mật |
-| Công thức tính           | Mifflin-St Jeor kèm hệ số vận động chuẩn, giảm 500 / tăng 300 kcal (khoảng 0,5 kg mỗi tuần)                                                       |
-| Giới hạn an toàn         | Chỉ tính cho người 18–100 tuổi. Không gợi ý dưới 1.200 kcal (nữ) hoặc 1.500 kcal (nam). Không cho chọn "Giảm cân" khi BMI dưới 18,5               |
-| Nhóm cần hỏi bác sĩ      | Có nhắc người mang thai, có bệnh lý, rối loạn ăn uống, dưới 18 tuổi                                                                               |
-| Dị ứng                   | Không cam kết an toàn cho người dị ứng. Chỉ "ẩn món có nguyên liệu bạn tránh", luôn kèm câu nhắc kiểm tra nhãn sản phẩm                           |
-| Calo món ăn              | Tính theo bảng dinh dưỡng chuẩn USDA cho từng nguyên liệu, luôn hiện chữ "≈" và "ước tính"                                                        |
-| Mô tả trên store         | Không hứa giảm cân hay chữa bệnh                                                                                                                  |
+| Điểm                     | Cách app xử lý                                                                                                                                                                                                                                                                                                                                                                                                 |
+| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Không phải thiết bị y tế | App không chẩn đoán, không điều trị. Ghi rõ "ước tính, không phải lời khuyên y tế" ở màn Calo, trên thẻ calo từng món và trong chính sách bảo mật                                                                                                                                                                                                                                                              |
+| Công thức tính           | Mifflin-St Jeor kèm hệ số vận động chuẩn, giảm 500 / tăng 300 kcal (khoảng 0,5 kg mỗi tuần)                                                                                                                                                                                                                                                                                                                    |
+| Giới hạn an toàn         | **Người lớn (từ 18 tuổi):** Mifflin-St Jeor, không gợi ý dưới 1.200 kcal (nữ) hoặc 1.500 kcal (nam), không cho chọn "Giảm cân" khi BMI dưới 18,5. **Trẻ 3–17 tuổi:** dùng công thức nhu cầu năng lượng cho trẻ em của Viện Y khoa Mỹ (IOM), đã tính phần năng lượng để lớn; không có lựa chọn giảm hay tăng cân, không hiện BMI, có nhắc hỏi bố mẹ và bác sĩ. **Dưới 3 tuổi:** không tính, nhắn hỏi bác sĩ nhi |
+| Nhóm cần hỏi bác sĩ      | Có nhắc người mang thai, có bệnh lý, rối loạn ăn uống, dưới 18 tuổi                                                                                                                                                                                                                                                                                                                                            |
+| Dị ứng                   | Không cam kết an toàn cho người dị ứng. Chỉ "ẩn món có nguyên liệu bạn tránh", luôn kèm câu nhắc kiểm tra nhãn sản phẩm                                                                                                                                                                                                                                                                                        |
+| Calo món ăn              | Tính theo bảng dinh dưỡng chuẩn USDA cho từng nguyên liệu, luôn hiện chữ "≈" và "ước tính"                                                                                                                                                                                                                                                                                                                     |
+| Mô tả trên store         | Không hứa giảm cân hay chữa bệnh                                                                                                                                                                                                                                                                                                                                                                               |
 
 **Khi khai báo trên Play Console:**
 
 - Ở phần _App content → Health apps_, chọn loại "Nutrition and weight management". Không chọn "medical".
 - _Target audience_: chọn **13 tuổi trở lên**. Nếu chọn cả dưới 13 tuổi, app phải theo chính sách Families về quảng cáo.
+
+## An toàn thực phẩm
+
+Mỗi món có thẻ "Nấu an toàn" theo nhiệt độ chín tối thiểu của USDA FSIS (gà 74°C, thịt xay 71°C, thịt miếng và hải sản 63°C kèm 3 phút nghỉ) và 5 chìa khoá thực phẩm an toàn của WHO. Các món có trứng lòng đào, bò tái, giá sống hay dùng cơm nguội đều có cảnh báo ⚠️ riêng cho trẻ nhỏ, người già, bà bầu và người đang ốm. Logic nằm ở `src/features/recipes/safety.ts`; mẹo tự sinh theo nguyên liệu nên món mới (kể cả món người dùng tự thêm) cũng có.
 
 ## Bản quyền
 

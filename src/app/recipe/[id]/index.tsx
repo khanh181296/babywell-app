@@ -24,6 +24,7 @@ import {
   EmojiTile,
   getRecipe,
   RecipeMeta,
+  SafetyCard,
   scaleAmount,
   ServingsStepper,
   ShareCard,
@@ -245,6 +246,9 @@ export default function RecipeScreen() {
               </View>
             </View>
           ))}
+        </View>
+        <View className="mt-6 px-5">
+          <SafetyCard recipe={recipe} />
         </View>
         {recipe.custom && (
           <View className="mt-6 px-5">

@@ -434,5 +434,19 @@
     "growNote": "Dưới 18 tuổi cơ thể vẫn đang lớn, nên app gợi ý năng lượng cần để lớn khoẻ. Muốn thay đổi cân nặng, hãy hỏi bố mẹ và bác sĩ.",
     "growing": "Đang lớn",
     "growingHint": "Năng lượng để lớn khoẻ"
+  },
+  "safety": {
+    "title": "Nấu an toàn",
+    "poultry": "Nấu gà chín tới 74°C ở chỗ dày nhất: thịt không còn hồng, nước chảy ra trong.",
+    "mince": "Thịt xay phải chín tới 71°C, bên trong không còn màu hồng.",
+    "wholeMeat": "Thịt heo, thịt bò miếng nấu chín ít nhất 63°C rồi để nghỉ 3 phút.",
+    "seafood": "Cá, tôm nấu tới 63°C: thịt chuyển trắng đục và dễ tách thớ.",
+    "softEgg": "Món này có thể có trứng lòng đào. Trẻ nhỏ, người già, bà bầu hoặc người đang ốm nên ăn trứng chín kỹ hoặc dùng trứng đã tiệt trùng.",
+    "rareBeef": "Bò tái: mua thịt tươi ở nơi uy tín và giữ lạnh. Trẻ nhỏ, người già, bà bầu hoặc người đang ốm nên ăn bò chín tới 63°C.",
+    "leftoverRice": "Cơm nguội để nguội nhanh, cho vào tủ lạnh trong vòng 1 giờ và dùng trong 1 ngày. Xào tới khi nóng bốc hơi.",
+    "rawSprouts": "Giá sống có thể mang vi khuẩn. Rửa thật sạch; trẻ nhỏ, người già, bà bầu hoặc người đang ốm nên chần giá trước khi ăn.",
+    "marinate": "Ướp thịt trong tủ lạnh. Bỏ nước ướp đã dính thịt sống, hoặc đun sôi trước khi dùng làm nước sốt.",
+    "hygiene": "Rửa tay sạch, dùng thớt và dao riêng cho thịt sống và đồ ăn chín.",
+    "leftovers": "Đồ ăn thừa cất tủ lạnh trong vòng 2 giờ (1 giờ nếu trời nóng) và hâm tới khi nóng bốc hơi."
   }
 }

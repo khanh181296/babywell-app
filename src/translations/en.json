@@ -434,5 +434,19 @@
     "growNote": "Under 18 you are still growing, so we show the energy you need to grow well. To change your weight, talk with your parents and a doctor.",
     "growing": "Growing",
     "growingHint": "Energy to grow well"
+  },
+  "safety": {
+    "title": "Cook it safely",
+    "poultry": "Cook chicken to 74°C (165°F) in the thickest part: no pink meat and the juices run clear.",
+    "mince": "Cook minced meat to 71°C (160°F) with no pink left inside.",
+    "wholeMeat": "Cook whole cuts of pork and beef to at least 63°C (145°F), then rest for 3 minutes.",
+    "seafood": "Cook fish and shrimp to 63°C (145°F): the flesh turns opaque and flakes easily.",
+    "softEgg": "This dish can have soft or runny eggs. For young children, older adults, pregnant women or anyone unwell, cook the eggs until firm or use pasteurised eggs.",
+    "rareBeef": "Rare beef: buy fresh meat from a trusted shop and keep it cold. For young children, older adults, pregnant women or anyone unwell, cook the beef through to 63°C (145°F).",
+    "leftoverRice": "Cool leftover rice quickly, refrigerate it within 1 hour and use it within 1 day. Fry until steaming hot.",
+    "rawSprouts": "Raw bean sprouts can carry bacteria. Rinse them well; for young children, older adults, pregnant women or anyone unwell, blanch them first.",
+    "marinate": "Marinate in the fridge. Throw away marinade that touched raw meat, or boil it before using it as a sauce.",
+    "hygiene": "Wash your hands, and use separate boards and knives for raw meat and ready-to-eat food.",
+    "leftovers": "Refrigerate leftovers within 2 hours (1 hour on hot days) and reheat until steaming hot."
   }
 }

@@ -229,7 +229,8 @@
     "weather": "Gợi ý theo thời tiết",
     "weatherHint": "Dùng vị trí gần đúng của bạn",
     "weatherDenied": "Quyền vị trí đang tắt. Hãy bật trong cài đặt điện thoại.",
-    "premium": "MealSpin Plus"
+    "premium": "MealSpin Plus",
+    "body": "Calo của tôi"
   },
   "reminders": {
     "lunchTitle": "Trưa nay ăn gì? 🍜",
@@ -288,7 +289,8 @@
     "today": "Hôm nay",
     "swap": "Đổi món khác",
     "empty": "Chưa có thực đơn",
-    "dayKcal": "≈ {{count}} kcal / ngày"
+    "dayKcal": "≈ {{count}} kcal / ngày",
+    "dayOfTarget": "≈ {{count}} / {{target}} kcal"
   },
   "newRecipe": {
     "title": "Thêm món của tôi",
@@ -354,5 +356,66 @@
   "widget": {
     "title": "Gợi ý hôm nay",
     "tap": "Chạm để quay"
+  },
+  "body": {
+    "title": "Calo của tôi",
+    "hint": "Cho mình biết đôi chút về bạn, mình gợi ý nên ăn bao nhiêu mỗi ngày. Ăn để ngon, sống để khoẻ.",
+    "sex": "Giới tính",
+    "female": "Nữ",
+    "male": "Nam",
+    "age": "Tuổi",
+    "weightKg": "Cân nặng (kg)",
+    "weightLb": "Cân nặng (lb)",
+    "heightCm": "Chiều cao (cm)",
+    "heightFt": "Chiều cao (ft)",
+    "heightIn": "(in)",
+    "activity": "Bạn vận động thế nào?",
+    "activities": {
+      "sedentary": "Chủ yếu ngồi một chỗ",
+      "light": "Tập nhẹ 1–3 ngày/tuần",
+      "moderate": "Tập 3–5 ngày/tuần",
+      "active": "Tập nặng 6–7 ngày/tuần",
+      "veryActive": "Lao động chân tay hoặc tập 2 lần/ngày"
+    },
+    "goal": "Mục tiêu của bạn",
+    "goals": {
+      "lose": "Giảm cân",
+      "maintain": "Giữ cân",
+      "gain": "Tăng cân"
+    },
+    "calculate": "Tính ngay",
+    "invalid": "Tuổi 15–100, cao 120–230 cm, nặng 30–250 kg",
+    "dailyLabel": "Gợi ý cho bạn",
+    "kcalPerDay": "kcal mỗi ngày",
+    "snack": "Bữa phụ",
+    "protein": "Đạm",
+    "carbs": "Tinh bột",
+    "fat": "Chất béo",
+    "bmi": {
+      "under": "Thiếu cân",
+      "normal": "Bình thường",
+      "over": "Thừa cân",
+      "obese": "Béo phì"
+    },
+    "water": "Nước",
+    "perDay": "mỗi ngày",
+    "tipsTitle": "Thói quen nhỏ mà có võ",
+    "tips": {
+      "plate": "Nửa đĩa rau, một phần tư đạm, một phần tư cơm hoặc bún mì.",
+      "veg": "Mỗi ngày ăn rau củ quả nhiều màu.",
+      "slow": "Ăn chậm thôi, khoảng 20 phút cơ thể mới thấy no.",
+      "lose": "Giảm khoảng 0,5 kg mỗi tuần, nhanh hơn sẽ khó giữ.",
+      "gain": "Thêm một bữa phụ giàu đạm như sữa, trứng hay các loại hạt."
+    },
+    "edit": "Cập nhật thông tin",
+    "disclaimer": "Con số ước tính cho người trưởng thành khoẻ mạnh, không thay cho tư vấn y tế. Nếu đang mang thai, có bệnh hoặc dưới 18 tuổi, hãy hỏi bác sĩ hoặc chuyên gia dinh dưỡng.",
+    "fit": {
+      "light": "Nhẹ so với {{meal}} của bạn (≈{{budget}} kcal)",
+      "fits": "Vừa đẹp cho {{meal}} của bạn (≈{{budget}} kcal)",
+      "hearty": "Hơi nhiều cho {{meal}} của bạn (≈{{budget}} kcal)"
+    },
+    "shortcutTitle": "Mình nên ăn bao nhiêu?",
+    "shortcutSubtitle": "Tính calo mỗi ngày trong 30 giây",
+    "shortcutTarget": "Mục tiêu: {{count}} kcal mỗi ngày"
   }
 }

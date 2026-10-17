@@ -8,6 +8,7 @@ import { SafeAreaView } from 'react-native-safe-area-context'
 
 import { toast } from '@/components/feedback'
 import { Button, Icon, Text } from '@/components/ui'
+import { useDailyTarget } from '@/features/health'
 import { activeExclusions, type PlanDay, useKitchenStore } from '@/features/kitchen'
 import { dayKey, generatePlan, planRecipeIds } from '@/features/plan'
 import {
@@ -30,6 +31,7 @@ export default function PlanScreen() {
   const { t } = useTranslation()
   const { language } = useLanguage()
   const plan = useKitchenStore((state) => state.plan)
+  const target = useDailyTarget()
   const [today] = useState(() => dayKey(new Date()))
   // Keep only today and the days ahead
   const days = useMemo(() => plan.filter((day) => day.date >= today), [plan, today])
@@ -79,6 +81,17 @@ export default function PlanScreen() {
       <ScrollView contentContainerClassName="gap-4 px-5 pb-10 pt-2">
         <Text variant="h1">{t('plan.title')}</Text>
         <Text tone="muted">{t('plan.subtitle')}</Text>
+        <Pressable
+          accessibilityRole="button"
+          onPress={() => router.push('/body')}
+          className="flex-row items-center gap-3 rounded-xl bg-secondary p-3 active:opacity-70"
+        >
+          <Text className="text-2xl">🎯</Text>
+          <Text variant="label" className="flex-1">
+            {target ? t('body.shortcutTarget', { count: target }) : t('body.shortcutSubtitle')}
+          </Text>
+          <Text tone="primary">›</Text>
+        </Pressable>
 
         {days.length === 0 ? (
           <View className="items-center gap-4 rounded-2xl bg-secondary p-8">
@@ -110,7 +123,10 @@ export default function PlanScreen() {
                     {formatDay(day.date)}
                   </Text>
                   <Text variant="caption" tone="muted">
-                    🔥 {t('plan.dayKcal', { count: dayCalories(day) })}
+                    🔥{' '}
+                    {target
+                      ? t('plan.dayOfTarget', { count: dayCalories(day), target })
+                      : t('plan.dayKcal', { count: dayCalories(day) })}
                   </Text>
                 </View>
                 {MEALS.map((meal) => (

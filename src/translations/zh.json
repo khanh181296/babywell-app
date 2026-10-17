@@ -222,7 +222,8 @@
     "weather": "根据天气推荐",
     "weatherHint": "使用你的大致位置",
     "weatherDenied": "位置权限已关闭，请在手机设置中开启。",
-    "premium": "MealSpin Plus"
+    "premium": "MealSpin Plus",
+    "body": "我的卡路里"
   },
   "reminders": {
     "lunchTitle": "午饭吃什么？🍜",
@@ -281,7 +282,8 @@
     "today": "今天",
     "swap": "换一道菜",
     "empty": "还没有菜单",
-    "dayKcal": "每天约 {{count}} 千卡"
+    "dayKcal": "每天约 {{count}} 千卡",
+    "dayOfTarget": "≈ {{count}} / {{target}} kcal"
   },
   "newRecipe": {
     "title": "添加我的菜",
@@ -347,5 +349,66 @@
   "widget": {
     "title": "今日推荐",
     "tap": "点一下转盘"
+  },
+  "body": {
+    "title": "我的卡路里",
+    "hint": "告诉我们一点关于你的信息，我们会建议你每天吃多少。吃得香，活得健康。",
+    "sex": "性别",
+    "female": "女",
+    "male": "男",
+    "age": "年龄",
+    "weightKg": "体重 (kg)",
+    "weightLb": "体重 (lb)",
+    "heightCm": "身高 (cm)",
+    "heightFt": "身高 (ft)",
+    "heightIn": "(in)",
+    "activity": "你的活动量如何？",
+    "activities": {
+      "sedentary": "大部分时间坐着",
+      "light": "轻度运动 每周1–3天",
+      "moderate": "运动 每周3–5天",
+      "active": "高强度运动 每周6–7天",
+      "veryActive": "体力劳动或每天训练两次"
+    },
+    "goal": "你的目标",
+    "goals": {
+      "lose": "减重",
+      "maintain": "保持现状",
+      "gain": "增重"
+    },
+    "calculate": "计算",
+    "invalid": "年龄15–100，身高120–230厘米，体重30–250公斤",
+    "dailyLabel": "为你推荐",
+    "kcalPerDay": "千卡 / 天",
+    "snack": "加餐",
+    "protein": "蛋白质",
+    "carbs": "碳水",
+    "fat": "脂肪",
+    "bmi": {
+      "under": "偏瘦",
+      "normal": "正常",
+      "over": "超重",
+      "obese": "肥胖"
+    },
+    "water": "饮水",
+    "perDay": "每天",
+    "tipsTitle": "有帮助的小习惯",
+    "tips": {
+      "plate": "半盘蔬菜，四分之一蛋白质，四分之一米饭或面条。",
+      "veg": "每天吃多种颜色的蔬菜水果。",
+      "slow": "慢慢吃，大约20分钟才会感到饱。",
+      "lose": "每周减约0.5公斤，太快难以坚持。",
+      "gain": "加一份富含蛋白质的加餐，比如牛奶、鸡蛋或坚果。"
+    },
+    "edit": "更新我的信息",
+    "disclaimer": "这是针对健康成年人的估算，不构成医疗建议。如果你怀孕、患病或未满18岁，请咨询医生或营养师。",
+    "fit": {
+      "light": "作为{{meal}}偏清淡 (≈{{budget}} kcal)",
+      "fits": "作为{{meal}}刚刚好 (≈{{budget}} kcal)",
+      "hearty": "作为{{meal}}分量偏多 (≈{{budget}} kcal)"
+    },
+    "shortcutTitle": "我该吃多少？",
+    "shortcutSubtitle": "30秒算出每日卡路里",
+    "shortcutTarget": "目标：每天 {{count}} kcal"
   }
 }

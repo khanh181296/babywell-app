@@ -229,7 +229,8 @@
     "weather": "Ideas según el tiempo",
     "weatherHint": "Usa tu ubicación aproximada",
     "weatherDenied": "La ubicación está desactivada. Actívala en los ajustes del teléfono.",
-    "premium": "MealSpin Plus"
+    "premium": "MealSpin Plus",
+    "body": "Mis calorías"
   },
   "reminders": {
     "lunchTitle": "¿Qué comemos hoy? 🍜",
@@ -288,7 +289,8 @@
     "today": "Hoy",
     "swap": "Cambiar este plato",
     "empty": "Aún no hay menú",
-    "dayKcal": "≈ {{count}} kcal / día"
+    "dayKcal": "≈ {{count}} kcal / día",
+    "dayOfTarget": "≈ {{count}} / {{target}} kcal"
   },
   "newRecipe": {
     "title": "Añadir mi plato",
@@ -354,5 +356,66 @@
   "widget": {
     "title": "Idea de hoy",
     "tap": "Toca para girar"
+  },
+  "body": {
+    "title": "Mis calorías",
+    "hint": "Cuéntanos un poco sobre ti y te sugerimos cuánto comer al día. Comer rico, vivir sano.",
+    "sex": "Sexo",
+    "female": "Mujer",
+    "male": "Hombre",
+    "age": "Edad",
+    "weightKg": "Peso (kg)",
+    "weightLb": "Peso (lb)",
+    "heightCm": "Altura (cm)",
+    "heightFt": "Altura (ft)",
+    "heightIn": "(in)",
+    "activity": "¿Qué tan activo eres?",
+    "activities": {
+      "sedentary": "Casi siempre sentado",
+      "light": "Ejercicio ligero 1–3 días/semana",
+      "moderate": "Ejercicio 3–5 días/semana",
+      "active": "Ejercicio intenso 6–7 días/semana",
+      "veryActive": "Trabajo físico o entreno dos veces al día"
+    },
+    "goal": "Tu objetivo",
+    "goals": {
+      "lose": "Bajar de peso",
+      "maintain": "Mantenerme",
+      "gain": "Subir de peso"
+    },
+    "calculate": "Calcular",
+    "invalid": "Edad 15–100, altura 120–230 cm, peso 30–250 kg",
+    "dailyLabel": "Sugerido para ti",
+    "kcalPerDay": "kcal al día",
+    "snack": "Merienda",
+    "protein": "Proteína",
+    "carbs": "Carbohidratos",
+    "fat": "Grasa",
+    "bmi": {
+      "under": "Bajo peso",
+      "normal": "Saludable",
+      "over": "Sobrepeso",
+      "obese": "Obesidad"
+    },
+    "water": "Agua",
+    "perDay": "al día",
+    "tipsTitle": "Pequeños hábitos que ayudan",
+    "tips": {
+      "plate": "Medio plato de verduras, un cuarto de proteína y un cuarto de arroz o pasta.",
+      "veg": "Come verduras y frutas de muchos colores cada día.",
+      "slow": "Come despacio: tardas unos 20 minutos en sentirte lleno.",
+      "lose": "Baja unos 0,5 kg por semana; más rápido cuesta mantenerlo.",
+      "gain": "Añade una merienda con proteína, como leche, huevos o frutos secos."
+    },
+    "edit": "Actualizar mis datos",
+    "disclaimer": "Una estimación para adultos sanos, no es consejo médico. Si estás embarazada, enfermo o eres menor de 18, consulta a un médico o nutricionista.",
+    "fit": {
+      "light": "Ligero para tu {{meal}} (≈{{budget}} kcal)",
+      "fits": "Justo para tu {{meal}} (≈{{budget}} kcal)",
+      "hearty": "Abundante para tu {{meal}} (≈{{budget}} kcal)"
+    },
+    "shortcutTitle": "¿Cuánto debo comer?",
+    "shortcutSubtitle": "Tus calorías diarias en 30 segundos",
+    "shortcutTarget": "Tu meta: {{count}} kcal al día"
   }
 }

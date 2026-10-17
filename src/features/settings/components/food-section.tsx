@@ -1,10 +1,11 @@
 import { router } from 'expo-router'
-import { CloudSun, Crown, Salad, Scale, Users } from 'lucide-react-native'
+import { CloudSun, Crown, Flame, Salad, Scale, Users } from 'lucide-react-native'
 import { useTranslation } from 'react-i18next'
 import { View } from 'react-native'
 
 import { toast } from '@/components/feedback'
 import { Card, Divider, Icon, ListItem, SegmentedControl, Switch, Text } from '@/components/ui'
+import { useDailyTarget } from '@/features/health'
 import { useKitchenStore } from '@/features/kitchen'
 import { usePremium } from '@/features/premium'
 import { type UnitSystem, useDisplayPrefs } from '@/features/recipes'
@@ -17,6 +18,7 @@ export function FoodSection() {
   const weatherEnabled = useKitchenStore((state) => state.weatherEnabled)
   const unitSystem = useDisplayPrefs((state) => state.unitSystem)
   const plus = usePremium((state) => state.plus)
+  const daily = useDailyTarget()
 
   const toggleWeather = async (value: boolean) => {
     if (!value) return useKitchenStore.getState().setWeatherEnabled(false)
@@ -36,6 +38,13 @@ export function FoodSection() {
         />
       </Card>
       <Card>
+        <ListItem
+          icon={Flame}
+          title={t('settings.body')}
+          value={daily ? `${daily.toLocaleString()} kcal` : undefined}
+          onPress={() => router.push('/body')}
+        />
+        <Divider className="ml-12" />
         <ListItem
           icon={Salad}
           title={t('settings.diet')}

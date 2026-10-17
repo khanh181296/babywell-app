@@ -16,11 +16,11 @@ import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context'
 
 import { dialog, toast } from '@/components/feedback'
 import { Button, Checkbox, EmptyState, Icon, Text } from '@/components/ui'
+import { CalorieFit } from '@/features/health'
 import { useKitchenStore } from '@/features/kitchen'
 import {
   CUISINE_STYLE,
   EmojiTile,
-  estimateCalories,
   getRecipe,
   RecipeMeta,
   scaleAmount,
@@ -102,8 +102,6 @@ export default function RecipeScreen() {
     router.back()
   }
 
-  const kcal = estimateCalories(recipe)
-
   const stepsTranslated = language === 'en' || recipe.steps.every((step) => step.text[language])
 
   return (
@@ -157,11 +155,7 @@ export default function RecipeScreen() {
           <Text variant="h1">{text(recipe.name)}</Text>
           <Text tone="muted">{text(recipe.description)}</Text>
           <RecipeMeta recipe={recipe} />
-          {kcal ? (
-            <Text variant="caption" tone="muted">
-              🔥 {t('recipe.kcal', { count: kcal })}
-            </Text>
-          ) : null}
+          <CalorieFit recipe={recipe} meal={recipe.meals[0] ?? 'lunch'} />
           {recipe.marinateMinutes ? (
             <Text variant="caption" tone="muted">
               ⏳ {t('recipe.marinate', { time: duration(recipe.marinateMinutes) })}

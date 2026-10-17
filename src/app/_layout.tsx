@@ -92,6 +92,7 @@ function RootLayout() {
         <Stack.Screen name="recipe/new" />
         <Stack.Screen name="diet" />
         <Stack.Screen name="household" />
+        <Stack.Screen name="body" />
         <Stack.Screen name="premium" options={{ presentation: 'modal' }} />
       </Stack>
     </AppProviders>

@@ -9,6 +9,7 @@ import Animated, { FadeInDown, ZoomIn } from 'react-native-reanimated'
 
 import { toast } from '@/components/feedback'
 import { Button, Icon, Text } from '@/components/ui'
+import { CalorieFit, useDailyTarget } from '@/features/health'
 import { activeExclusions, SPINS_PER_AD, spinsLeft, useKitchenStore } from '@/features/kitchen'
 import { activeOccasions } from '@/features/occasions'
 import { usePremium } from '@/features/premium'
@@ -328,7 +329,7 @@ export function TodayView() {
         </View>
       )}
 
-      {result && <ResultCard recipe={result} />}
+      {result && <ResultCard recipe={result} meal={meal} />}
       {!result && !spinning && candidates.length > 0 && (
         <Text tone="muted" className="px-8 text-center">
           {t('today.tapToSpin')}
@@ -346,6 +347,7 @@ export function TodayView() {
             onPress={() => router.push(`/occasion/${occasion.id}`)}
           />
         ))}
+        <BodyShortcut />
         <Shortcut
           icon={Refrigerator}
           emoji="📅"
@@ -368,7 +370,7 @@ export function TodayView() {
   )
 }
 
-function ResultCard({ recipe }: { recipe: Recipe }) {
+function ResultCard({ recipe, meal }: { recipe: Recipe; meal: Meal }) {
   const { t } = useTranslation()
   const { text } = useRecipeText()
   const isFavorite = useKitchenStore((state) => state.favorites.includes(recipe.id))
@@ -384,6 +386,7 @@ function ResultCard({ recipe }: { recipe: Recipe }) {
             </Text>
             <Text variant="h2">{text(recipe.name)}</Text>
             <RecipeMeta recipe={recipe} />
+            <CalorieFit recipe={recipe} meal={meal} />
           </View>
           <Pressable
             accessibilityRole="button"
@@ -401,6 +404,20 @@ function ResultCard({ recipe }: { recipe: Recipe }) {
         <Button label={t('today.seeRecipe')} onPress={() => router.push(`/recipe/${recipe.id}`)} />
       </View>
     </Animated.View>
+  )
+}
+
+function BodyShortcut() {
+  const { t } = useTranslation()
+  const daily = useDailyTarget()
+  return (
+    <Shortcut
+      icon={Refrigerator}
+      emoji="🎯"
+      title={t('body.shortcutTitle')}
+      subtitle={daily ? t('body.shortcutTarget', { count: daily }) : t('body.shortcutSubtitle')}
+      onPress={() => router.push('/body')}
+    />
   )
 }
 

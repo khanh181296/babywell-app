@@ -287,7 +287,8 @@
     "addAll": "Añadir los ingredientes de la semana a la lista",
     "today": "Hoy",
     "swap": "Cambiar este plato",
-    "empty": "Aún no hay menú"
+    "empty": "Aún no hay menú",
+    "dayKcal": "≈ {{count}} kcal / día"
   },
   "newRecipe": {
     "title": "Añadir mi plato",

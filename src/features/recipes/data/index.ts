@@ -8,13 +8,14 @@ import { thai } from './recipes/thai'
 import { vietnamese } from './recipes/vietnamese'
 import { western } from './recipes/western'
 import { es } from './translations/es'
+import { ko } from './translations/ko'
 
 export { DIET_TAGS, type DietTag, INGREDIENT_TAGS } from './diet'
 export { INGREDIENTS } from './ingredients'
 export { DEFAULT_UNIT_GRAMS, NUTRITION } from './nutrition'
 
 /** [description, ...steps] per recipe for languages beyond English and Vietnamese */
-export const RECIPE_TRANSLATIONS: Partial<Record<Language, Record<string, string[]>>> = { es }
+export const RECIPE_TRANSLATIONS: Partial<Record<Language, Record<string, string[]>>> = { es, ko }
 
 function withTranslations(recipe: Recipe): Recipe {
   const description = { ...recipe.description }

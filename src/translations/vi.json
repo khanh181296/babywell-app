@@ -287,7 +287,8 @@
     "addAll": "Thêm nguyên liệu cả tuần vào danh sách đi chợ",
     "today": "Hôm nay",
     "swap": "Đổi món khác",
-    "empty": "Chưa có thực đơn"
+    "empty": "Chưa có thực đơn",
+    "dayKcal": "≈ {{count}} kcal / ngày"
   },
   "newRecipe": {
     "title": "Thêm món của tôi",

@@ -280,7 +280,8 @@
     "addAll": "把本周食材加入购物清单",
     "today": "今天",
     "swap": "换一道菜",
-    "empty": "还没有菜单"
+    "empty": "还没有菜单",
+    "dayKcal": "每天约 {{count}} 千卡"
   },
   "newRecipe": {
     "title": "添加我的菜",

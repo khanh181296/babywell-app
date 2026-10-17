@@ -287,7 +287,8 @@
     "addAll": "Add the week's ingredients to the shopping list",
     "today": "Today",
     "swap": "Swap this dish",
-    "empty": "No menu yet"
+    "empty": "No menu yet",
+    "dayKcal": "≈ {{count}} kcal / day"
   },
   "newRecipe": {
     "title": "Add my dish",

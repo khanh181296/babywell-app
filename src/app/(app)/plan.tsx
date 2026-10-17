@@ -12,6 +12,7 @@ import { activeExclusions, type PlanDay, useKitchenStore } from '@/features/kitc
 import { dayKey, generatePlan, planRecipeIds } from '@/features/plan'
 import {
   EmojiTile,
+  estimateCalories,
   filterRecipes,
   getRecipe,
   type Meal,
@@ -103,10 +104,15 @@ export default function PlanScreen() {
             </View>
             {days.map((day) => (
               <View key={day.date} className="gap-2 rounded-2xl border border-border bg-card p-4">
-                <Text variant="h3" className="capitalize">
-                  {day.date === today ? `⭐ ${t('plan.today')} · ` : ''}
-                  {formatDay(day.date)}
-                </Text>
+                <View className="flex-row items-center justify-between gap-2">
+                  <Text variant="h3" className="flex-1 capitalize">
+                    {day.date === today ? `⭐ ${t('plan.today')} · ` : ''}
+                    {formatDay(day.date)}
+                  </Text>
+                  <Text variant="caption" tone="muted">
+                    🔥 {t('plan.dayKcal', { count: dayCalories(day) })}
+                  </Text>
+                </View>
                 {MEALS.map((meal) => (
                   <PlanSlot key={meal} day={day} meal={meal} onSwap={() => swap(day, meal)} />
                 ))}
@@ -118,6 +124,14 @@ export default function PlanScreen() {
       </ScrollView>
     </SafeAreaView>
   )
+}
+
+/** Estimated kcal for one serving of each planned meal */
+function dayCalories(day: PlanDay) {
+  return MEALS.reduce((total, meal) => {
+    const recipe = day[meal] ? getRecipe(day[meal]!) : undefined
+    return total + ((recipe && estimateCalories(recipe)) || 0)
+  }, 0)
 }
 
 function PlanSlot({ day, meal, onSwap }: { day: PlanDay; meal: Meal; onSwap: () => void }) {
@@ -136,6 +150,7 @@ function PlanSlot({ day, meal, onSwap }: { day: PlanDay; meal: Meal; onSwap: () 
         <View className="flex-1">
           <Text variant="caption" tone="muted">
             {MEAL_EMOJI[meal]} {t(`meals.${meal}`)} · {duration(recipe.minutes)}
+            {estimateCalories(recipe) ? ` · ≈${estimateCalories(recipe)} kcal` : ''}
           </Text>
           <Text variant="label" numberOfLines={1}>
             {text(recipe.name)}

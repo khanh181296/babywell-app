@@ -280,7 +280,8 @@
     "addAll": "今週の材料を買い物リストに追加",
     "today": "今日",
     "swap": "別の料理に変える",
-    "empty": "まだ献立がありません"
+    "empty": "まだ献立がありません",
+    "dayKcal": "1日 約{{count}} kcal"
   },
   "newRecipe": {
     "title": "マイ料理を追加",

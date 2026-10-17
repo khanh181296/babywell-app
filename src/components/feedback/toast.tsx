@@ -1,7 +1,8 @@
 import { CircleAlert, CircleCheck, Info, type LucideIcon } from 'lucide-react-native'
-import { Pressable, View } from 'react-native'
+import { Platform, Pressable, View } from 'react-native'
 import Animated, { FadeInUp, FadeOutUp, LinearTransition } from 'react-native-reanimated'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
+import { FullWindowOverlay } from 'react-native-screens'
 import { create } from 'zustand'
 
 import { Icon } from '@/components/ui/icon'
@@ -61,7 +62,7 @@ export function ToastHost() {
   const dismiss = useToastStore((state) => state.dismiss)
   const insets = useSafeAreaInsets()
 
-  return (
+  const content = (
     <View
       pointerEvents="box-none"
       className="absolute inset-x-0 top-0 gap-2 px-4"
@@ -88,4 +89,6 @@ export function ToastHost() {
       ))}
     </View>
   )
+  // On iOS a full-screen modal (cook mode) covers root views; this layer sits above it
+  return Platform.OS === 'ios' ? <FullWindowOverlay>{content}</FullWindowOverlay> : content
 }

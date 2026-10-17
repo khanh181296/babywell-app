@@ -1,67 +1,41 @@
 import { Tabs } from 'expo-router'
-import { CalendarDays, Compass, Heart, Settings, Sparkles } from 'lucide-react-native'
 import { useTranslation } from 'react-i18next'
 
-import { useThemeColors } from '@/lib/theme'
+import { FunTabBar } from '@/components/navigation/fun-tab-bar'
+
+const TAB_EMOJI: Record<string, string> = {
+  index: '🎡',
+  plan: '📅',
+  explore: '🧭',
+  saved: '💖',
+  settings: '⚙️',
+}
 
 export default function AppLayout() {
   const { t } = useTranslation()
-  const { colors } = useThemeColors()
 
   return (
     <Tabs
-      screenOptions={{
-        headerShown: false,
-        tabBarActiveTintColor: colors.primary,
-        tabBarInactiveTintColor: colors['muted-foreground'],
-        tabBarLabelStyle: { fontFamily: 'Nunito_700Bold', fontSize: 12 },
-        tabBarStyle: {
-          backgroundColor: colors.card,
-          borderTopColor: colors.border,
-          height: 64,
-          paddingTop: 6,
-        },
-      }}
+      tabBar={(props) => <FunTabBar {...props} emoji={TAB_EMOJI} />}
+      screenOptions={{ headerShown: false }}
     >
       <Tabs.Screen
         name="index"
-        options={{
-          title: t('tabs.today'),
-          tabBarButtonTestID: 'tab-today',
-          tabBarIcon: ({ color, size }) => <Sparkles color={color} size={size} />,
-        }}
+        options={{ title: t('tabs.today'), tabBarButtonTestID: 'tab-today' }}
       />
       <Tabs.Screen
         name="plan"
-        options={{
-          title: t('tabs.plan'),
-          tabBarButtonTestID: 'tab-plan',
-          tabBarIcon: ({ color, size }) => <CalendarDays color={color} size={size} />,
-        }}
+        options={{ title: t('tabs.plan'), tabBarButtonTestID: 'tab-plan' }}
       />
       <Tabs.Screen
         name="explore"
-        options={{
-          title: t('tabs.explore'),
-          tabBarButtonTestID: 'tab-explore',
-          tabBarIcon: ({ color, size }) => <Compass color={color} size={size} />,
-        }}
+        options={{ title: t('tabs.explore'), tabBarButtonTestID: 'tab-explore' }}
       />
       <Tabs.Screen
         name="saved"
-        options={{
-          title: t('tabs.saved'),
-          tabBarButtonTestID: 'tab-saved',
-          tabBarIcon: ({ color, size }) => <Heart color={color} size={size} />,
-        }}
+        options={{ title: t('tabs.saved'), tabBarButtonTestID: 'tab-saved' }}
       />
-      <Tabs.Screen
-        name="settings"
-        options={{
-          title: t('tabs.settings'),
-          tabBarIcon: ({ color, size }) => <Settings color={color} size={size} />,
-        }}
-      />
+      <Tabs.Screen name="settings" options={{ title: t('tabs.settings') }} />
     </Tabs>
   )
 }

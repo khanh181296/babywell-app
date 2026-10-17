@@ -13,11 +13,11 @@ import {
 } from 'lucide-react-native'
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Pressable, ScrollView, View } from 'react-native'
+import { Alert, Pressable, ScrollView, View } from 'react-native'
 import Animated, { FadeIn, SlideInRight, ZoomIn } from 'react-native-reanimated'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 
-import { dialog, toast } from '@/components/feedback'
+import { toast } from '@/components/feedback'
 import { Button, Icon, Text } from '@/components/ui'
 import { formatClock, useCountdown } from '@/features/cook'
 import { computeBadges, currentStreak, useKitchenStore } from '@/features/kitchen'
@@ -66,14 +66,13 @@ export default function CookScreen() {
   const step = steps[index]!
   const last = index === steps.length - 1
 
-  const exit = async () => {
+  // A native alert: the in-app dialog host cannot present above this full-screen modal on iOS
+  const exit = () => {
     if (done) return router.back()
-    const confirmed = await dialog.confirm({
-      title: t('cook.exit'),
-      message: t('cook.exitMessage'),
-      confirmLabel: t('common.close'),
-    })
-    if (confirmed) router.back()
+    Alert.alert(t('cook.exit'), t('cook.exitMessage'), [
+      { text: t('common.cancel'), style: 'cancel' },
+      { text: t('common.close'), style: 'destructive', onPress: () => router.back() },
+    ])
   }
 
   const readAloud = () => {

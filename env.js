@@ -28,6 +28,8 @@ const clientSchema = z.object({
   SENTRY_DSN: z.union([z.url(), z.literal('')]).default(''),
   FIREBASE_ENABLED: z.boolean(),
   /** AdMob ad unit IDs. Empty uses Google's test ads (always the case in development). */
+  /** Shown in the privacy policy and sent to MET Norway, whose terms ask clients to identify themselves */
+  SUPPORT_EMAIL: z.union([z.email(), z.literal('')]).default(''),
   ADMOB_BANNER_ANDROID: z.string().default(''),
   ADMOB_BANNER_IOS: z.string().default(''),
   ADMOB_REWARDED_ANDROID: z.string().default(''),

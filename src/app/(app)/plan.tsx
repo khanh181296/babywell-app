@@ -43,13 +43,15 @@ export default function PlanScreen() {
 
   const generate = () => {
     void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success)
-    useKitchenStore.getState().setPlan(generatePlan(new Date(), filter()))
+    useKitchenStore.getState().setPlan(generatePlan(new Date(), filter(), 7, Math.random, target))
   }
 
   const swap = (day: PlanDay, meal: Meal) => {
     const used = new Set(planRecipeIds(days))
-    const options = filterRecipes({ ...filter(), meal }).filter((recipe) => !used.has(recipe.id))
-    const pick = pickRandom(options)
+    const sameDay = new Set(MEALS.map((item) => day[item]))
+    const options = filterRecipes({ ...filter(), meal }).filter((recipe) => !sameDay.has(recipe.id))
+    const unused = options.filter((recipe) => !used.has(recipe.id))
+    const pick = pickRandom(unused.length ? unused : options)
     if (!pick) return
     void Haptics.selectionAsync()
     useKitchenStore.getState().setPlanSlot(day.date, meal, pick.id)

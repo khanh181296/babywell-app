@@ -36,7 +36,7 @@ MealSpin picks a dish for breakfast, lunch or dinner from Vietnamese, Chinese, K
 • Swap any dish, add the whole week to your shopping list
 
 👨‍👩‍👧 FOR THE WHOLE FAMILY
-• Set allergies and diets: no pork, seafood, peanuts, dairy, gluten, alcohol and more
+• Hide dishes with ingredients you avoid: pork, seafood, peanuts, dairy, gluten, alcohol and more (always check labels)
 • Add family members and pick who's eating today
 
 ✨ AND MORE
@@ -44,7 +44,7 @@ MealSpin picks a dish for breakfast, lunch or dinner from Vietnamese, Chinese, K
 • Streaks and badges
 • Add your own family recipes
 • Share a cute recipe card with friends
-• Calorie estimates, US or metric units
+• Personal daily calorie guide and per-dish estimates (not medical advice), US or metric units
 • Home screen widget with today's idea
 • English, Tiếng Việt, Español, 한국어, 日本語, 简体中文
 
@@ -85,7 +85,7 @@ MealSpin chọn món cho bữa sáng, trưa, tối từ ẩm thực Việt, Trun
 • Đổi món tuỳ ý, thêm nguyên liệu cả tuần vào danh sách đi chợ
 
 👨‍👩‍👧 CHO CẢ GIA ĐÌNH
-• Cài dị ứng và chế độ ăn: không heo, hải sản, đậu phộng, sữa, gluten, rượu...
+• Ẩn món có nguyên liệu bạn tránh: heo, hải sản, đậu phộng, sữa, gluten, rượu... (luôn kiểm tra nhãn sản phẩm)
 • Thêm thành viên, chọn hôm nay ai ăn
 
 ✨ VÀ CÒN NỮA
@@ -93,7 +93,7 @@ MealSpin chọn món cho bữa sáng, trưa, tối từ ẩm thực Việt, Trun
 • Chuỗi ngày nấu và huy hiệu
 • Thêm món gia truyền của riêng bạn
 • Chia sẻ thẻ món dễ thương cho bạn bè
-• Ước tính calo, đơn vị kiểu Mỹ hoặc hệ mét
+• Gợi ý calo mỗi ngày theo thể trạng và ước tính calo từng món (không thay tư vấn y tế), đơn vị Mỹ hoặc hệ mét
 • Widget màn hình chính gợi ý món hôm nay
 • Tiếng Việt, English, Español, 한국어, 日本語, 简体中文
 
@@ -134,7 +134,7 @@ MealSpin elige un plato para el desayuno, el almuerzo o la cena entre la cocina 
 • Cambia cualquier plato y añade toda la semana a la lista de la compra
 
 👨‍👩‍👧 PARA TODA LA FAMILIA
-• Alergias y dietas: sin cerdo, marisco, cacahuetes, lácteos, gluten, alcohol y más
+• Oculta platos con ingredientes que evitas: cerdo, marisco, cacahuetes, lácteos, gluten, alcohol y más (revisa siempre las etiquetas)
 • Añade a tu familia y elige quién come hoy
 
 ✨ Y ADEMÁS
@@ -142,7 +142,7 @@ MealSpin elige un plato para el desayuno, el almuerzo o la cena entre la cocina 
 • Rachas e insignias
 • Añade tus propias recetas
 • Comparte una tarjeta de receta con tus amigos
-• Calorías estimadas, unidades métricas o de EE. UU.
+• Guía personal de calorías diarias y estimación por plato (no es consejo médico), unidades métricas o de EE. UU.
 • Widget con la idea del día
 • Español, English, Tiếng Việt, 한국어, 日本語, 简体中文
 
@@ -183,7 +183,7 @@ MealSpin은 베트남, 중국, 한국, 일본, 태국, 양식 중에서 아침, 
 • 원하는 요리로 바꾸고 일주일 재료를 장보기 목록에
 
 👨‍👩‍👧 온 가족을 위해
-• 알레르기와 식단 설정: 돼지고기, 해산물, 땅콩, 유제품, 글루텐, 술 등
+• 피하는 재료가 든 요리 숨기기: 돼지고기, 해산물, 땅콩, 유제품, 글루텐, 술 등 (제품 표시를 꼭 확인하세요)
 • 가족을 추가하고 오늘 먹을 사람 선택
 
 ✨ 그리고
@@ -191,7 +191,7 @@ MealSpin은 베트남, 중국, 한국, 일본, 태국, 양식 중에서 아침, 
 • 연속 기록과 배지
 • 나만의 레시피 추가
 • 귀여운 레시피 카드 공유
-• 칼로리 추정, 미터법 또는 미국 단위
+• 나에게 맞는 하루 칼로리 안내와 요리별 추정치(의학적 조언 아님), 미터법 또는 미국 단위
 • 오늘의 메뉴 홈 화면 위젯
 • 한국어, English, Tiếng Việt, Español, 日本語, 简体中文
 
@@ -232,7 +232,7 @@ MealSpinはベトナム、中華、韓国、和食、タイ、洋食から朝・
 • 料理の入れ替えも自由、1週間分の材料を買い物リストへ
 
 👨‍👩‍👧 家族みんなで
-• アレルギーや食事制限：豚肉、魚介、ピーナッツ、乳製品、グルテン、アルコールなど
+• 避けたい食材を使う料理を非表示：豚肉、魚介、ピーナッツ、乳製品、グルテン、アルコールなど（表示は必ずご確認ください）
 • 家族を登録して、今日食べる人を選ぶ
 
 ✨ ほかにも
@@ -240,7 +240,7 @@ MealSpinはベトナム、中華、韓国、和食、タイ、洋食から朝・
 • 連続記録とバッジ
 • 自分のレシピを追加
 • かわいいレシピカードをシェア
-• カロリー目安、メートル法・米国単位
+• あなた向けの1日のカロリー目安と料理ごとの推定値（医療アドバイスではありません）、メートル法・米国単位
 • 今日のごはんを表示するホーム画面ウィジェット
 • 日本語、English、Tiếng Việt、Español、한국어、简体中文
 
@@ -281,7 +281,7 @@ MealSpin 从越南菜、中餐、韩餐、日料、泰餐和西餐中为你挑�
 • 随意换菜，把一周食材加入购物清单
 
 👨‍👩‍👧 全家都适用
-• 设置过敏和饮食禁忌：猪肉、海鲜、花生、奶制品、麸质、酒等
+• 隐藏含有你忌口食材的菜：猪肉、海鲜、花生、奶制品、麸质、酒等（请务必查看食品标签）
 • 添加家人，选择今天谁吃饭
 
 ✨ 还有更多
@@ -289,7 +289,7 @@ MealSpin 从越南菜、中餐、韩餐、日料、泰餐和西餐中为你挑�
 • 连续打卡和徽章
 • 添加自己的家常菜谱
 • 分享可爱的菜谱卡片
-• 热量估算，公制或美制单位
+• 个人每日热量建议与每道菜热量估算（非医疗建议），公制或美制单位
 • 桌面小组件显示今日推荐
 • 简体中文、English、Tiếng Việt、Español、한국어、日本語
 

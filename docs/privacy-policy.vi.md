@@ -10,6 +10,17 @@ Món yêu thích, lịch sử nấu, thực đơn tuần, danh sách đi chợ, 
 chế độ ăn, món tự thêm và cài đặt **chỉ được lưu trên điện thoại của bạn**. Chúng tôi không có máy chủ và không
 thể xem các dữ liệu này. Xoá ứng dụng là xoá hết.
 
+## Thông tin tính calo (tuỳ chọn)
+
+Nếu bạn điền mục **Calo của tôi**, giới tính, tuổi, chiều cao, cân nặng, mức vận động và mục tiêu được dùng ngay
+trên điện thoại để ước tính lượng calo gợi ý mỗi ngày. Thông tin này **chỉ lưu trên điện thoại của bạn**, không
+bao giờ được gửi cho chúng tôi, cho bên quảng cáo hay bất kỳ ai, và không dùng cho quảng cáo. Bạn có thể sửa bất
+cứ lúc nào; xoá ứng dụng là xoá hết.
+
+Calo gợi ý mỗi ngày và calo từng món đều là ước tính cho người trưởng thành khoẻ mạnh, không phải lời khuyên y tế
+và ứng dụng không phải thiết bị y tế. Nếu bạn đang mang thai, có bệnh lý, rối loạn ăn uống hoặc dưới 18 tuổi, hãy
+hỏi ý kiến bác sĩ hoặc chuyên gia dinh dưỡng.
+
 ## Quảng cáo (Google AdMob)
 
 Bản miễn phí hiển thị quảng cáo của Google AdMob. Để hiển thị và đo lường quảng cáo, Google có thể thu thập mã
@@ -23,7 +34,7 @@ quảng cáo của thiết bị, địa chỉ IP và thông tin chung về thi�
 ## Gợi ý theo thời tiết (tuỳ chọn, mặc định tắt)
 
 Nếu bật **Gợi ý theo thời tiết**, ứng dụng xin vị trí **gần đúng**. Toạ độ được làm tròn khoảng 10 km ngay trên máy
-và chỉ gửi tới Open-Meteo (https://open-meteo.com) để lấy nhiệt độ hiện tại. Chúng tôi không lưu vị trí của bạn.
+và chỉ gửi tới MET Norway (https://api.met.no, Viện Khí tượng Na Uy) để lấy nhiệt độ hiện tại. Chúng tôi không lưu vị trí của bạn.
 
 ## Thông báo (tuỳ chọn)
 

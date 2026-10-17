@@ -233,7 +233,10 @@
     "body": "Mis calorías",
     "music": "Música de fondo",
     "musicHint": "Una melodía de cada país",
-    "effects": "Efectos de sonido"
+    "effects": "Efectos de sonido",
+    "weatherSource": "Datos del tiempo: {{source}}",
+    "licenses": "Licencias de código abierto",
+    "licensesHint": "La app usa estas bibliotecas y recursos. Gracias a sus autores."
   },
   "reminders": {
     "lunchTitle": "¿Qué comemos hoy? 🍜",
@@ -387,7 +390,7 @@
       "gain": "Subir de peso"
     },
     "calculate": "Calcular",
-    "invalid": "Edad 15–100, altura 120–230 cm, peso 30–250 kg",
+    "invalid": "Para adultos de 18–100 años, altura 120–230 cm, peso 30–250 kg",
     "dailyLabel": "Sugerido para ti",
     "kcalPerDay": "kcal al día",
     "snack": "Merienda",
@@ -424,6 +427,8 @@
       "light": "Ligero",
       "fits": "Justo",
       "hearty": "Abundante"
-    }
+    },
+    "underweightLose": "Tu IMC ya está por debajo del rango saludable, así que no sugerimos bajar de peso. Consulta a un médico o nutricionista.",
+    "estimateNote": "Estimado según los ingredientes; los valores reales varían."
   }
 }

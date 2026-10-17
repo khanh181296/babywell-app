@@ -1,14 +1,20 @@
-import { weatherMood } from './index'
+import { isWetSymbol, weatherMood } from './index'
 
 jest.mock('expo-location', () => ({}))
 
 describe('weatherMood', () => {
   it.each([
-    [15, 0, 'cold'],
-    [26, 61, 'cold'],
-    [33, 0, 'hot'],
-    [25, 2, 'mild'],
-  ])('%i°C code %i -> %s', (temperature, code, mood) => {
-    expect(weatherMood(temperature, code)).toBe(mood)
+    [15, false, 'cold'],
+    [26, true, 'cold'],
+    [33, false, 'hot'],
+    [25, false, 'mild'],
+  ])('%i°C wet %s -> %s', (temperature, wet, mood) => {
+    expect(weatherMood(temperature, wet)).toBe(mood)
+  })
+
+  it('reads MET Norway symbol codes', () => {
+    expect(isWetSymbol('lightrainshowers_day')).toBe(true)
+    expect(isWetSymbol('heavysnow')).toBe(true)
+    expect(isWetSymbol('partlycloudy_night')).toBe(false)
   })
 })

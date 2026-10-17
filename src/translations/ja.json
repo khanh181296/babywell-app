@@ -226,7 +226,10 @@
     "body": "わたしのカロリー",
     "music": "BGM",
     "musicHint": "国ごとのちいさなメロディー",
-    "effects": "効果音"
+    "effects": "効果音",
+    "weatherSource": "天気データ：{{source}}",
+    "licenses": "オープンソースライセンス",
+    "licensesHint": "このアプリは以下のライブラリと素材で作られています。作者の皆さまに感謝します。"
   },
   "reminders": {
     "lunchTitle": "お昼、何にする？🍜",
@@ -380,7 +383,7 @@
       "gain": "増量"
     },
     "calculate": "計算する",
-    "invalid": "年齢15〜100、身長120〜230cm、体重30〜250kg",
+    "invalid": "18〜100歳の成人、身長120〜230cm、体重30〜250kg",
     "dailyLabel": "あなたへのおすすめ",
     "kcalPerDay": "kcal / 日",
     "snack": "間食",
@@ -417,6 +420,8 @@
       "light": "軽め",
       "fits": "ちょうどいい",
       "hearty": "多め"
-    }
+    },
+    "underweightLose": "BMIがすでに標準を下回っているため、減量はおすすめしません。医師や管理栄養士にご相談ください。",
+    "estimateNote": "材料からの推定値です。実際とは異なる場合があります。"
   }
 }

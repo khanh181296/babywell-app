@@ -11,6 +11,17 @@ Your favorites, cooking history, weekly menu, shopping list, fridge selections, 
 diet choices, your own dishes and settings are stored **only on your phone**. We do not have a server
 and we cannot see this data. Deleting the app deletes it.
 
+## Your calorie profile (optional)
+
+If you fill in **My calories**, your sex, age, height, weight, activity level and goal are used on your
+phone to estimate a daily calorie guide. This information is stored **only on your phone**, is never
+sent to us, to advertisers or to anyone else, and is not used for ads. You can change it at any time,
+and deleting the app deletes it.
+
+The calorie guide and the per-dish calories are estimates for healthy adults. They are not medical
+advice and the app is not a medical device. If you are pregnant, have a health condition or an eating
+disorder, or are under 18, please talk to a doctor or dietitian.
+
 ## Advertising (Google AdMob)
 
 The free version shows ads from Google AdMob. To show and measure ads, Google may collect your
@@ -28,7 +39,7 @@ See how Google uses data: https://policies.google.com/technologies/partner-sites
 ## Weather suggestions (optional, off by default)
 
 If you turn on **Weather-based ideas**, the app asks for your **approximate** location. The coordinates
-are rounded to about 10 km on your device and sent to Open-Meteo (https://open-meteo.com) only to get
+are rounded to about 10 km on your device and sent to MET Norway (https://api.met.no, the Norwegian Meteorological Institute) only to get
 the current temperature. We do not store your location.
 
 ## Notifications (optional)

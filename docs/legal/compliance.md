@@ -1,0 +1,46 @@
+# Kiểm tra pháp lý: y tế, bản quyền, dữ liệu
+
+_Cập nhật: 2026-10-17_
+
+## Y tế và sức khoẻ
+
+| Điểm                     | Cách app xử lý                                                                                                                                    |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Không phải thiết bị y tế | App không chẩn đoán, không điều trị. Ghi rõ "ước tính, không phải lời khuyên y tế" ở màn Calo, trên thẻ calo từng món và trong chính sách bảo mật |
+| Công thức tính           | Mifflin-St Jeor kèm hệ số vận động chuẩn, giảm 500 / tăng 300 kcal (khoảng 0,5 kg mỗi tuần)                                                       |
+| Giới hạn an toàn         | Chỉ tính cho người 18–100 tuổi. Không gợi ý dưới 1.200 kcal (nữ) hoặc 1.500 kcal (nam). Không cho chọn "Giảm cân" khi BMI dưới 18,5               |
+| Nhóm cần hỏi bác sĩ      | Có nhắc người mang thai, có bệnh lý, rối loạn ăn uống, dưới 18 tuổi                                                                               |
+| Dị ứng                   | Không cam kết an toàn cho người dị ứng. Chỉ "ẩn món có nguyên liệu bạn tránh", luôn kèm câu nhắc kiểm tra nhãn sản phẩm                           |
+| Calo món ăn              | Tính theo bảng dinh dưỡng chuẩn USDA cho từng nguyên liệu, luôn hiện chữ "≈" và "ước tính"                                                        |
+| Mô tả trên store         | Không hứa giảm cân hay chữa bệnh                                                                                                                  |
+
+**Khi khai báo trên Play Console:**
+
+- Ở phần _App content → Health apps_, chọn loại "Nutrition and weight management". Không chọn "medical".
+- _Target audience_: chọn **13 tuổi trở lên**. Nếu chọn cả dưới 13 tuổi, app phải theo chính sách Families về quảng cáo.
+
+## Bản quyền
+
+| Tài nguyên                 | Tình trạng                                                                                                                                                                                                 |
+| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Công thức                  | Danh sách nguyên liệu không có bản quyền. Các bước nấu do mình tự viết lại sau khi đối chiếu nhiều nguồn, không sao chép nguyên văn. Danh sách nguồn tham khảo nội bộ: `docs/recipe-research.md`           |
+| Nhạc và hiệu ứng âm thanh  | Tự tổng hợp 100% bằng `tools/sound/synth.py`, không dùng mẫu âm thanh của ai. Thuộc về mình                                                                                                                |
+| Font Nunito                | Giấy phép SIL OFL 1.1, được phép đóng gói vào app thương mại                                                                                                                                               |
+| Biểu tượng (lucide)        | Giấy phép ISC                                                                                                                                                                                              |
+| Emoji món ăn               | Không đóng gói hình emoji nào vào app; máy người dùng tự vẽ bằng font hệ thống. **Ảnh chụp màn hình cho Google Play nên chụp trên Android** (emoji Noto, giấy phép Apache 2.0), không dùng emoji của Apple |
+| Thư viện                   | 64 gói, đều là MIT / Apache-2.0 / ISC, không có GPL. Danh sách hiện trong Cài đặt → Giấy phép mã nguồn mở. Chạy lại `node tools/licenses.mjs` mỗi khi đổi thư viện                                         |
+| Thời tiết                  | MET Norway (CC BY 4.0, được dùng thương mại). Có ghi nguồn trong Cài đặt và gửi kèm thông tin định danh app trong mỗi yêu cầu. **Không dùng Open-Meteo bản miễn phí**, vì điều khoản cấm app có quảng cáo  |
+| Ảnh món (nếu thêm sau này) | Chỉ dùng ảnh tự chụp, tự vẽ, hoặc ảnh có giấy phép cho phép dùng thương mại (Pexels, Unsplash), kèm lưu bằng chứng giấy phép                                                                               |
+
+## Dữ liệu cá nhân
+
+- Không có tài khoản, không có máy chủ. Mọi dữ liệu (kể cả thông tin cơ thể) chỉ lưu trên máy người dùng.
+- Vị trí chỉ là vị trí gần đúng (làm tròn khoảng 10 km), chỉ dùng khi người dùng tự bật gợi ý theo thời tiết.
+- Quảng cáo có hỏi đồng ý (UMP) theo GDPR và các bang Mỹ, cùng ATT trên iOS.
+- App không xin quyền micro (thư viện âm thanh chỉ dùng để phát).
+
+## Việc anh cần làm
+
+1. Điền email liên hệ vào `SUPPORT_EMAIL` (file `.env`) và vào chính sách bảo mật. MET Norway yêu cầu có liên hệ này.
+2. Khai báo trên Play Console như mục "Khi khai báo trên Play Console" ở trên, phần _Data safety_ khai theo mục "Dữ liệu cá nhân".
+3. Tên "MealSpin" và "Hôm Nay Ăn Gì": nên tự tra nhãn hiệu tại thị trường định bán trước khi đăng.

@@ -41,7 +41,8 @@ const MIN_KCAL: Record<Sex, number> = { female: 1200, male: 1500 }
 export const MEAL_SHARE: Record<Meal, number> = { breakfast: 0.25, lunch: 0.35, dinner: 0.3 }
 
 export const LIMITS = {
-  age: [15, 100],
+  // The equation is validated for adults; teenagers still growing need a doctor's advice
+  age: [18, 100],
   heightCm: [120, 230],
   weightKg: [30, 250],
 } as const
@@ -96,6 +97,11 @@ export function bmi({ heightCm, weightKg }: BodyProfile) {
   const band: BmiBand =
     value < 18.5 ? 'under' : value < 25 ? 'normal' : value < 30 ? 'over' : 'obese'
   return { value: Math.round(value * 10) / 10, band }
+}
+
+/** Losing weight is not offered when BMI is already below the healthy range */
+export function isUnsafeGoal(profile: BodyProfile) {
+  return profile.goal === 'lose' && bmi(profile).band === 'under'
 }
 
 export type FitLevel = 'light' | 'fits' | 'hearty'

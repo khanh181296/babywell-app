@@ -10,7 +10,7 @@ import { useKitchenStore } from '@/features/kitchen'
 import { usePremium } from '@/features/premium'
 import { type UnitSystem, useDisplayPrefs } from '@/features/recipes'
 import { useSoundPrefs } from '@/lib/sound'
-import { requestWeatherPermission } from '@/lib/weather'
+import { requestWeatherPermission, WEATHER_ATTRIBUTION } from '@/lib/weather'
 
 export function FoodSection() {
   const { t } = useTranslation()
@@ -68,6 +68,9 @@ export function FoodSection() {
             <Text>{t('settings.weather')}</Text>
             <Text variant="caption" tone="muted">
               {t('settings.weatherHint')}
+            </Text>
+            <Text variant="caption" tone="muted">
+              {t('settings.weatherSource', { source: WEATHER_ATTRIBUTION })}
             </Text>
           </View>
           <Switch

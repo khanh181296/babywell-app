@@ -226,7 +226,10 @@
     "body": "我的卡路里",
     "music": "背景音乐",
     "musicHint": "每个国家的小旋律",
-    "effects": "音效"
+    "effects": "音效",
+    "weatherSource": "天气数据：{{source}}",
+    "licenses": "开源许可",
+    "licensesHint": "本应用使用了以下库和资源，感谢作者。"
   },
   "reminders": {
     "lunchTitle": "午饭吃什么？🍜",
@@ -380,7 +383,7 @@
       "gain": "增重"
     },
     "calculate": "计算",
-    "invalid": "年龄15–100，身高120–230厘米，体重30–250公斤",
+    "invalid": "适用于18–100岁成年人，身高120–230厘米，体重30–250公斤",
     "dailyLabel": "为你推荐",
     "kcalPerDay": "千卡 / 天",
     "snack": "加餐",
@@ -417,6 +420,8 @@
       "light": "偏清淡",
       "fits": "刚刚好",
       "hearty": "分量偏多"
-    }
+    },
+    "underweightLose": "你的BMI已低于健康范围，因此不建议减重。请咨询医生或营养师。",
+    "estimateNote": "根据食材估算，实际可能不同。"
   }
 }

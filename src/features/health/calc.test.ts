@@ -3,6 +3,7 @@ import {
   type BodyProfile,
   cmFromFeetInches,
   dailyCalories,
+  isUnsafeGoal,
   isValidProfile,
   macros,
   mealCalories,
@@ -50,7 +51,9 @@ describe('health calc', () => {
 
   it('validates ranges and converts US units', () => {
     expect(isValidProfile(woman)).toBe(true)
-    expect(isValidProfile({ ...woman, age: 8 })).toBe(false)
+    expect(isValidProfile({ ...woman, age: 16 })).toBe(false)
+    expect(isUnsafeGoal({ ...woman, weightKg: 45, goal: 'lose' })).toBe(true)
+    expect(isUnsafeGoal({ ...woman, goal: 'lose' })).toBe(false)
     expect(Math.round(cmFromFeetInches(5, 7))).toBe(170)
   })
 })

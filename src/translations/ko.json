@@ -226,7 +226,10 @@
     "body": "내 칼로리",
     "music": "배경 음악",
     "musicHint": "나라마다 다른 작은 멜로디",
-    "effects": "효과음"
+    "effects": "효과음",
+    "weatherSource": "날씨 데이터: {{source}}",
+    "licenses": "오픈소스 라이선스",
+    "licensesHint": "이 앱은 아래 라이브러리와 자료로 만들어졌어요. 제작자분들께 감사드려요."
   },
   "reminders": {
     "lunchTitle": "점심 뭐 먹지? 🍜",
@@ -380,7 +383,7 @@
       "gain": "체중 증가"
     },
     "calculate": "계산하기",
-    "invalid": "나이 15–100, 키 120–230 cm, 몸무게 30–250 kg",
+    "invalid": "18–100세 성인, 키 120–230cm, 몸무게 30–250kg",
     "dailyLabel": "추천 섭취량",
     "kcalPerDay": "하루 kcal",
     "snack": "간식",
@@ -417,6 +420,8 @@
       "light": "가벼워요",
       "fits": "딱 좋아요",
       "hearty": "든든해요"
-    }
+    },
+    "underweightLose": "BMI가 이미 건강 범위보다 낮아 체중 감량을 추천하지 않아요. 의사나 영양사와 상담하세요.",
+    "estimateNote": "재료 기준 추정치이며 실제와 다를 수 있어요."
   }
 }

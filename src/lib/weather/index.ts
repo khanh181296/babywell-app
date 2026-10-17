@@ -1,21 +1,26 @@
 import * as Location from 'expo-location'
 
+import { Env } from '../env'
+
 export type WeatherMood = 'cold' | 'hot' | 'mild'
-export type Weather = { temperature: number; code: number; mood: WeatherMood }
+export type Weather = { temperature: number; wet: boolean; mood: WeatherMood }
 
-// WMO weather codes: drizzle, rain, freezing rain, showers, snow, thunderstorm
-const WET_CODES = new Set([
-  51, 53, 55, 56, 57, 61, 63, 65, 66, 67, 71, 73, 75, 77, 80, 81, 82, 85, 86, 95, 96, 99,
-])
+/** Credit required by the data licence (CC BY 4.0) */
+export const WEATHER_ATTRIBUTION = 'MET Norway · CC BY 4.0'
 
-export function weatherMood(temperature: number, code: number): WeatherMood {
-  if (temperature < 20 || WET_CODES.has(code)) return 'cold'
+/** MET Norway symbol codes look like "lightrainshowers_day" or "heavysnow" */
+export function isWetSymbol(symbol: string) {
+  return /rain|sleet|snow|drizzle|thunder/.test(symbol)
+}
+
+export function weatherMood(temperature: number, wet: boolean): WeatherMood {
+  if (temperature < 20 || wet) return 'cold'
   if (temperature >= 30) return 'hot'
   return 'mild'
 }
 
 export function weatherEmoji(weather: Weather) {
-  if (WET_CODES.has(weather.code)) return '🌧️'
+  if (weather.wet) return '🌧️'
   if (weather.mood === 'cold') return '🥶'
   if (weather.mood === 'hot') return '☀️'
   return '⛅'
@@ -26,9 +31,17 @@ export async function requestWeatherPermission() {
   return status === 'granted'
 }
 
+/** MET Norway asks every client to name itself and give a contact */
+function userAgent() {
+  const contact = Env.SUPPORT_EMAIL || 'github.com/khanh181296'
+  return `MealSpin/1.0 (com.khanhduc.homnayangi; ${contact})`
+}
+
 /**
- * Current weather from Open-Meteo (free, no API key). Coordinates are rounded to
- * about 10 km before leaving the device, and only approximate location is asked for.
+ * Current weather from MET Norway's open Locationforecast API, which allows
+ * commercial use with attribution. Coordinates are rounded to about 10 km before
+ * leaving the device, and only approximate location is asked for. Callers cache the
+ * result for an hour, well within the service's fair-use limits.
  */
 export async function fetchWeather(): Promise<Weather | null> {
   const { status } = await Location.getForegroundPermissionsAsync()
@@ -39,14 +52,24 @@ export async function fetchWeather(): Promise<Weather | null> {
   const latitude = position.coords.latitude.toFixed(1)
   const longitude = position.coords.longitude.toFixed(1)
   const response = await fetch(
-    `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current=temperature_2m,weather_code`,
+    `https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=${latitude}&lon=${longitude}`,
+    { headers: { 'User-Agent': userAgent(), Accept: 'application/json' } },
   )
   if (!response.ok) return null
   const data = (await response.json()) as {
-    current?: { temperature_2m: number; weather_code: number }
+    properties?: {
+      timeseries?: {
+        data: {
+          instant: { details: { air_temperature?: number } }
+          next_1_hours?: { summary: { symbol_code: string } }
+        }
+      }[]
+    }
   }
-  if (!data.current) return null
-  const temperature = Math.round(data.current.temperature_2m)
-  const code = data.current.weather_code
-  return { temperature, code, mood: weatherMood(temperature, code) }
+  const now = data.properties?.timeseries?.[0]?.data
+  const air = now?.instant.details.air_temperature
+  if (air === undefined) return null
+  const temperature = Math.round(air)
+  const wet = isWetSymbol(now?.next_1_hours?.summary.symbol_code ?? '')
+  return { temperature, wet, mood: weatherMood(temperature, wet) }
 }

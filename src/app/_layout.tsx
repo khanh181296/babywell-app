@@ -95,6 +95,7 @@ function RootLayout() {
         <Stack.Screen name="diet" />
         <Stack.Screen name="household" />
         <Stack.Screen name="body" />
+        <Stack.Screen name="licenses" />
         <Stack.Screen name="premium" options={{ presentation: 'modal' }} />
       </Stack>
     </AppProviders>

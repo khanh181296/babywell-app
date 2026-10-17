@@ -233,7 +233,10 @@
     "body": "Calo của tôi",
     "music": "Nhạc nền",
     "musicHint": "Giai điệu riêng cho món mỗi nước",
-    "effects": "Hiệu ứng âm thanh"
+    "effects": "Hiệu ứng âm thanh",
+    "weatherSource": "Dữ liệu thời tiết: {{source}}",
+    "licenses": "Giấy phép mã nguồn mở",
+    "licensesHint": "App được xây dựng nhờ các thư viện và tài nguyên dưới đây. Cảm ơn các tác giả."
   },
   "reminders": {
     "lunchTitle": "Trưa nay ăn gì? 🍜",
@@ -387,7 +390,7 @@
       "gain": "Tăng cân"
     },
     "calculate": "Tính ngay",
-    "invalid": "Tuổi 15–100, cao 120–230 cm, nặng 30–250 kg",
+    "invalid": "Dành cho người từ 18–100 tuổi, cao 120–230 cm, nặng 30–250 kg",
     "dailyLabel": "Gợi ý cho bạn",
     "kcalPerDay": "kcal mỗi ngày",
     "snack": "Bữa phụ",
@@ -411,7 +414,7 @@
       "gain": "Thêm một bữa phụ giàu đạm như sữa, trứng hay các loại hạt."
     },
     "edit": "Cập nhật thông tin",
-    "disclaimer": "Con số ước tính cho người trưởng thành khoẻ mạnh, không thay cho tư vấn y tế. Nếu đang mang thai, có bệnh hoặc dưới 18 tuổi, hãy hỏi bác sĩ hoặc chuyên gia dinh dưỡng.",
+    "disclaimer": "Con số ước tính cho người trưởng thành khoẻ mạnh, không phải lời khuyên y tế và app không phải thiết bị y tế. Nếu đang mang thai, có bệnh lý, rối loạn ăn uống hoặc dưới 18 tuổi, hãy hỏi bác sĩ hoặc chuyên gia dinh dưỡng.",
     "fit": {
       "light": "Nhẹ so với {{meal}} của bạn (≈{{budget, number}} kcal)",
       "fits": "Vừa đẹp cho {{meal}} của bạn (≈{{budget, number}} kcal)",
@@ -424,6 +427,8 @@
       "light": "Hơi nhẹ",
       "fits": "Vừa đẹp",
       "hearty": "Hơi nhiều"
-    }
+    },
+    "underweightLose": "BMI của bạn đang dưới mức khoẻ mạnh nên app không gợi ý giảm cân. Hãy hỏi bác sĩ hoặc chuyên gia dinh dưỡng nhé.",
+    "estimateNote": "Ước tính theo nguyên liệu, thực tế có thể khác."
   }
 }

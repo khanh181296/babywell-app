@@ -61,6 +61,9 @@ export function CalorieCard({ recipe, meal }: { recipe: Recipe; meal?: Meal }) {
           <Text variant="caption" tone="primary">
             🎯 {t('body.shortcutSubtitle')} ›
           </Text>
+          <Text variant="caption" tone="muted">
+            {t('body.estimateNote')}
+          </Text>
         </View>
       </Pressable>
     )
@@ -81,6 +84,9 @@ export function CalorieCard({ recipe, meal }: { recipe: Recipe; meal?: Meal }) {
         </View>
       </View>
       <KcalBar value={kcal} budget={budget} level={fit} />
+      <Text variant="caption" tone="muted">
+        {t('body.estimateNote')}
+      </Text>
     </View>
   )
 }

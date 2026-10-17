@@ -78,6 +78,7 @@ const ROWS: Row[] = [
   ['rice_noodles', 'staple', false, 'Flat rice noodles', 'Bánh phở', 'Fideos de arroz', '쌀국수', 'ライスヌードル', '河粉'],
   ['vermicelli', 'staple', false, 'Rice vermicelli', 'Bún', 'Fideos finos de arroz', '쌀국수면(얇은)', 'ビーフン', '米线'],
   ['egg_noodles', 'staple', false, 'Egg noodles', 'Mì trứng', 'Fideos de huevo', '에그 누들', '中華麺', '鸡蛋面'],
+  ['fresh_rice_noodles', 'staple', false, 'Fresh wide rice noodles', 'Bánh phở tươi (bản to)', 'Fideos de arroz frescos anchos', '생 넓은 쌀국수', '生の太いライスヌードル', '鲜河粉'],
   ['spaghetti', 'staple', false, 'Spaghetti', 'Mì Ý', 'Espaguetis', '스파게티', 'スパゲッティ', '意大利面'],
   ['soba', 'staple', false, 'Soba noodles', 'Mì soba', 'Fideos soba', '메밀국수', 'そば', '荞麦面'],
   ['glass_noodles', 'staple', false, 'Sweet potato noodles', 'Miến khoai lang', 'Fideos de batata', '당면', '春雨', '红薯粉条'],

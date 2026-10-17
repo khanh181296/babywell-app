@@ -286,7 +286,7 @@ export const thai = [
     difficulty: 1,
     servings: 1,
     ingredients: [
-      ['rice_noodles', 300, 'g'],
+      ['fresh_rice_noodles', 300, 'g'],
       ['chicken', 200, 'g'],
       ['chinese_broccoli', 2, 'stalk'],
       ['egg', 1, 'piece'],

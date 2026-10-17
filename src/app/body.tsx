@@ -15,6 +15,7 @@ import {
   feetInchesFromCm,
   type Goal,
   GOALS,
+  isUnsafeGoal,
   isValidProfile,
   kgFromPounds,
   macros,
@@ -98,7 +99,8 @@ export default function BodyScreen() {
   const [editing, setEditing] = useState(!saved)
 
   const candidate = fromDraft(draft, us)
-  const valid = isValidProfile(candidate)
+  const unsafe = isValidProfile(candidate) && isUnsafeGoal(candidate)
+  const valid = isValidProfile(candidate) && !unsafe
 
   if (saved && !editing) return <BodyResult profile={saved} onEdit={() => setEditing(true)} />
 
@@ -198,7 +200,7 @@ export default function BodyScreen() {
         disabled={!valid}
         testID="body-save"
         onPress={() => {
-          if (!isValidProfile(candidate)) return
+          if (!isValidProfile(candidate) || unsafe) return
           useHealthProfile.getState().setProfile({
             ...candidate,
             heightCm: Math.round(candidate.heightCm),
@@ -207,7 +209,11 @@ export default function BodyScreen() {
           setEditing(false)
         }}
       />
-      {!valid && (draft.age || draft.height || draft.weight) ? (
+      {unsafe ? (
+        <Text variant="caption" tone="destructive" className="text-center">
+          {t('body.underweightLose')}
+        </Text>
+      ) : !valid && (draft.age || draft.height || draft.weight) ? (
         <Text variant="caption" tone="muted" className="text-center">
           {t('body.invalid')}
         </Text>

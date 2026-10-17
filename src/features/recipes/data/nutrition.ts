@@ -1,7 +1,8 @@
 import type { Unit } from '../types'
 
 /**
- * Rough nutrition for calorie estimates (kcal per 100 g, typical USDA values) and
+ * Rough nutrition for calorie estimates (kcal per 100 g as bought: dry for dried
+ * noodles and rice, fresh for fresh or steamed noodles; typical USDA values) and
  * grams per unit where it differs from the defaults. Shown as an estimate only.
  */
 type Row = [id: string, kcalPer100g: number, unitGrams?: Partial<Record<Unit, number>>]
@@ -25,7 +26,7 @@ const ROWS: Row[] = [
   ['lime_leaves', 0], ['garlic_chives', 30, { cup: 50 }], ['eggplant', 25, { piece: 150 }],
   ['snow_peas', 42, { cup: 65 }], ['chinese_broccoli', 26, { stalk: 40 }],
   ['rice', 200, { cup: 160 }], ['sticky_rice', 370, { cup: 200 }], ['rice_noodles', 300],
-  ['vermicelli', 360], ['egg_noodles', 250], ['spaghetti', 370], ['soba', 340], ['glass_noodles', 350],
+  ['vermicelli', 360], ['egg_noodles', 165], ['fresh_rice_noodles', 170], ['spaghetti', 370], ['soba', 340], ['glass_noodles', 350],
   ['rice_cakes', 230], ['bread', 270, { piece: 80 }], ['burger_buns', 280, { piece: 60 }],
   ['rice_paper', 330, { piece: 9 }], ['wonton_wrappers', 290], ['flour', 364, { cup: 125 }],
   ['cornstarch', 380, { tbsp: 8, tsp: 3 }], ['panko', 390], ['curry_roux', 500],

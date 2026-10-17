@@ -3,6 +3,7 @@ import {
   type BodyProfile,
   cmFromFeetInches,
   dailyCalories,
+  isTeen,
   isUnsafeGoal,
   isValidProfile,
   macros,
@@ -36,6 +37,34 @@ describe('health calc', () => {
     expect(dailyCalories({ ...woman, activity: 'sedentary', goal: 'lose' })).toBe(1200)
   })
 
+  it('uses the growth equation for teenagers and ignores weight goals', () => {
+    const girl = { ...woman, age: 15, weightKg: 50, heightCm: 160, goal: 'lose' as const }
+    expect(isTeen(girl)).toBe(true)
+    expect(dailyCalories(girl)).toBe(1850)
+    expect(dailyCalories({ ...girl, goal: 'gain' })).toBe(1850)
+    expect(
+      dailyCalories({
+        ...girl,
+        sex: 'male',
+        age: 16,
+        weightKg: 60,
+        heightCm: 170,
+        activity: 'moderate',
+      }),
+    ).toBe(2670)
+    // 6-year-old boy, 20 kg, 115 cm, light activity
+    expect(
+      dailyCalories({
+        ...girl,
+        sex: 'male',
+        age: 6,
+        weightKg: 20,
+        heightCm: 115,
+        activity: 'light',
+      }),
+    ).toBe(1410)
+  })
+
   it('splits the day across meals and macros', () => {
     expect(mealCalories(2000, 'lunch')).toBe(700)
     expect(macros(2000)).toEqual({ protein: 100, carbs: 250, fat: 67 })
@@ -51,7 +80,9 @@ describe('health calc', () => {
 
   it('validates ranges and converts US units', () => {
     expect(isValidProfile(woman)).toBe(true)
-    expect(isValidProfile({ ...woman, age: 16 })).toBe(false)
+    expect(isValidProfile({ ...woman, age: 2 })).toBe(false)
+    expect(isValidProfile({ ...woman, age: 6, heightCm: 115, weightKg: 20 })).toBe(true)
+    expect(isValidProfile({ ...woman, age: 15 })).toBe(true)
     expect(isUnsafeGoal({ ...woman, weightKg: 45, goal: 'lose' })).toBe(true)
     expect(isUnsafeGoal({ ...woman, goal: 'lose' })).toBe(false)
     expect(Math.round(cmFromFeetInches(5, 7))).toBe(170)

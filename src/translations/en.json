@@ -390,7 +390,7 @@
       "gain": "Gain weight"
     },
     "calculate": "Calculate",
-    "invalid": "For adults 18–100, height 120–230 cm, weight 30–250 kg",
+    "invalid": "Age 3–100, height 80–230 cm, weight 10–250 kg",
     "dailyLabel": "Suggested for you",
     "kcalPerDay": "kcal per day",
     "snack": "Snack",
@@ -429,6 +429,10 @@
       "hearty": "Hearty"
     },
     "underweightLose": "Your BMI is already below the healthy range, so we don’t suggest losing weight. Please talk to a doctor or dietitian.",
-    "estimateNote": "Estimated from the ingredients; actual values vary."
+    "estimateNote": "Estimated from the ingredients; actual values vary.",
+    "underThree": "For children under 3, please ask a paediatrician: their needs depend on age in months and feeding.",
+    "growNote": "Under 18 you are still growing, so we show the energy you need to grow well. To change your weight, talk with your parents and a doctor.",
+    "growing": "Growing",
+    "growingHint": "Energy to grow well"
   }
 }

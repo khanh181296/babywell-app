@@ -390,7 +390,7 @@
       "gain": "Tăng cân"
     },
     "calculate": "Tính ngay",
-    "invalid": "Dành cho người từ 18–100 tuổi, cao 120–230 cm, nặng 30–250 kg",
+    "invalid": "Tuổi 3–100, cao 80–230 cm, nặng 10–250 kg",
     "dailyLabel": "Gợi ý cho bạn",
     "kcalPerDay": "kcal mỗi ngày",
     "snack": "Bữa phụ",
@@ -429,6 +429,10 @@
       "hearty": "Hơi nhiều"
     },
     "underweightLose": "BMI của bạn đang dưới mức khoẻ mạnh nên app không gợi ý giảm cân. Hãy hỏi bác sĩ hoặc chuyên gia dinh dưỡng nhé.",
-    "estimateNote": "Ước tính theo nguyên liệu, thực tế có thể khác."
+    "estimateNote": "Ước tính theo nguyên liệu, thực tế có thể khác.",
+    "underThree": "Trẻ dưới 3 tuổi hãy hỏi bác sĩ nhi nhé: nhu cầu phụ thuộc tháng tuổi và chế độ bú.",
+    "growNote": "Dưới 18 tuổi cơ thể vẫn đang lớn, nên app gợi ý năng lượng cần để lớn khoẻ. Muốn thay đổi cân nặng, hãy hỏi bố mẹ và bác sĩ.",
+    "growing": "Đang lớn",
+    "growingHint": "Năng lượng để lớn khoẻ"
   }
 }

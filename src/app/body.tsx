@@ -8,6 +8,7 @@ import { Button, Card, Divider, Input, SegmentedControl, Text } from '@/componen
 import {
   ACTIVITIES,
   type Activity,
+  ADULT_AGE,
   bmi,
   type BodyProfile,
   cmFromFeetInches,
@@ -15,6 +16,7 @@ import {
   feetInchesFromCm,
   type Goal,
   GOALS,
+  isTeen,
   isUnsafeGoal,
   isValidProfile,
   kgFromPounds,
@@ -87,7 +89,8 @@ function fromDraft(draft: Draft, us: boolean): Partial<BodyProfile> {
       : num(draft.height),
     weightKg: us ? kgFromPounds(num(draft.weight)) : num(draft.weight),
     activity: draft.activity,
-    goal: draft.goal,
+    // Children and teenagers only get the energy they need to grow
+    goal: num(draft.age) < ADULT_AGE ? 'maintain' : draft.goal,
   }
 }
 
@@ -101,6 +104,9 @@ export default function BodyScreen() {
   const candidate = fromDraft(draft, us)
   const unsafe = isValidProfile(candidate) && isUnsafeGoal(candidate)
   const valid = isValidProfile(candidate) && !unsafe
+  const age = num(draft.age)
+  const child = age > 0 && age < ADULT_AGE
+  const toddler = age > 0 && age < 3
 
   if (saved && !editing) return <BodyResult profile={saved} onEdit={() => setEditing(true)} />
 
@@ -181,18 +187,29 @@ export default function BodyScreen() {
         ))}
       </View>
 
-      <Text variant="label">{t('body.goal')}</Text>
-      <View className="flex-row flex-wrap gap-2">
-        {GOALS.map((goal) => (
-          <Chip
-            key={goal}
-            emoji={GOAL_EMOJI[goal]}
-            label={t(`body.goals.${goal}`)}
-            selected={draft.goal === goal}
-            onPress={() => set({ goal })}
-          />
-        ))}
-      </View>
+      {child ? (
+        <View className="flex-row items-center gap-3 rounded-xl bg-secondary p-4">
+          <Text className="text-3xl">🌱</Text>
+          <Text variant="caption" className="flex-1">
+            {t('body.growNote')}
+          </Text>
+        </View>
+      ) : (
+        <>
+          <Text variant="label">{t('body.goal')}</Text>
+          <View className="flex-row flex-wrap gap-2">
+            {GOALS.map((goal) => (
+              <Chip
+                key={goal}
+                emoji={GOAL_EMOJI[goal]}
+                label={t(`body.goals.${goal}`)}
+                selected={draft.goal === goal}
+                onPress={() => set({ goal })}
+              />
+            ))}
+          </View>
+        </>
+      )}
 
       <Button
         size="lg"
@@ -209,7 +226,11 @@ export default function BodyScreen() {
           setEditing(false)
         }}
       />
-      {unsafe ? (
+      {toddler ? (
+        <Text variant="caption" tone="destructive" className="text-center">
+          {t('body.underThree')}
+        </Text>
+      ) : unsafe ? (
         <Text variant="caption" tone="destructive" className="text-center">
           {t('body.underweightLose')}
         </Text>
@@ -230,12 +251,13 @@ function BodyResult({ profile, onEdit }: { profile: BodyProfile; onEdit: () => v
   const daily = dailyCalories(profile)
   const split = macros(daily)
   const index = bmi(profile)
+  const teen = isTeen(profile)
 
   return (
     <SubScreen title={t('body.title')}>
       <View className="items-center gap-1 rounded-2xl bg-secondary p-6">
         <Float>
-          <Text className="text-5xl">{GOAL_EMOJI[profile.goal]}</Text>
+          <Text className="text-5xl">{teen ? '🌱' : GOAL_EMOJI[profile.goal]}</Text>
         </Float>
         <Text variant="caption" tone="muted">
           {t('body.dailyLabel')}
@@ -286,17 +308,27 @@ function BodyResult({ profile, onEdit }: { profile: BodyProfile; onEdit: () => v
       </View>
 
       <View className="flex-row gap-3">
-        <View className="flex-1 items-center gap-0.5 rounded-xl bg-card p-3">
-          <Text variant="caption" tone="muted">
-            BMI
-          </Text>
-          <Text variant="h3" className={BMI_TONE[index.band]}>
-            {index.value}
-          </Text>
-          <Text variant="caption" tone="muted">
-            {t(`body.bmi.${index.band}`)}
-          </Text>
-        </View>
+        {teen ? (
+          <View className="flex-1 items-center gap-0.5 rounded-xl bg-card p-3">
+            <Text className="text-2xl">🌱</Text>
+            <Text variant="h3">{t('body.growing')}</Text>
+            <Text variant="caption" tone="muted" className="text-center">
+              {t('body.growingHint')}
+            </Text>
+          </View>
+        ) : (
+          <View className="flex-1 items-center gap-0.5 rounded-xl bg-card p-3">
+            <Text variant="caption" tone="muted">
+              BMI
+            </Text>
+            <Text variant="h3" className={BMI_TONE[index.band]}>
+              {index.value}
+            </Text>
+            <Text variant="caption" tone="muted">
+              {t(`body.bmi.${index.band}`)}
+            </Text>
+          </View>
+        )}
         <View className="flex-1 items-center gap-0.5 rounded-xl bg-card p-3">
           <Text variant="caption" tone="muted">
             💧 {t('body.water')}
@@ -315,6 +347,11 @@ function BodyResult({ profile, onEdit }: { profile: BodyProfile; onEdit: () => v
             • {t(`body.tips.${tip}`)}
           </Text>
         ))}
+        {teen && (
+          <Text variant="caption" tone="muted">
+            • {t('body.growNote')}
+          </Text>
+        )}
         {profile.goal !== 'maintain' && (
           <Text variant="caption" tone="muted">
             • {t(`body.tips.${profile.goal}`)}

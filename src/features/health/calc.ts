@@ -41,10 +41,10 @@ const MIN_KCAL: Record<Sex, number> = { female: 1200, male: 1500 }
 export const MEAL_SHARE: Record<Meal, number> = { breakfast: 0.25, lunch: 0.35, dinner: 0.3 }
 
 export const LIMITS = {
-  // The equation is validated for adults; teenagers still growing need a doctor's advice
-  age: [18, 100],
-  heightCm: [120, 230],
-  weightKg: [30, 250],
+  // Children and teenagers get the growth equation below; under 3 needs a paediatrician
+  age: [3, 100],
+  heightCm: [80, 230],
+  weightKg: [10, 250],
 } as const
 
 export function isValidProfile(profile: Partial<BodyProfile>): profile is BodyProfile {
@@ -67,7 +67,32 @@ export function restingCalories({ sex, age, heightCm, weightKg }: BodyProfile) {
 
 const roundTo = (value: number, step: number) => Math.round(value / step) * step
 
+export const ADULT_AGE = 18
+/** Under 18: growing, so the plan is about energy to grow, never weight goals */
+export const isTeen = (profile: Pick<BodyProfile, 'age'>) => profile.age < ADULT_AGE
+
+/**
+ * IOM physical activity coefficients for 3-18 year olds. "light" sits halfway
+ * between sedentary and low active; the top two levels share "very active".
+ */
+const TEEN_ACTIVITY: Record<Sex, Record<Activity, number>> = {
+  male: { sedentary: 1, light: 1.065, moderate: 1.13, active: 1.26, veryActive: 1.42 },
+  female: { sedentary: 1, light: 1.08, moderate: 1.16, active: 1.31, veryActive: 1.56 },
+}
+
+/** IOM estimated energy requirement for 3-18 year olds, plus 20 kcal (3-8) or 25 kcal (9-18) for growth */
+function teenCalories({ sex, age, heightCm, weightKg, activity }: BodyProfile) {
+  const pa = TEEN_ACTIVITY[sex][activity]
+  const meters = heightCm / 100
+  const growth = age < 9 ? 20 : 25
+  return sex === 'male'
+    ? 88.5 - 61.9 * age + pa * (26.7 * weightKg + 903 * meters) + growth
+    : 135.3 - 30.8 * age + pa * (10 * weightKg + 934 * meters) + growth
+}
+
+/** Teenagers always get the energy they need to grow: no weight-loss or gain targets */
 export function dailyCalories(profile: BodyProfile) {
+  if (isTeen(profile)) return roundTo(teenCalories(profile), 10)
   const maintain = restingCalories(profile) * ACTIVITY_FACTOR[profile.activity]
   return roundTo(Math.max(maintain + GOAL_DELTA[profile.goal], MIN_KCAL[profile.sex]), 10)
 }

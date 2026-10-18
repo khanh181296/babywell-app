@@ -73,3 +73,27 @@ Mỗi món tham khảo công thức gốc ở các trang dưới đây rồi vi�
 | Salad Caesar (sốt mayonnaise, không trứng sống) | Love and Lemons (Caesar Salad)                                  |
 | Súp gà mì sợi                                   | University of Maine Extension (Chicken Noodle Soup)             |
 | French toast                                    | Egg Farmers of Canada / eggs.ca (Classic French Toast)          |
+
+## Đợt 3 (2026-10-18): 24 món
+
+| Món                                       | Nguồn tham khảo chính                                          |
+| ----------------------------------------- | -------------------------------------------------------------- |
+| Gà xào sả ớt                              | Rouxbe (Stir-Fried Lemongrass Chicken)                         |
+| Đậu sốt cà chua                           | Hungry Huy (Đậu Sốt Cà Chua)                                   |
+| Chả giò                                   | The Woks of Life (Cha Gio)                                     |
+| Bún thịt nướng                            | RecipeTin Eats (Vietnamese Lemongrass Pork, Pork Noodle Bowls) |
+| Gà tam bôi                                | The Woks of Life (Three Cup Chicken)                           |
+| Đậu que xào khô                           | The Woks of Life (Sichuan Dry-Fried Green Beans)               |
+| Súp hoành thánh                           | The Woks of Life (Wonton Soup)                                 |
+| Xá xíu                                    | The Woks of Life (Char Siu)                                    |
+| Kimbap, Budae jjigae, Rau chân vịt trộn   | Korean Bapsang                                                 |
+| Heo xào cay (Jeyuk bokkeum)               | Tara's Multicultural Table                                     |
+| Katsudon, Karaage, Okonomiyaki, Zaru soba | RecipeTin Japan                                                |
+| Cà ri đỏ gà                               | The Woks of Life (Thai Red Curry Chicken)                      |
+| Som tam                                   | No Recipes (Green Papaya Salad)                                |
+| Trứng chiên giòn Thái                     | She Simmers (Khai Jiao)                                        |
+| Rau củ xào tôm                            | Rachel Cooks Thai (Stir-Fried Mixed Vegetables)                |
+| Nui phô mai                               | RecipeTin Eats (Stovetop Mac and Cheese)                       |
+| Súp cà chua nướng                         | Inspired Taste (Tomato Soup with Lemon and Thyme)              |
+| Trứng ốp lết phô mai                      | Australian Eggs (Classic Omelette)                             |
+| Tôm sốt bơ tỏi                            | RecipeTin Eats (Garlic Prawns)                                 |

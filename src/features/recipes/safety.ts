@@ -42,6 +42,7 @@ const SERVED: Record<string, SafetyTip[]> = {
   'garlic-butter-steak': ['rareBeef'],
   carbonara: ['softEgg'],
   oyakodon: ['softEgg'],
+  katsudon: ['softEgg'],
   bibimbap: ['softEgg'],
   'kimchi-fried-rice': ['softEgg', 'leftoverRice'],
   'pad-kra-pao': ['softEgg'],

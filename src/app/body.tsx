@@ -28,6 +28,7 @@ import {
   waterLitres,
 } from '@/features/health'
 import { Chip, MEALS, useDisplayPrefs } from '@/features/recipes'
+import { analytics } from '@/lib/analytics'
 
 const ACTIVITY_EMOJI: Record<Activity, string> = {
   sedentary: '🛋️',
@@ -223,6 +224,7 @@ export default function BodyScreen() {
             heightCm: Math.round(candidate.heightCm),
             weightKg: Math.round(candidate.weightKg * 10) / 10,
           })
+          analytics.track({ name: 'body_profile_saved', child: isTeen(candidate) })
           setEditing(false)
         }}
       />

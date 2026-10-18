@@ -242,7 +242,10 @@
     "lunchTitle": "Trưa nay ăn gì? 🍜",
     "lunchBody": "Quay một vòng, chọn món trong vài giây.",
     "dinnerTitle": "Tối nay ăn gì? 🍲",
-    "dinnerBody": "Chưa biết nấu gì? Để vòng quay chọn giúp bạn."
+    "dinnerBody": "Chưa biết nấu gì? Để vòng quay chọn giúp bạn.",
+    "lunchDish": "Trưa nay ăn {{name}} nhé? 🍜",
+    "dinnerDish": "Tối nay nấu {{name}} nhé? 🍲",
+    "dishBody": "Khoảng {{minutes}} phút là xong. Bấm để xem cách làm."
   },
   "validation": {
     "required": "Không được để trống"

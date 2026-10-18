@@ -235,7 +235,10 @@
     "lunchTitle": "お昼、何にする？🍜",
     "lunchBody": "ルーレットを回して数秒で決めよう。",
     "dinnerTitle": "夜ごはん、何にする？🍲",
-    "dinnerBody": "迷ったらルーレットにおまかせ。"
+    "dinnerBody": "迷ったらルーレットにおまかせ。",
+    "lunchDish": "お昼は{{name}}はいかが？🍜",
+    "dinnerDish": "夜ごはんは{{name}}はいかが？🍲",
+    "dishBody": "約{{minutes}}分でできます。タップしてレシピを見る。"
   },
   "validation": {
     "required": "必須項目です"

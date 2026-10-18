@@ -85,6 +85,7 @@ jest.mock('@/lib/reminders', () => ({
   enableMealReminders: jest.fn(async () => true),
   scheduleMealReminders: jest.fn(async () => {}),
   disableMealReminders: jest.fn(async () => {}),
+  onReminderOpened: jest.fn(() => () => {}),
 }))
 
 jest.mock('@/lib/sound', () => ({
@@ -101,3 +102,5 @@ jest.mock('@/lib/sound', () => ({
     },
   ),
 }))
+
+jest.mock('@/lib/review', () => ({ maybeAskForReview: jest.fn(async () => {}) }))

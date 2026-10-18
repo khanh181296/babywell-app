@@ -5,6 +5,7 @@ import { Platform, View } from 'react-native'
 import { toast } from '@/components/feedback'
 import { Icon, Switch, Text } from '@/components/ui'
 import { useKitchenStore } from '@/features/kitchen'
+import { upcomingReminders } from '@/features/reminders'
 import { disableMealReminders, enableMealReminders } from '@/lib/reminders'
 
 export function RemindersItem() {
@@ -19,7 +20,7 @@ export function RemindersItem() {
       await disableMealReminders()
       return
     }
-    const granted = await enableMealReminders()
+    const granted = await enableMealReminders(upcomingReminders())
     useKitchenStore.getState().setRemindersEnabled(granted)
     if (!granted) toast.info(t('settings.remindersDenied'))
   }

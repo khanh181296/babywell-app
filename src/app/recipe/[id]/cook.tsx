@@ -24,6 +24,7 @@ import { computeBadges, currentStreak, useKitchenStore } from '@/features/kitche
 import { EmojiText, getRecipe, useRecipeText } from '@/features/recipes'
 import { maybeShowInterstitial, prepareInterstitial } from '@/lib/ads'
 import { analytics } from '@/lib/analytics'
+import { maybeAskForReview } from '@/lib/review'
 import { playEffect } from '@/lib/sound'
 import { entering } from '@/lib/utils'
 
@@ -107,6 +108,7 @@ export default function CookScreen() {
     }
     playEffect(fresh.length ? 'badge' : 'win')
     analytics.track({ name: 'cook_finished', recipe: recipe.id })
+    void maybeAskForReview(useKitchenStore.getState().history.length)
     setDone(true)
   }
 

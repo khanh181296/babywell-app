@@ -235,7 +235,10 @@
     "lunchTitle": "午饭吃什么？🍜",
     "lunchBody": "转一下转盘，几秒钟就决定。",
     "dinnerTitle": "晚饭吃什么？🍲",
-    "dinnerBody": "不知道做什么？让转盘帮你选。"
+    "dinnerBody": "不知道做什么？让转盘帮你选。",
+    "lunchDish": "午餐推荐：{{name}} 🍜",
+    "dinnerDish": "晚餐推荐：{{name}} 🍲",
+    "dishBody": "大约{{minutes}}分钟就好，点开看做法。"
   },
   "validation": {
     "required": "此项为必填"

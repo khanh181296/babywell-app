@@ -242,7 +242,10 @@
     "lunchTitle": "What's for lunch? 🍜",
     "lunchBody": "Spin the wheel and decide in seconds.",
     "dinnerTitle": "What's for dinner? 🍲",
-    "dinnerBody": "Not sure what to cook? Let the wheel choose."
+    "dinnerBody": "Not sure what to cook? Let the wheel choose.",
+    "lunchDish": "Lunch idea: {{name}} 🍜",
+    "dinnerDish": "Dinner idea: {{name}} 🍲",
+    "dishBody": "Ready in about {{minutes}} min. Tap for the recipe."
   },
   "validation": {
     "required": "This field is required"

@@ -93,8 +93,10 @@ export default function RecipeScreen() {
     toast.success(t('recipe.addedToShopping', { count }))
   }
 
-  const share = () =>
-    shareRecipe(shareCardRef, t('recipe.shareMessage', { name: text(recipe.name) }))
+  const share = () => {
+    analytics.track({ name: 'recipe_shared', recipe: recipe.id })
+    void shareRecipe(shareCardRef, t('recipe.shareMessage', { name: text(recipe.name) }))
+  }
 
   const removeCustom = async () => {
     const confirmed = await dialog.confirm({

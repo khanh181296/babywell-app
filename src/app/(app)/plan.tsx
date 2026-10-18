@@ -21,6 +21,7 @@ import {
   scaleAmount,
   useRecipeText,
 } from '@/features/recipes'
+import { analytics } from '@/lib/analytics'
 import { useLanguage } from '@/lib/i18n'
 
 const MEAL_EMOJI: Record<Meal, string> = { breakfast: '🌅', lunch: '☀️', dinner: '🌙' }
@@ -44,6 +45,7 @@ export default function PlanScreen() {
   const generate = () => {
     void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success)
     useKitchenStore.getState().setPlan(generatePlan(new Date(), filter(), 7, Math.random, target))
+    analytics.track({ name: 'plan_generated', target: Boolean(target) })
   }
 
   const swap = (day: PlanDay, meal: Meal) => {

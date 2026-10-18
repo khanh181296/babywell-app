@@ -235,7 +235,10 @@
     "lunchTitle": "점심 뭐 먹지? 🍜",
     "lunchBody": "룰렛을 돌려서 몇 초 만에 정해 보세요.",
     "dinnerTitle": "저녁 뭐 먹지? 🍲",
-    "dinnerBody": "뭘 요리할지 고민될 땐 룰렛에 맡겨 보세요."
+    "dinnerBody": "뭘 요리할지 고민될 땐 룰렛에 맡겨 보세요.",
+    "lunchDish": "점심 메뉴 추천: {{name}} 🍜",
+    "dinnerDish": "저녁 메뉴 추천: {{name}} 🍲",
+    "dishBody": "약 {{minutes}}분이면 완성. 눌러서 레시피 보기."
   },
   "validation": {
     "required": "필수 입력 항목이에요"

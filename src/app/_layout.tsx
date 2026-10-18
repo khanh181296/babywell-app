@@ -9,7 +9,7 @@ import {
   Nunito_800ExtraBold,
   useFonts,
 } from '@expo-google-fonts/nunito'
-import { Stack, useNavigationContainerRef, usePathname } from 'expo-router'
+import { type Href, router, Stack, useNavigationContainerRef, usePathname } from 'expo-router'
 import * as SplashScreen from 'expo-splash-screen'
 import { useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -17,13 +17,14 @@ import { useTranslation } from 'react-i18next'
 import { ErrorFallback } from '@/components/error-fallback'
 import { useKitchenStore } from '@/features/kitchen'
 import { usePremium } from '@/features/premium'
+import { upcomingReminders } from '@/features/reminders'
 import { initAds, setAdsEnabled } from '@/lib/ads'
 import { analytics } from '@/lib/analytics'
 import { setupQueryManagers } from '@/lib/api'
 import { initFirebase } from '@/lib/firebase'
 import { initMonitoring, navigationIntegration, wrapRoot } from '@/lib/monitoring'
 import { useOtaUpdates } from '@/lib/ota'
-import { scheduleMealReminders } from '@/lib/reminders'
+import { onReminderOpened, scheduleMealReminders } from '@/lib/reminders'
 import { initSound } from '@/lib/sound'
 import { loadColorSchemePreference } from '@/lib/theme'
 import { AppProviders } from '@/providers/app-providers'
@@ -72,10 +73,13 @@ function RootLayout() {
     setAdsEnabled(!plus)
   }, [plus])
 
-  // Reminder text follows the app language
+  // Roll the dish suggestions forward on every start; text follows the app language
   useEffect(() => {
-    if (remindersEnabled) void scheduleMealReminders()
+    if (remindersEnabled) void scheduleMealReminders(upcomingReminders())
   }, [remindersEnabled, i18n.language])
+
+  // A tapped reminder opens the suggested recipe
+  useEffect(() => onReminderOpened((url) => router.push(url as Href)), [])
 
   if (!fontsLoaded && !fontError) return null
 

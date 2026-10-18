@@ -192,6 +192,7 @@ export function TodayView() {
   }
 
   const watchAd = async () => {
+    analytics.track({ name: 'out_of_spins' })
     const earned = await showRewardedAd()
     if (earned) {
       addBonusSpins(SPINS_PER_AD)

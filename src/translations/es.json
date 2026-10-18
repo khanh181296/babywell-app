@@ -242,7 +242,10 @@
     "lunchTitle": "¿Qué comemos hoy? 🍜",
     "lunchBody": "Gira la ruleta y decide en segundos.",
     "dinnerTitle": "¿Qué cenamos? 🍲",
-    "dinnerBody": "¿No sabes qué cocinar? Deja que la ruleta elija."
+    "dinnerBody": "¿No sabes qué cocinar? Deja que la ruleta elija.",
+    "lunchDish": "Idea para comer: {{name}} 🍜",
+    "dinnerDish": "Idea para cenar: {{name}} 🍲",
+    "dishBody": "Listo en unos {{minutes}} min. Toca para ver la receta."
   },
   "validation": {
     "required": "Este campo es obligatorio"

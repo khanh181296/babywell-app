@@ -10,6 +10,10 @@ export type AnalyticsEvent =
   | { name: 'recipe_view'; recipe: string }
   | { name: 'cook_finished'; recipe: string }
   | { name: 'fridge_search'; count: number }
+  | { name: 'plan_generated'; target: boolean }
+  | { name: 'body_profile_saved'; child: boolean }
+  | { name: 'recipe_shared'; recipe: string }
+  | { name: 'out_of_spins' }
 
 type Properties = Record<string, string | number | boolean | undefined>
 

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { useTranslation } from 'react-i18next'
 
 import { Text, type TextProps } from '@/components/ui'
 
@@ -8,6 +9,7 @@ export function CountUp({
   duration = 900,
   ...props
 }: TextProps & { value: number; duration?: number }) {
+  const { i18n } = useTranslation()
   const [shown, setShown] = useState(0)
   useEffect(() => {
     let frame = 0
@@ -20,5 +22,6 @@ export function CountUp({
     frame = requestAnimationFrame(tick)
     return () => cancelAnimationFrame(frame)
   }, [value, duration])
-  return <Text {...props}>{shown.toLocaleString()}</Text>
+  // Group digits for the app language (1,700 / 1.700), not the device locale
+  return <Text {...props}>{shown.toLocaleString(i18n.language)}</Text>
 }

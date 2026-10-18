@@ -13,7 +13,7 @@ import { useSoundPrefs } from '@/lib/sound'
 import { requestWeatherPermission, WEATHER_ATTRIBUTION } from '@/lib/weather'
 
 export function FoodSection() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const exclude = useKitchenStore((state) => state.exclude)
   const members = useKitchenStore((state) => state.members)
   const weatherEnabled = useKitchenStore((state) => state.weatherEnabled)
@@ -44,7 +44,7 @@ export function FoodSection() {
         <ListItem
           icon={Flame}
           title={t('settings.body')}
-          value={daily ? `${daily.toLocaleString()} kcal` : undefined}
+          value={daily ? `${daily.toLocaleString(i18n.language)} kcal` : undefined}
           onPress={() => router.push('/body')}
         />
         <Divider className="ml-12" />

@@ -1,7 +1,8 @@
-import { Tabs } from 'expo-router'
+import { Redirect, Tabs } from 'expo-router'
 import { useTranslation } from 'react-i18next'
 
 import { FunTabBar } from '@/components/navigation/fun-tab-bar'
+import { useKitchenStore } from '@/features/kitchen'
 
 const TAB_EMOJI: Record<string, string> = {
   index: '🎡',
@@ -13,6 +14,9 @@ const TAB_EMOJI: Record<string, string> = {
 
 export default function AppLayout() {
   const { t } = useTranslation()
+  const onboarded = useKitchenStore((state) => state.onboarded)
+
+  if (!onboarded) return <Redirect href="/welcome" />
 
   return (
     <Tabs

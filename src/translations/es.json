@@ -451,5 +451,16 @@
     "marinate": "Marina en la nevera. Desecha la marinada que tocó carne cruda o hiérvela antes de usarla como salsa.",
     "hygiene": "Lávate las manos y usa tablas y cuchillos distintos para carne cruda y alimentos listos para comer.",
     "leftovers": "Refrigera las sobras en menos de 2 horas (1 hora si hace calor) y recaliéntalas hasta que humeen."
+  },
+  "welcome": {
+    "languageTitle": "Bienvenido a MealSpin",
+    "languageHint": "¿No sabes qué comer? Te ayudamos a comer rico y sano. Elige tu idioma.",
+    "cuisinesTitle": "¿Qué te gusta comer?",
+    "cuisinesHint": "Elige las cocinas para tu ruleta. Puedes cambiarlo cuando quieras.",
+    "dietTitle": "¿Evitas algo?",
+    "dietHint": "Ocultaremos los platos con estos ingredientes. Si tienes alergias, revisa siempre las etiquetas.",
+    "remindersHint": "Una idea de plato antes del almuerzo y la cena",
+    "next": "Siguiente",
+    "start": "¡A girar!"
   }
 }

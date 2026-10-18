@@ -444,5 +444,16 @@
     "marinate": "请在冰箱里腌制。接触过生肉的腌料要倒掉，或煮沸后再当酱汁。",
     "hygiene": "勤洗手，生肉和熟食使用不同的砧板和刀具。",
     "leftovers": "剩菜2小时内（天热时1小时内）冷藏，重新加热到热气腾腾。"
+  },
+  "welcome": {
+    "languageTitle": "欢迎来到 MealSpin",
+    "languageHint": "不知道吃什么？我们帮你选，吃得香也吃得健康。请选择语言。",
+    "cuisinesTitle": "你喜欢吃什么菜？",
+    "cuisinesHint": "选择转盘里的菜系，随时可以更改。",
+    "dietTitle": "有什么忌口吗？",
+    "dietHint": "我们会隐藏含有这些食材的菜。如有过敏，请务必查看食品标签。",
+    "remindersHint": "午餐和晚餐前推荐一道菜",
+    "next": "下一步",
+    "start": "开始转吧！"
   }
 }

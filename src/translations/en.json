@@ -451,5 +451,16 @@
     "marinate": "Marinate in the fridge. Throw away marinade that touched raw meat, or boil it before using it as a sauce.",
     "hygiene": "Wash your hands, and use separate boards and knives for raw meat and ready-to-eat food.",
     "leftovers": "Refrigerate leftovers within 2 hours (1 hour on hot days) and reheat until steaming hot."
+  },
+  "welcome": {
+    "languageTitle": "Welcome to MealSpin",
+    "languageHint": "Can’t decide what to eat? We’ll help, and keep it tasty and healthy. Pick your language.",
+    "cuisinesTitle": "What do you love to eat?",
+    "cuisinesHint": "Pick the cuisines for your wheel. You can change this anytime.",
+    "dietTitle": "Anything you avoid?",
+    "dietHint": "We’ll hide dishes with these ingredients. Always check labels if you have allergies.",
+    "remindersHint": "A dish idea before lunch and dinner",
+    "next": "Next",
+    "start": "Let’s spin!"
   }
 }

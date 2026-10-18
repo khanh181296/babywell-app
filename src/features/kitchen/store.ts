@@ -70,6 +70,9 @@ type KitchenState = {
   setVegetarian: (value: boolean) => void
   setQuick: (value: boolean) => void
   setRemindersEnabled: (value: boolean) => void
+  /** The first-run welcome has been completed */
+  onboarded: boolean
+  setOnboarded: () => void
   /** Uses one spin; returns false when none are left today */
   consumeSpin: () => boolean
   addBonusSpins: (count: number) => void
@@ -197,6 +200,8 @@ export const useKitchenStore = create<KitchenState>()(
       setVegetarian: (vegetarian) => set({ vegetarian }),
       setQuick: (quick) => set({ quick }),
       setRemindersEnabled: (remindersEnabled) => set({ remindersEnabled }),
+      onboarded: false,
+      setOnboarded: () => set({ onboarded: true }),
 
       consumeSpin: () => {
         const spins = spinsForToday(get().spins)

@@ -451,5 +451,16 @@
     "marinate": "Ướp thịt trong tủ lạnh. Bỏ nước ướp đã dính thịt sống, hoặc đun sôi trước khi dùng làm nước sốt.",
     "hygiene": "Rửa tay sạch, dùng thớt và dao riêng cho thịt sống và đồ ăn chín.",
     "leftovers": "Đồ ăn thừa cất tủ lạnh trong vòng 2 giờ (1 giờ nếu trời nóng) và hâm tới khi nóng bốc hơi."
+  },
+  "welcome": {
+    "languageTitle": "Chào mừng bạn đến MealSpin",
+    "languageHint": "Không biết hôm nay ăn gì? Để app chọn giúp, ăn để ngon, sống để khoẻ. Chọn ngôn ngữ của bạn.",
+    "cuisinesTitle": "Bạn thích ăn món nước nào?",
+    "cuisinesHint": "Chọn các nền ẩm thực cho vòng quay. Đổi lại lúc nào cũng được.",
+    "dietTitle": "Bạn có kiêng gì không?",
+    "dietHint": "App sẽ ẩn món có các nguyên liệu này. Nếu bị dị ứng, hãy luôn kiểm tra nhãn sản phẩm.",
+    "remindersHint": "Gợi ý một món trước bữa trưa và bữa tối",
+    "next": "Tiếp tục",
+    "start": "Quay thôi!"
   }
 }

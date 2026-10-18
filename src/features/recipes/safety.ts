@@ -20,6 +20,7 @@ export type SafetyTip =
 
 const POULTRY = new Set(['chicken'])
 const MINCE = new Set(['pork_mince', 'beef_mince'])
+const MINCED_POULTRY = new Set(['chicken_mince'])
 const WHOLE_MEAT = new Set([
   'beef',
   'steak',
@@ -36,6 +37,8 @@ const SERVED: Record<string, SafetyTip[]> = {
   'pho-bo': ['rareBeef', 'rawSprouts'],
   'bun-cha': ['rawSprouts'],
   'pad-thai': ['rawSprouts'],
+  'goi-cuon': ['rawSprouts'],
+  'khao-pad': ['leftoverRice'],
   'garlic-butter-steak': ['rareBeef'],
   carbonara: ['softEgg'],
   oyakodon: ['softEgg'],
@@ -50,7 +53,7 @@ export function safetyTips(recipe: Recipe): SafetyTip[] {
   const ids = new Set(recipe.ingredients.map((item) => item.id))
   const has = (group: Set<string>) => [...group].some((id) => ids.has(id))
   const tips = new Set<SafetyTip>(SERVED[recipe.id] ?? [])
-  if (has(POULTRY)) tips.add('poultry')
+  if (has(POULTRY) || has(MINCED_POULTRY)) tips.add('poultry')
   if (has(MINCE)) tips.add('mince')
   // Rare beef has its own advice, so skip the generic whole-cut temperature there
   if (has(WHOLE_MEAT) && !tips.has('rareBeef')) tips.add('wholeMeat')

@@ -42,3 +42,34 @@ This file only records what was consulted, for re-checking quantities later. Not
 | greek-salad         | recipetineats.com/greek-salad                                                                    |
 | mushroom-soup       | recipetineats.com/mushroom-soup; bbcgoodfood mushroom soup                                       |
 | garlic-butter-steak | recipetineats.com/how-to-cook-steak                                                              |
+
+## Đợt 2 (2026-10-18): 24 món
+
+Mỗi món tham khảo công thức gốc ở các trang dưới đây rồi viết lại bằng lời của mình, giữ định lượng và thời gian nấu.
+
+| Món                                             | Nguồn tham khảo chính                                           |
+| ----------------------------------------------- | --------------------------------------------------------------- |
+| Bò lúc lắc                                      | Eat Little Bird (Vietnamese Shaking Beef)                       |
+| Gỏi cuốn tôm                                    | RecipeTin Eats (Vietnamese Rice Paper Rolls)                    |
+| Cá kho tộ                                       | Takes Two Eggs (Ca Kho To)                                      |
+| Rau muống xào tỏi                               | Vicky Pham (Water Spinach Stir Fry)                             |
+| Mì xào gà                                       | RecipeTin Eats (Chicken Chow Mein + All Purpose Stir Fry Sauce) |
+| Canh trứng kiểu Hoa                             | The Woks of Life (Egg Drop Soup)                                |
+| Cải chíp xào tỏi                                | The Woks of Life (Garlic Baby Bok Choy)                         |
+| Thịt kho Thượng Hải                             | The Woks of Life (Shanghai Braised Pork Belly)                  |
+| Sundubu jjigae                                  | Korean Bapsang (Kimchi Soondubu Jjigae)                         |
+| Dakgalbi                                        | Korean Bapsang (Dak Galbi)                                      |
+| Doenjang jjigae                                 | Korean Bapsang (Doenjang Jjigae)                                |
+| Gyeran jjim                                     | Korean Bapsang, Maangchi (Gyeranjjim)                           |
+| Tonkatsu                                        | RecipeTin Japan (Tonkatsu)                                      |
+| Nikujaga                                        | RecipeTin Japan (Nikujaga)                                      |
+| Tamagoyaki                                      | No Recipes (Tamagoyaki)                                         |
+| Shogayaki                                       | RecipeTin Japan (Pork Shogayaki)                                |
+| Tom kha gai                                     | The Woks of Life (dựa trên Hot Thai Kitchen)                    |
+| Khao pad                                        | Khin's Kitchen (Khao Pad)                                       |
+| Larb gai                                        | Tara's Multicultural Table, đối chiếu Hot Thai Kitchen          |
+| Gà xào hạt điều                                 | Cooking with Nart (Gai Pad Med Mamuang)                         |
+| Aglio e olio                                    | RecipeTin Eats (Aglio e Olio)                                   |
+| Salad Caesar (sốt mayonnaise, không trứng sống) | Love and Lemons (Caesar Salad)                                  |
+| Súp gà mì sợi                                   | University of Maine Extension (Chicken Noodle Soup)             |
+| French toast                                    | Egg Farmers of Canada / eggs.ca (Classic French Toast)          |

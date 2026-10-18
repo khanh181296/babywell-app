@@ -69,30 +69,49 @@ export async function showRewardedAd(): Promise<boolean> {
 const INTERSTITIAL_GAP_MS = 4 * 60_000
 const INTERSTITIAL_GRACE_MS = 2 * 60_000
 
+let interstitial: InterstitialAd | null = null
+let interstitialReady = false
+
+/** Loads an interstitial ahead of a natural break, so it can show instantly or not at all */
+export async function prepareInterstitial() {
+  if (interstitial || !useAdsEnabled.getState().enabled) return
+  if (!(await initAds())) return
+  const ad = InterstitialAd.createForAdRequest(adUnitId('interstitial'))
+  interstitial = ad
+  const reset = () => {
+    if (interstitial === ad) interstitial = null
+    interstitialReady = false
+    offs.forEach((off) => off())
+  }
+  const offs = [
+    ad.addAdEventListener(AdEventType.LOADED, () => {
+      if (interstitial === ad) interstitialReady = true
+    }),
+    ad.addAdEventListener(AdEventType.ERROR, reset),
+    ad.addAdEventListener(AdEventType.CLOSED, reset),
+  ]
+  ad.load()
+}
+
 /**
  * Full-screen ad at natural breaks (after cooking), at most every 4 minutes and
- * never in the first 2 minutes of a session.
+ * never in the first 2 minutes of a session. It only shows if it was already
+ * loaded, so an ad never pops up late over another screen (AdMob policy).
  */
-export async function maybeShowInterstitial() {
+export function maybeShowInterstitial() {
   const now = Date.now()
   if (
     !useAdsEnabled.getState().enabled ||
     now - startedAt < INTERSTITIAL_GRACE_MS ||
-    now - lastInterstitialAt < INTERSTITIAL_GAP_MS
+    now - lastInterstitialAt < INTERSTITIAL_GAP_MS ||
+    !interstitial ||
+    !interstitialReady
   ) {
     return
   }
-  if (!(await initAds())) return
-  const ad = InterstitialAd.createForAdRequest(adUnitId('interstitial'))
-  const offLoaded = ad.addAdEventListener(AdEventType.LOADED, () => {
-    lastInterstitialAt = Date.now()
-    void ad.show()
-  })
-  const offError = ad.addAdEventListener(AdEventType.ERROR, () => {
-    offLoaded()
-    offError()
-  })
-  ad.load()
+  lastInterstitialAt = now
+  interstitialReady = false
+  void interstitial.show()
 }
 
 /** Settings entry for users in regions that require it (GDPR) */

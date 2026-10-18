@@ -36,12 +36,20 @@ Mỗi món có thẻ "Nấu an toàn" theo nhiệt độ chín tối thiểu c�
 | Thời tiết                  | MET Norway (CC BY 4.0, được dùng thương mại). Có ghi nguồn trong Cài đặt và gửi kèm thông tin định danh app trong mỗi yêu cầu. **Không dùng Open-Meteo bản miễn phí**, vì điều khoản cấm app có quảng cáo  |
 | Ảnh món (nếu thêm sau này) | Chỉ dùng ảnh tự chụp, tự vẽ, hoặc ảnh có giấy phép cho phép dùng thương mại (Pexels, Unsplash), kèm lưu bằng chứng giấy phép                                                                               |
 
+## Quảng cáo (chính sách AdMob)
+
+- Quảng cáo xen kẽ chỉ hiện ở điểm nghỉ tự nhiên (nấu xong), cách nhau ít nhất 4 phút, không hiện trong 2 phút đầu. Quảng cáo được tải sẵn khi bắt đầu nấu; nếu lúc nấu xong chưa tải xong thì **bỏ qua**, không bao giờ bật lên muộn ở màn khác.
+- Quảng cáo có thưởng chỉ hiện khi người dùng tự bấm xem để có thêm lượt quay.
+- Build production báo lỗi nếu thiếu ID AdMob thật hoặc `SUPPORT_EMAIL`, nên không thể lỡ phát hành bản có quảng cáo thử.
+
 ## Dữ liệu cá nhân
 
 - Không có tài khoản, không có máy chủ. Mọi dữ liệu (kể cả thông tin cơ thể) chỉ lưu trên máy người dùng.
 - Vị trí chỉ là vị trí gần đúng (làm tròn khoảng 10 km), chỉ dùng khi người dùng tự bật gợi ý theo thời tiết.
 - Quảng cáo có hỏi đồng ý (UMP) theo GDPR và các bang Mỹ, cùng ATT trên iOS.
 - App không xin quyền micro (thư viện âm thanh chỉ dùng để phát).
+- Khai báo Data safety: vị trí gần đúng được gửi tới MET Norway để lấy thời tiết (chỉ khi người dùng bật). Dữ liệu quảng cáo do AdMob thu thập (mã quảng cáo, IP). Thông tin cơ thể **không** thu thập, vì chỉ nằm trên máy.
+- Trẻ em: app không nhắm tới trẻ dưới 13 tuổi. Bố mẹ có thể nhập thông tin của con để xem năng lượng cần để lớn; dữ liệu chỉ lưu trên máy.
 
 ## Việc anh cần làm
 

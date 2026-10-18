@@ -22,7 +22,7 @@ import { Button, Icon, Text } from '@/components/ui'
 import { formatClock, useCountdown } from '@/features/cook'
 import { computeBadges, currentStreak, useKitchenStore } from '@/features/kitchen'
 import { EmojiText, getRecipe, useRecipeText } from '@/features/recipes'
-import { maybeShowInterstitial } from '@/lib/ads'
+import { maybeShowInterstitial, prepareInterstitial } from '@/lib/ads'
 import { analytics } from '@/lib/analytics'
 import { playEffect } from '@/lib/sound'
 import { entering } from '@/lib/utils'
@@ -60,6 +60,8 @@ export default function CookScreen() {
     void Speech.stop()
   }, [index])
   useEffect(() => () => void Speech.stop(), [])
+  // Load the after-cooking ad now, so it is ready (or skipped) when the dish is done
+  useEffect(() => void prepareInterstitial(), [])
 
   if (!recipe) return null
   const steps = recipe.steps
@@ -126,7 +128,7 @@ export default function CookScreen() {
           label={t('common.done')}
           onPress={() => {
             router.back()
-            void maybeShowInterstitial()
+            maybeShowInterstitial()
           }}
         />
       </View>

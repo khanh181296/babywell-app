@@ -97,6 +97,22 @@ const buildTimeEnv = parse(buildTimeSchema, {
   ADMOB_IOS_APP_ID: process.env.ADMOB_IOS_APP_ID || undefined,
 })
 
+// Production must ship real AdMob IDs; Google's sample IDs earn nothing and only suit testing
+if (appEnv === 'production') {
+  const missing = [
+    'ADMOB_ANDROID_APP_ID',
+    'ADMOB_IOS_APP_ID',
+    'ADMOB_BANNER_ANDROID',
+    'ADMOB_BANNER_IOS',
+    'ADMOB_REWARDED_ANDROID',
+    'ADMOB_REWARDED_IOS',
+    'ADMOB_INTERSTITIAL_ANDROID',
+    'ADMOB_INTERSTITIAL_IOS',
+    'SUPPORT_EMAIL',
+  ].filter((key) => !process.env[key])
+  if (missing.length) throw new Error(`Production build is missing: ${missing.join(', ')}`)
+}
+
 /** Static app identity. Non-production builds get a suffix so all variants install side by side. */
 const BASE = {
   name: 'Hôm Nay Ăn Gì',

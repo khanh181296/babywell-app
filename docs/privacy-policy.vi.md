@@ -51,7 +51,7 @@ Thanh toán MealSpin Plus do Google Play hoặc App Store xử lý. Chúng tôi 
 
 ## Trẻ em
 
-MealSpin là ứng dụng nấu ăn cho mọi người, không nhắm tới trẻ em dưới 13 tuổi.
+MealSpin là ứng dụng nấu ăn cho mọi người, không nhắm tới trẻ dưới 13 tuổi. Bố mẹ có thể nhập tuổi, chiều cao, cân nặng của con trong mục **Calo của tôi** để xem ước tính năng lượng cần để lớn; với người dưới 18 tuổi, app không bao giờ gợi ý giảm hay tăng cân. Giống mọi thông tin khác, dữ liệu này chỉ lưu trên điện thoại và không gửi đi đâu.
 
 ## Liên hệ
 

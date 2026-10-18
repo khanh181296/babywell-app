@@ -58,7 +58,7 @@ your payment details.
 
 ## Children
 
-MealSpin is a general audience cooking app and is not directed at children under 13.
+MealSpin is a general audience cooking app and is not directed at children under 13. Parents may enter a child's age, height and weight in **My calories** to see an estimate of the energy a growing child needs; for anyone under 18 the app never suggests losing or gaining weight. Like all profile data, it stays on the phone and is never sent anywhere.
 
 ## Your choices
 

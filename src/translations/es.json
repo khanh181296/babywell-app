@@ -204,9 +204,10 @@
   },
   "shopping": {
     "search": "Busca o añade un ingrediente",
+    "quickHint": "Añadir rápido",
     "addHint": "Toca para añadir a tu lista",
     "title": "Lista de la compra",
-    "empty": "Tu lista está vacía. Añade los ingredientes que faltan desde una receta.",
+    "empty": "Tu lista está vacía. Escribe un ingrediente arriba, toca uno de añadir rápido o añade lo que falta de una receta.",
     "clearChecked": "Quitar los marcados",
     "clearAll": "Vaciar lista"
   },

@@ -204,9 +204,10 @@
   },
   "shopping": {
     "search": "Search or add an ingredient",
+    "quickHint": "Quick add",
     "addHint": "Tap to add to your list",
     "title": "Shopping list",
-    "empty": "Your list is empty. Add missing ingredients from a recipe.",
+    "empty": "Your list is empty. Type an ingredient above, tap a quick add, or add what a recipe is missing.",
     "clearChecked": "Remove checked items",
     "clearAll": "Clear list"
   },

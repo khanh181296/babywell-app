@@ -1,6 +1,6 @@
 import { router } from 'expo-router'
 import { ArrowLeft, Plus, Search } from 'lucide-react-native'
-import { useMemo, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Pressable, ScrollView, TextInput, View } from 'react-native'
 import { SafeAreaView } from 'react-native-safe-area-context'
@@ -16,6 +16,21 @@ const fold = (value: string) =>
   value.normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/gi, 'd').toLowerCase()
 
 const MAX_SUGGESTIONS = 8
+/** Everyday items offered before the user types anything */
+const QUICK_ADD = [
+  'egg',
+  'tomato',
+  'onion',
+  'garlic',
+  'scallion',
+  'pork',
+  'chicken',
+  'tofu',
+  'cabbage',
+  'carrot',
+  'milk',
+  'fish',
+]
 
 const GROUP_ORDER = ['protein', 'vegetable', 'staple', 'dairy', 'seasoning'] as const
 
@@ -34,9 +49,13 @@ export default function ShoppingScreen() {
     return names.some((name) => name && fold(name).includes(search))
   }
 
+  const inputRef = useRef<TextInput>(null)
   const suggestions = useMemo(() => {
-    if (!search) return []
     const listed = new Set(shopping.map((item) => item.ingredientId))
+    if (!search)
+      return QUICK_ADD.filter((id) => !listed.has(id) && getIngredient(id))
+        .map((id) => getIngredient(id)!)
+        .slice(0, MAX_SUGGESTIONS)
     return allIngredients()
       .filter((item) => !listed.has(item.id) && matches(item.id))
       .slice(0, MAX_SUGGESTIONS)
@@ -93,6 +112,7 @@ export default function ShoppingScreen() {
         <View className="h-12 flex-row items-center gap-2 rounded-full border border-input bg-card px-4">
           <Icon as={Search} size={18} color="muted-foreground" />
           <TextInput
+            ref={inputRef}
             value={query}
             onChangeText={setQuery}
             placeholder={t('shopping.search')}
@@ -102,11 +122,22 @@ export default function ShoppingScreen() {
             accessibilityLabel={t('shopping.search')}
             testID="shopping-search"
           />
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={t('shopping.search')}
+            hitSlop={8}
+            onPress={() =>
+              suggestions[0] && search ? add(suggestions[0].id) : inputRef.current?.focus()
+            }
+            className="-mr-2 size-9 items-center justify-center rounded-full bg-primary active:scale-90"
+          >
+            <Icon as={Plus} size={18} color="primary-foreground" />
+          </Pressable>
         </View>
         {suggestions.length > 0 && (
           <View className="gap-2">
             <Text variant="caption" tone="muted">
-              {t('shopping.addHint')}
+              {t(search ? 'shopping.addHint' : 'shopping.quickHint')}
             </Text>
             <View className="flex-row flex-wrap gap-2">
               {suggestions.map((item) => (

@@ -204,9 +204,10 @@
   },
   "shopping": {
     "search": "Tìm hoặc thêm nguyên liệu",
+    "quickHint": "Thêm nhanh",
     "addHint": "Chạm để thêm vào danh sách",
     "title": "Danh sách đi chợ",
-    "empty": "Danh sách đang trống. Thêm nguyên liệu còn thiếu từ một món ăn.",
+    "empty": "Danh sách đang trống. Gõ tên nguyên liệu ở trên, chạm một món thêm nhanh, hoặc thêm phần còn thiếu từ một món ăn.",
     "clearChecked": "Xoá các món đã mua",
     "clearAll": "Xoá cả danh sách"
   },

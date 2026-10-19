@@ -1,0 +1,124 @@
+CÂU LỆNH MẪU (thay {dish} bằng phần sau dấu | cuối):
+Appetizing realistic home-cooked food photo of {dish}, single serving, 45-degree angle, soft warm natural daylight, warm cream background, clean and cute, square 1:1, no text, no logo, no people or hands.
+
+VIỆT NAM
+pho-bo.png | Phở bò | Beef Pho, with beef, beef bones, onion, ginger, flat rice noodles, beef tenderloin, bean sprouts, holy basil, fresh herbs (mint, cilantro), lime, chili
+bun-cha.png | Bún chả | Bun Cha (Pork Patties & Noodles), with ground pork, spring onion, garlic, lemongrass, lime, chili, rice vermicelli, bean sprouts, lettuce, carrot, fresh herbs (mint, cilantro)
+com-suon.png | Cơm sườn nướng sả | Lemongrass Pork Chops with Rice, with pork chop, lemongrass, garlic, spring onion, steamed rice, egg, cucumber
+ga-kho-gung.png | Gà kho gừng | Ginger Caramel Chicken, with chicken, ginger, garlic, shallot, spring onion, chili
+thit-kho-trung.png | Thịt kho trứng | Caramelized Pork and Eggs, with pork belly, egg, shallot, garlic, spring onion
+canh-chua-ca.png | Canh chua cá | Sweet and Sour Fish Soup, with white fish fillet, garlic, okra, pineapple, tomato, bean sprouts, fresh herbs (mint, cilantro)
+bo-luc-lac.png | Bò lúc lắc | Shaking Beef (Bò Lúc Lắc), with beef tenderloin, onion, garlic, lettuce, tomato, cucumber, lime
+goi-cuon.png | Gỏi cuốn tôm | Fresh Spring Rolls (Gỏi Cuốn), with rice paper, shrimp, rice vermicelli, lettuce, fresh herbs (mint, cilantro), bean sprouts, garlic, chili
+ca-kho-to.png | Cá kho tộ | Caramelized Clay Pot Fish (Cá Kho Tộ), with white fish fillet, shallot, garlic, spring onion, chili
+rau-muong-xao-toi.png | Rau muống xào tỏi | Garlic Water Spinach (Rau Muống Xào Tỏi), with water spinach, garlic
+ga-xao-sa-ot.png | Gà xào sả ớt | Lemongrass Chili Chicken, with chicken, lemongrass, garlic, chili, onion
+dau-sot-ca-chua.png | Đậu sốt cà chua | Fried Tofu in Tomato Sauce, with tofu, tomato, spring onion
+cha-gio.png | Chả giò | Crispy Fried Spring Rolls (Chả Giò), with mung bean glass noodles, ground pork, carrot, mushrooms, shallot, garlic, ginger, egg, rice paper, lettuce, fresh herbs (mint, cilantro)
+bun-thit-nuong.png | Bún thịt nướng | Lemongrass Pork Noodle Bowl (Bún Thịt Nướng), with pork, lemongrass, garlic, lime, chili, rice vermicelli, lettuce, cucumber, bean sprouts, fresh herbs (mint, cilantro), peanuts
+chao-ga.png | Cháo gà | Chicken Rice Porridge, with rice porridge, chicken, ginger, shallot, spring onion, fresh herbs (mint, cilantro)
+xoi-dau-xanh.png | Xôi đậu xanh | Sticky Rice with Mung Beans, with sticky rice, peeled split mung beans, shallot
+dau-hu-chien-sa.png | Đậu hũ chiên sả ớt | Lemongrass Chili Tofu, with tofu, lemongrass, garlic, chili
+canh-bi-do.png | Canh bí đỏ nấm chay | Pumpkin and Mushroom Soup, with pumpkin, mushrooms, shallot, spring onion, fresh herbs (mint, cilantro)
+thit-rang-chay-canh.png | Thịt rang cháy cạnh | Caramelized Pork Belly with Shallots, with pork belly, shallot, spring onion
+trung-chien-thit-bam.png | Trứng chiên thịt bằm | Vietnamese Pork Omelette, with egg, ground pork, shallot, spring onion
+
+TRUNG QUỐC
+kung-pao-chicken.png | Gà xào Cung Bảo | Kung Pao Chicken, with chicken, peanuts, garlic, ginger, spring onion
+mapo-tofu.png | Đậu phụ Tứ Xuyên (Mapo) | Mapo Tofu, with tofu, ground pork, chili, ginger, garlic, spring onion
+egg-fried-rice.png | Cơm chiên trứng | Egg Fried Rice, with steamed rice, egg, onion, garlic, bacon, mixed vegetables (peas, carrot, corn), spring onion
+tomato-egg.png | Trứng xào cà chua | Tomato and Egg Stir-Fry, with tomato, egg, spring onion
+beef-broccoli.png | Bò xào bông cải xanh | Beef and Broccoli, with beef, broccoli, garlic, ginger
+sweet-sour-pork.png | Thịt heo xào chua ngọt | Sweet and Sour Pork, with pork, onion, garlic, ginger, pineapple, bell pepper
+chicken-chow-mein.png | Mì xào gà | Chicken Chow Mein, with egg noodles, chicken, cabbage, carrot, spring onion, garlic
+egg-drop-soup.png | Canh trứng kiểu Hoa | Egg Drop Soup, with egg, spring onion
+garlic-bok-choy.png | Cải chíp xào tỏi | Garlic Bok Choy, with bok choy, garlic
+hong-shao-rou.png | Thịt kho kiểu Thượng Hải (Hồng thiêu nhục) | Shanghai Red-Braised Pork Belly, with pork belly
+three-cup-chicken.png | Gà tam bôi (gà ba chén) | Three Cup Chicken (San Bei Ji), with chicken wings, ginger, garlic, holy basil, spring onion
+dry-fried-green-beans.png | Đậu que xào khô kiểu Tứ Xuyên | Sichuan Dry-Fried Green Beans, with green beans, ground pork, garlic
+wonton-soup.png | Súp hoành thánh | Wonton Soup, with bok choy, ground pork, wonton wrappers
+char-siu.png | Xá xíu | Char Siu (Chinese BBQ Pork), with pork, garlic
+scallion-pancakes.png | Bánh hành chiên | Scallion Pancakes, with spring onion
+smashed-cucumber.png | Dưa leo đập trộn tỏi | Smashed Cucumber Salad, with cucumber, garlic, chili
+yu-xiang-eggplant.png | Cà tím xào kiểu Tứ Xuyên | Sichuan Garlic Eggplant, with eggplant, garlic, ginger, spring onion
+
+HÀN QUỐC
+bibimbap.png | Cơm trộn Hàn Quốc | Bibimbap, with steamed rice, beef, garlic, spring onion, bean sprouts, spinach, cucumber, mushrooms, carrot, egg
+kimchi-fried-rice.png | Cơm chiên kim chi | Kimchi Fried Rice, with steamed rice, kimchi, bacon, onion, spring onion, carrot, egg, nori seaweed
+kimchi-jjigae.png | Canh kim chi | Kimchi Stew, with kimchi, pork belly, garlic, tofu, spring onion
+bulgogi.png | Bò nướng bulgogi | Bulgogi, with beef, spring onion, onion, carrot, garlic, asian pear
+tteokbokki.png | Bánh gạo cay Tteokbokki | Tteokbokki (Spicy Rice Cakes), with rice cakes (tteok), fish cake, cabbage, spring onion, garlic, onion, egg
+japchae.png | Miến trộn Hàn Quốc (Japchae) | Japchae (Glass Noodle Stir-Fry), with sweet potato noodles, beef, carrot, onion, spring onion, mushrooms, spinach, garlic
+sundubu-jjigae.png | Canh đậu phụ non cay (Sundubu) | Soft Tofu Stew (Sundubu Jjigae), with tofu, kimchi, pork, garlic, spring onion, egg
+dakgalbi.png | Gà xào cay kiểu Hàn (Dakgalbi) | Spicy Stir-Fried Chicken (Dakgalbi), with chicken, cabbage, sweet potato, rice cakes (tteok), fresh herbs (mint, cilantro), spring onion, garlic, ginger
+doenjang-jjigae.png | Canh tương đậu Hàn Quốc (Doenjang) | Soybean Paste Stew (Doenjang Jjigae), with pork, tofu, zucchini, potato, onion, chili, spring onion, garlic
+gyeran-jjim.png | Trứng hấp kiểu Hàn | Korean Steamed Eggs (Gyeran Jjim), with egg, spring onion
+kimbap.png | Cơm cuộn Hàn Quốc (Kimbap) | Kimbap (Seaweed Rice Rolls), with steamed rice, beef, garlic, spinach, carrot, pickled radish (danmuji), egg, fish cake, nori seaweed
+budae-jjigae.png | Lẩu quân đội Hàn Quốc (Budae Jjigae) | Army Stew (Budae Jjigae), with kimchi, hot dogs or sausages, bacon, luncheon meat, tofu, onion, mushrooms, spring onion, bell pepper, garlic, instant ramen noodles
+jeyuk-bokkeum.png | Heo xào cay Hàn Quốc (Jeyuk Bokkeum) | Spicy Pork Stir-Fry (Jeyuk Bokkeum), with pork, onion, spring onion, garlic, ginger, lettuce
+sigeumchi-namul.png | Rau chân vịt trộn kiểu Hàn | Seasoned Spinach (Sigeumchi Namul), with spinach, spring onion, garlic
+gamja-jeon.png | Bánh khoai tây Hàn Quốc | Korean Potato Pancakes, with potato, chili
+kongnamul-guk.png | Canh giá đỗ Hàn Quốc | Korean Bean Sprout Soup, with bean sprouts, garlic, spring onion
+dakdoritang.png | Gà hầm cay Hàn Quốc | Korean Spicy Braised Chicken, with chicken, potato, carrot, onion, garlic, ginger, spring onion
+
+NHẬT BẢN
+chicken-teriyaki.png | Gà sốt teriyaki | Chicken Teriyaki, with chicken, steamed rice
+oyakodon.png | Cơm gà trứng Oyakodon | Oyakodon (Chicken and Egg Bowl), with chicken, onion, egg, spring onion, steamed rice
+gyudon.png | Cơm bò Gyudon | Gyudon (Beef Bowl), with beef, onion, spring onion, steamed rice
+miso-soup.png | Súp miso đậu phụ | Miso Soup with Tofu, with tofu, wakame seaweed, spring onion
+yakisoba.png | Mì xào Yakisoba | Yakisoba, with egg noodles, pork belly, cabbage, mushrooms, carrot, onion, spring onion
+japanese-curry.png | Cà ri gà Nhật | Japanese Chicken Curry, with chicken, onion, potato, carrot, steamed rice
+tonkatsu.png | Thịt heo chiên xù Tonkatsu | Tonkatsu (Crispy Pork Cutlet), with pork chop, egg, panko breadcrumbs, cabbage
+nikujaga.png | Bò hầm khoai tây kiểu Nhật (Nikujaga) | Nikujaga (Meat and Potato Stew), with beef, potato, onion, carrot, shirataki noodles, green beans
+tamagoyaki.png | Trứng cuộn kiểu Nhật (Tamagoyaki) | Tamagoyaki (Rolled Omelette), with egg
+shogayaki.png | Thịt heo xào gừng kiểu Nhật (Shogayaki) | Ginger Pork (Shogayaki), with pork, ginger, cabbage, tomato
+katsudon.png | Cơm thịt heo chiên xù trứng (Katsudon) | Katsudon (Pork Cutlet Rice Bowl), with pork chop, egg, panko breadcrumbs, onion, steamed rice
+karaage.png | Gà chiên kiểu Nhật (Karaage) | Karaage (Japanese Fried Chicken), with chicken, ginger, cabbage
+okonomiyaki.png | Bánh xèo Nhật (Okonomiyaki) | Okonomiyaki (Savory Cabbage Pancake), with egg, cabbage, pork belly
+zaru-soba.png | Mì soba lạnh (Zaru Soba) | Zaru Soba (Cold Buckwheat Noodles), with soba noodles, spring onion, nori seaweed
+yaki-onigiri.png | Cơm nắm nướng Nhật | Grilled Rice Balls, with steamed rice, nori seaweed
+nasu-dengaku.png | Cà tím nướng sốt miso | Miso-Glazed Eggplant, with eggplant, spring onion
+shiozake.png | Cá hồi muối nướng kiểu Nhật | Japanese Salted Salmon, with salmon, steamed rice, lemon
+salmon-teriyaki.png | Cá hồi sốt teriyaki | Salmon Teriyaki, with salmon, steamed rice
+japanese-potato-salad.png | Salad khoai tây kiểu Nhật | Japanese Potato Salad, with potato, egg, cucumber, carrot
+
+THÁI LAN
+pad-thai.png | Pad Thái gà | Chicken Pad Thai, with flat rice noodles, onion, garlic, chicken, egg, bean sprouts, tofu, garlic chives, peanuts, lime
+pad-kra-pao.png | Gà xào húng quế Thái | Thai Basil Chicken (Pad Kra Pao), with chicken, spring onion, holy basil, garlic, chili, steamed rice
+green-curry.png | Cà ri xanh Thái | Thai Green Curry, with garlic, ginger, lemongrass, coconut milk, kaffir lime leaves, chicken, eggplant, snow peas, holy basil, lime, steamed rice
+tom-yum.png | Canh Tom Yum | Tom Yum Soup, with shrimp, lemongrass, galangal, kaffir lime leaves, chili, garlic, mushrooms, tomato, onion, lime, fresh herbs (mint, cilantro)
+pad-see-ew.png | Phở xào xì dầu kiểu Thái | Pad See Ew, with fresh wide rice noodles, chicken, chinese broccoli (gai lan), egg, garlic
+mango-sticky-rice.png | Xôi xoài Thái | Mango Sticky Rice, with sticky rice, coconut milk, mango
+tom-kha-gai.png | Súp gà nước cốt dừa Tom Kha | Tom Kha Gai (Coconut Chicken Soup), with chicken, mushrooms, lemongrass, galangal, kaffir lime leaves, chili, coconut milk, lime, fresh herbs (mint, cilantro)
+khao-pad.png | Cơm chiên tôm kiểu Thái | Thai Shrimp Fried Rice (Khao Pad), with steamed rice, shrimp, garlic, shallot, chili, spring onion, egg, cucumber, lime, fresh herbs (mint, cilantro)
+larb-gai.png | Gỏi gà kiểu Thái (Larb) | Larb Gai (Thai Chicken Salad), with ground chicken, sticky rice, garlic, ginger, onion, bell pepper, fresh herbs (mint, cilantro), lime, lettuce
+cashew-chicken-thai.png | Gà xào hạt điều kiểu Thái | Thai Cashew Chicken, with chicken, cashews, onion, cabbage, garlic, spring onion
+thai-red-curry.png | Cà ri đỏ gà kiểu Thái | Thai Red Curry Chicken, with chicken, garlic, ginger, onion, bell pepper, green beans, bamboo shoots, coconut milk, holy basil
+som-tam.png | Gỏi đu đủ kiểu Thái (Som Tam) | Som Tam (Green Papaya Salad), with lime, garlic, chili, green papaya, tomato, green beans, peanuts, dried shrimp, fresh herbs (mint, cilantro)
+khai-jiao.png | Trứng chiên giòn kiểu Thái | Thai Crispy Omelet (Khai Jiao), with egg, lime, steamed rice
+pad-pak-ruam.png | Rau củ xào tôm kiểu Thái | Thai Stir-Fried Vegetables with Shrimp, with garlic, shrimp, broccoli, carrot, snow peas, cabbage
+jok.png | Cháo Thái (Jok) | Thai Rice Porridge (Jok), with rice porridge, ground pork, garlic, ginger, egg, spring onion, fresh herbs (mint, cilantro)
+moo-ping.png | Heo nướng xiên Thái ăn xôi | Thai Grilled Pork Skewers with Sticky Rice, with pork, garlic, fresh herbs (mint, cilantro), coconut milk, sticky rice
+pad-kra-pao-tofu.png | Đậu hũ xào lá húng kiểu Thái | Thai Basil Tofu, with tofu, garlic, chili, green beans, holy basil, steamed rice
+tao-hu-tod.png | Đậu hũ chiên chấm sốt chua ngọt đậu phộng | Crispy Tofu with Sweet Chili Peanut Dip, with tofu, chili, garlic, peanuts, fresh herbs (mint, cilantro)
+khao-man-gai.png | Cơm gà luộc kiểu Thái (Khao man gai) | Thai Chicken and Rice (Khao Man Gai), with chicken-flavored rice, chicken, ginger, garlic, chili, cucumber, fresh herbs (mint, cilantro)
+pad-woon-sen.png | Miến xào kiểu Thái (Pad woon sen) | Thai Glass Noodle Stir-Fry (Pad Woon Sen), with sweet potato noodles, shrimp, egg, cabbage, tomato, onion, garlic, spring onion
+
+ÂU – MỸ
+spaghetti-bolognese.png | Mì Ý sốt bò bằm | Spaghetti Bolognese, with spaghetti, ground beef, garlic, onion, parmesan
+carbonara.png | Mì Ý Carbonara | Spaghetti Carbonara, with spaghetti, bacon, egg, parmesan, garlic
+fluffy-pancakes.png | Bánh pancake bông xốp | Fluffy Pancakes, with egg
+greek-salad.png | Salad Hy Lạp | Greek Salad, with tomato, cucumber, onion, bell pepper, feta cheese, olives, garlic
+mushroom-soup.png | Súp kem nấm | Cream of Mushroom Soup, with mushrooms, onion, garlic, heavy cream, bread
+garlic-butter-steak.png | Bò bít tết bơ tỏi | Garlic Butter Steak, with ribeye steak, garlic
+aglio-e-olio.png | Mì Ý tỏi dầu ô liu | Spaghetti Aglio e Olio, with spaghetti, garlic, fresh herbs (mint, cilantro), parmesan
+caesar-salad.png | Salad Caesar | Caesar Salad, with bread, lemon, garlic, parmesan, lettuce
+chicken-noodle-soup.png | Súp gà mì sợi kiểu Âu | Chicken Noodle Soup, with chicken, garlic, onion, carrot, celery, egg noodles
+french-toast.png | Bánh mì nướng trứng (French toast) | Classic French Toast, with egg, bread
+mac-and-cheese.png | Nui phô mai một nồi | One-Pot Mac and Cheese, with elbow macaroni, mozzarella, cheddar cheese
+roasted-tomato-soup.png | Súp cà chua nướng | Roasted Tomato Soup, with tomato, garlic, lemon, onion, heavy cream
+classic-omelette.png | Trứng ốp lết phô mai | Classic Cheese Omelette, with egg, cheddar cheese, tomato, fresh herbs (mint, cilantro)
+garlic-prawns.png | Tôm sốt bơ tỏi | Garlic Butter Prawns, with shrimp, garlic, lemon, fresh herbs (mint, cilantro), bread
+avocado-toast.png | Bánh mì nướng bơ và trứng | Avocado Toast with Egg, with bread, avocado, lemon, egg, tomato
+sheet-pan-chicken.png | Gà nướng chanh thảo mộc một khay | Sheet-Pan Lemon Herb Chicken, with chicken, potato, carrot, onion, garlic, lemon
+overnight-oats.png | Yến mạch ngâm qua đêm với chuối | Banana Overnight Oats, with rolled oats, banana, peanuts

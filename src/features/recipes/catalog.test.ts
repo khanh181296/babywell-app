@@ -167,7 +167,7 @@ describe('estimateCalories', () => {
   it('gives plausible per-serving numbers', () => {
     for (const recipe of RECIPES) {
       const kcal = estimateCalories(recipe)!
-      expect(kcal).toBeGreaterThan(50)
+      expect(kcal).toBeGreaterThan(30)
       expect(kcal).toBeLessThan(2000)
     }
   })

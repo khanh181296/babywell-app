@@ -6,10 +6,22 @@ const firebasePlugins: NonNullable<ExpoConfig['plugins']> = clientEnv.FIREBASE_E
   ? [
       '@react-native-firebase/app',
       ['@react-native-firebase/analytics', { ios: { withoutAdIdSupport: true } }],
-      // React Native Firebase resolves the Apple SDK with SPM, which needs dynamic frameworks.
-      ['expo-build-properties', { ios: { useFrameworks: 'dynamic' } }],
     ]
   : []
+
+// Smaller Android builds: R8 shrinks the Java code and unused resources, and only real-phone CPUs ship.
+const buildProperties: NonNullable<ExpoConfig['plugins']>[number] = [
+  'expo-build-properties',
+  {
+    android: {
+      enableMinifyInReleaseBuilds: true,
+      enableShrinkResourcesInReleaseBuilds: true,
+      buildArchs: ['armeabi-v7a', 'arm64-v8a'],
+    },
+    // React Native Firebase resolves the Apple SDK with SPM, which needs dynamic frameworks.
+    ...(clientEnv.FIREBASE_ENABLED && { ios: { useFrameworks: 'dynamic' } }),
+  },
+]
 
 export default ({ config }: ConfigContext): ExpoConfig => ({
   ...config,
@@ -114,6 +126,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
           'This identifier is used to show you more relevant ads. Your recipes and lists stay on your device.',
       },
     ],
+    buildProperties,
     ...firebasePlugins,
     'expo-localization',
   ],

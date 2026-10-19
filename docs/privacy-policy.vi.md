@@ -36,6 +36,12 @@ quảng cáo của thiết bị, địa chỉ IP và thông tin chung về thi�
 Nếu bật **Gợi ý theo thời tiết**, ứng dụng xin vị trí **gần đúng**. Toạ độ được làm tròn khoảng 10 km ngay trên máy
 và chỉ gửi tới MET Norway (https://api.met.no, Viện Khí tượng Na Uy) để lấy nhiệt độ hiện tại. Chúng tôi không lưu vị trí của bạn.
 
+## Ảnh món ăn
+
+Ảnh món không nằm sẵn trong ứng dụng. Khi bạn xem một món, ứng dụng tải ảnh từ trang web của chúng tôi
+(khanh181296.github.io, do GitHub Pages lưu trữ) và giữ một bản trên máy. Như mọi trang web, GitHub nhận địa chỉ IP của bạn
+để gửi ảnh. Không có tài khoản, hồ sơ hay dữ liệu cá nhân nào được gửi đi.
+
 ## Thông báo (tuỳ chọn)
 
 Lời nhắc giờ ăn được hẹn ngay trên máy, không gửi dữ liệu ra ngoài.

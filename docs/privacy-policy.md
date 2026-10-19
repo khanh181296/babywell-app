@@ -42,6 +42,12 @@ If you turn on **Weather-based ideas**, the app asks for your **approximate** lo
 are rounded to about 10 km on your device and sent to MET Norway (https://api.met.no, the Norwegian Meteorological Institute) only to get
 the current temperature. We do not store your location.
 
+## Dish photos
+
+Dish photos are not stored inside the app. When you view a dish, the app downloads its photo from our website
+(khanh181296.github.io, hosted by GitHub Pages) and keeps a copy on your phone. Like any website, GitHub receives your
+IP address to deliver the image. No account, profile or personal data is sent.
+
 ## Notifications (optional)
 
 Meal reminders are scheduled on your device. No notification data leaves your phone.

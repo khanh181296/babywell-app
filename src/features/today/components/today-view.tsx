@@ -72,6 +72,8 @@ export function TodayView() {
   const { scheme } = useThemeColors()
   const { width } = useWindowDimensions()
   const wheelRef = useRef<SpinWheelRef>(null)
+  const scrollRef = useRef<ScrollView>(null)
+  const scrolledTo = useRef<Recipe | null>(null)
 
   const [now] = useState(() => new Date())
   const [meal, setMealState] = useState<Meal>(() => mealForHour(now.getHours(), now.getMinutes()))
@@ -220,7 +222,11 @@ export function TodayView() {
   const cuisineKey = cuisines.join(',') || 'all'
 
   return (
-    <ScrollView contentContainerClassName="gap-5 pb-8 pt-2" showsVerticalScrollIndicator={false}>
+    <ScrollView
+      ref={scrollRef}
+      contentContainerClassName="gap-5 pb-8 pt-2"
+      showsVerticalScrollIndicator={false}
+    >
       <View className="flex-row items-start gap-3 px-5">
         <View className="flex-1 gap-1">
           <Text tone="muted">{t(`today.greeting.${greetingKey(now.getHours())}`)} 👋</Text>
@@ -380,7 +386,18 @@ export function TodayView() {
         </View>
       )}
 
-      {result && <ResultCard recipe={result} meal={meal} onHide={() => setResult(null)} />}
+      {result && (
+        <View
+          onLayout={(event) => {
+            if (scrolledTo.current === result) return
+            scrolledTo.current = result
+            const y = Math.max(0, event.nativeEvent.layout.y - 24)
+            setTimeout(() => scrollRef.current?.scrollTo({ y, animated: true }), 250)
+          }}
+        >
+          <ResultCard recipe={result} meal={meal} onHide={() => setResult(null)} />
+        </View>
+      )}
       {!result && !spinning && candidates.length > 0 && (
         <Text tone="muted" className="px-8 text-center">
           {t('today.tapToSpin')}

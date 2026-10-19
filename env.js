@@ -117,8 +117,8 @@ if (appEnv === 'production') {
 const BASE = {
   name: 'Yumwell',
   slug: 'homnayangi',
-  scheme: 'homnayangi',
-  bundleId: 'com.khanhduc.homnayangi',
+  scheme: 'yumwell',
+  bundleId: 'com.khanhduc.yumwell',
 }
 
 const VARIANTS = {

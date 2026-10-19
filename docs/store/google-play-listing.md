@@ -53,7 +53,7 @@ No account needed. Your lists and recipes stay on your phone.
 
 ## vi
 
-**Title** (24/30): Hôm Nay Ăn Gì - MealSpin
+**Title** (24/30): MealSpin - Hôm Nay Ăn Gì
 
 **Short description** (61/80): Quay chọn món ăn, nấu từng bước, lên thực đơn tuần cho cả nhà
 

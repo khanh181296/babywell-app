@@ -4,7 +4,7 @@ Paste per language in Play Console → Store presence → Main store listing. Le
 
 ## en
 
-**Title** (27/30): MealSpin: What to Eat Today
+**Title** (27/30): Yumwell: What to Eat Today
 
 **Short description** (66/80): Spin the wheel for dinner ideas, cook step by step, plan your week
 
@@ -13,7 +13,7 @@ Paste per language in Play Console → Store presence → Main store listing. Le
 ```
 Can't decide what to eat? Spin the wheel!
 
-MealSpin picks a dish for breakfast, lunch or dinner from Vietnamese, Chinese, Korean, Japanese, Thai and Western cooking, then walks you through making it.
+Yumwell picks a dish for breakfast, lunch or dinner from Vietnamese, Chinese, Korean, Japanese, Thai and Western cooking, then walks you through making it.
 
 🎡 SPIN THE WHEEL
 • Suggestions for the meal of the day
@@ -53,7 +53,7 @@ No account needed. Your lists and recipes stay on your phone.
 
 ## vi
 
-**Title** (24/30): MealSpin - Hôm Nay Ăn Gì
+**Title** (24/30): Yumwell: Hôm nay ăn gì?
 
 **Short description** (61/80): Quay chọn món ăn, nấu từng bước, lên thực đơn tuần cho cả nhà
 
@@ -62,7 +62,7 @@ No account needed. Your lists and recipes stay on your phone.
 ```
 Hôm nay ăn gì? Để vòng quay chọn giúp bạn!
 
-MealSpin chọn món cho bữa sáng, trưa, tối từ ẩm thực Việt, Trung, Hàn, Nhật, Thái và Âu - Mỹ, rồi hướng dẫn bạn nấu từng bước.
+Yumwell chọn món cho bữa sáng, trưa, tối từ ẩm thực Việt, Trung, Hàn, Nhật, Thái và Âu - Mỹ, rồi hướng dẫn bạn nấu từng bước.
 
 🎡 VÒNG QUAY CHỌN MÓN
 • Gợi ý theo bữa trong ngày
@@ -102,7 +102,7 @@ Không cần tài khoản. Danh sách và món ăn của bạn chỉ lưu trên 
 
 ## es
 
-**Title** (27/30): MealSpin: ¿Qué comemos hoy?
+**Title** (27/30): Yumwell: ¿Qué comemos hoy?
 
 **Short description** (75/80): Gira la ruleta para elegir comida, cocina paso a paso y planifica la semana
 
@@ -111,7 +111,7 @@ Không cần tài khoản. Danh sách và món ăn của bạn chỉ lưu trên 
 ```
 ¿No sabes qué comer? ¡Gira la ruleta!
 
-MealSpin elige un plato para el desayuno, el almuerzo o la cena entre la cocina vietnamita, china, coreana, japonesa, tailandesa y occidental, y te guía para prepararlo.
+Yumwell elige un plato para el desayuno, el almuerzo o la cena entre la cocina vietnamita, china, coreana, japonesa, tailandesa y occidental, y te guía para prepararlo.
 
 🎡 GIRA LA RULETA
 • Ideas según la comida del día
@@ -151,7 +151,7 @@ Sin cuenta. Tus listas y recetas se quedan en tu teléfono.
 
 ## ko
 
-**Title** (17/30): MealSpin: 오늘 뭐 먹지
+**Title** (17/30): Yumwell: 오늘 뭐 먹지
 
 **Short description** (31/80): 룰렛으로 메뉴 고르고, 단계별로 요리하고, 주간 식단까지
 
@@ -160,7 +160,7 @@ Sin cuenta. Tus listas y recetas se quedan en tu teléfono.
 ```
 오늘 뭐 먹을지 고민될 땐 룰렛을 돌려 보세요!
 
-MealSpin은 베트남, 중국, 한국, 일본, 태국, 양식 중에서 아침, 점심, 저녁 메뉴를 골라 주고 만드는 법을 단계별로 알려 드려요.
+Yumwell은 베트남, 중국, 한국, 일본, 태국, 양식 중에서 아침, 점심, 저녁 메뉴를 골라 주고 만드는 법을 단계별로 알려 드려요.
 
 🎡 메뉴 룰렛
 • 지금 식사에 맞는 추천
@@ -200,7 +200,7 @@ MealSpin은 베트남, 중국, 한국, 일본, 태국, 양식 중에서 아침, 
 
 ## ja
 
-**Title** (17/30): MealSpin 今日なに食べる？
+**Title** (17/30): Yumwell 今日なに食べる？
 
 **Short description** (29/80): ルーレットで献立決め、ステップ調理、1週間の献立もおまかせ
 
@@ -209,7 +209,7 @@ MealSpin은 베트남, 중국, 한국, 일본, 태국, 양식 중에서 아침, 
 ```
 今日なに食べる？迷ったらルーレットを回そう！
 
-MealSpinはベトナム、中華、韓国、和食、タイ、洋食から朝・昼・夜のメニューを選び、作り方をステップごとに案内します。
+Yumwellはベトナム、中華、韓国、和食、タイ、洋食から朝・昼・夜のメニューを選び、作り方をステップごとに案内します。
 
 🎡 メニュールーレット
 • 今の食事に合わせて提案
@@ -249,7 +249,7 @@ MealSpinはベトナム、中華、韓国、和食、タイ、洋食から朝・
 
 ## zh
 
-**Title** (14/30): MealSpin 今天吃什么
+**Title** (14/30): Yumwell 今天吃什么
 
 **Short description** (25/80): 转盘帮你决定吃什么，分步教你做菜，一键安排一周菜单
 
@@ -258,7 +258,7 @@ MealSpinはベトナム、中華、韓国、和食、タイ、洋食から朝・
 ```
 今天吃什么？转一下转盘吧！
 
-MealSpin 从越南菜、中餐、韩餐、日料、泰餐和西餐中为你挑选早餐、午餐或晚餐，并一步步教你做。
+Yumwell 从越南菜、中餐、韩餐、日料、泰餐和西餐中为你挑选早餐、午餐或晚餐，并一步步教你做。
 
 🎡 美食转盘
 • 按当前餐次推荐

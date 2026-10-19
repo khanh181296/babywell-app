@@ -10,7 +10,7 @@ describe('WelcomeScreen', () => {
 
   it('walks through language, cuisines and diet, then marks the user onboarded', async () => {
     await renderScreen(<WelcomeScreen />)
-    expect(screen.getByText('Welcome to MealSpin')).toBeTruthy()
+    expect(screen.getByText('Welcome to Yumwell')).toBeTruthy()
     await fireEvent.press(screen.getByTestId('welcome-next'))
     expect(screen.getByText('What do you love to eat?')).toBeTruthy()
     await fireEvent.press(screen.getByTestId('welcome-next'))

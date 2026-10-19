@@ -115,7 +115,7 @@ if (appEnv === 'production') {
 
 /** Static app identity. Non-production builds get a suffix so all variants install side by side. */
 const BASE = {
-  name: 'MealSpin',
+  name: 'Yumwell',
   slug: 'homnayangi',
   scheme: 'homnayangi',
   bundleId: 'com.khanhduc.homnayangi',

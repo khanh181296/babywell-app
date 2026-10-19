@@ -34,7 +34,7 @@ export async function requestWeatherPermission() {
 /** MET Norway asks every client to name itself and give a contact */
 function userAgent() {
   const contact = Env.SUPPORT_EMAIL || 'github.com/khanh181296'
-  return `MealSpin/1.0 (com.khanhduc.homnayangi; ${contact})`
+  return `Yumwell/1.0 (com.khanhduc.homnayangi; ${contact})`
 }
 
 /**

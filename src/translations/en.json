@@ -124,7 +124,7 @@
     "translationNote": "Steps are shown in English until this language is translated.",
     "kcal": "≈ {{count, number}} kcal per serving",
     "share": "Share",
-    "shareMessage": "{{name}} 🍽️ What should we eat today? Found with MealSpin",
+    "shareMessage": "{{name}} 🍽️ What should we eat today? Found with Yumwell",
     "edit": "Edit",
     "delete": "Delete dish",
     "deleteConfirm": "Delete this dish?",
@@ -236,14 +236,14 @@
     "weather": "Weather-based ideas",
     "weatherHint": "Uses your approximate location",
     "weatherDenied": "Location is off. Turn it on in your phone settings.",
-    "premium": "MealSpin Plus",
+    "premium": "Yumwell Plus",
     "body": "My calories",
     "music": "Background music",
     "musicHint": "A little tune from each country",
     "effects": "Sound effects",
     "weatherSource": "Weather data: {{source}}",
     "licenses": "Open-source licenses",
-    "licensesHint": "MealSpin is built with these libraries and resources. Thank you to their authors.",
+    "licensesHint": "Yumwell is built with these libraries and resources. Thank you to their authors.",
     "privacyPolicy": "Privacy policy",
     "terms": "Terms of use",
     "deleteData": "Delete all my data",
@@ -363,7 +363,7 @@
     "empty": "No family members yet"
   },
   "premium": {
-    "title": "MealSpin Plus",
+    "title": "Yumwell Plus",
     "subtitle": "Support a small indie app and cook without interruptions.",
     "benefits": {
       "noAds": "No ads, ever",
@@ -467,7 +467,7 @@
     "leftovers": "Refrigerate leftovers within 2 hours (1 hour on hot days) and reheat until steaming hot."
   },
   "welcome": {
-    "languageTitle": "Welcome to MealSpin",
+    "languageTitle": "Welcome to Yumwell",
     "languageHint": "Can’t decide what to eat? We’ll help, and keep it tasty and healthy. Pick your language.",
     "cuisinesTitle": "What do you love to eat?",
     "cuisinesHint": "Pick the cuisines for your wheel. You can change this anytime.",

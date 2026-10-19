@@ -124,7 +124,7 @@
     "translationNote": "Các bước đang hiển thị bằng tiếng Anh cho tới khi có bản dịch.",
     "kcal": "≈ {{count, number}} kcal mỗi phần",
     "share": "Chia sẻ",
-    "shareMessage": "{{name}} 🍽️ Hôm nay ăn gì? Tìm bằng app MealSpin",
+    "shareMessage": "{{name}} 🍽️ Hôm nay ăn gì? Tìm bằng app Yumwell",
     "edit": "Sửa",
     "delete": "Xoá món",
     "deleteConfirm": "Xoá món này?",
@@ -236,7 +236,7 @@
     "weather": "Gợi ý theo thời tiết",
     "weatherHint": "Dùng vị trí gần đúng của bạn",
     "weatherDenied": "Quyền vị trí đang tắt. Hãy bật trong cài đặt điện thoại.",
-    "premium": "MealSpin Plus",
+    "premium": "Yumwell Plus",
     "body": "Calo của tôi",
     "music": "Nhạc nền",
     "musicHint": "Giai điệu riêng cho món mỗi nước",
@@ -363,7 +363,7 @@
     "empty": "Chưa có thành viên nào"
   },
   "premium": {
-    "title": "MealSpin Plus",
+    "title": "Yumwell Plus",
     "subtitle": "Ủng hộ app nhỏ độc lập và nấu ăn không bị làm phiền.",
     "benefits": {
       "noAds": "Không quảng cáo",
@@ -467,7 +467,7 @@
     "leftovers": "Đồ ăn thừa cất tủ lạnh trong vòng 2 giờ (1 giờ nếu trời nóng) và hâm tới khi nóng bốc hơi."
   },
   "welcome": {
-    "languageTitle": "Chào mừng bạn đến MealSpin",
+    "languageTitle": "Chào mừng bạn đến Yumwell",
     "languageHint": "Không biết hôm nay ăn gì? Để app chọn giúp, ăn để ngon, sống để khoẻ. Chọn ngôn ngữ của bạn.",
     "cuisinesTitle": "Bạn thích ăn món nước nào?",
     "cuisinesHint": "Chọn các nền ẩm thực cho vòng quay. Đổi lại lúc nào cũng được.",

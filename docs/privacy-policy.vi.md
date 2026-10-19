@@ -1,8 +1,8 @@
-# MealSpin – Chính sách quyền riêng tư
+# Yumwell – Chính sách quyền riêng tư
 
 _Cập nhật: 17/10/2026_
 
-MealSpin ("ứng dụng") giúp bạn quyết định ăn gì và nấu gì. Ứng dụng không cần tài khoản và lưu ít dữ liệu nhất có thể.
+Yumwell ("ứng dụng") giúp bạn quyết định ăn gì và nấu gì. Ứng dụng không cần tài khoản và lưu ít dữ liệu nhất có thể.
 
 ## Dữ liệu chỉ nằm trên máy bạn
 
@@ -29,7 +29,7 @@ quảng cáo của thiết bị, địa chỉ IP và thông tin chung về thi�
 - Ở Liên minh châu Âu, Anh, Thuỵ Sĩ và các bang của Mỹ có yêu cầu, ứng dụng sẽ hỏi bạn đồng ý trước (Google User
   Messaging Platform). Bạn có thể đổi lựa chọn bất cứ lúc nào trong **Cài đặt → Quyền riêng tư quảng cáo**.
 - Trên iOS, ứng dụng xin quyền theo dõi (App Tracking Transparency). Nếu bạn từ chối, quảng cáo sẽ không được cá nhân hoá.
-- Thành viên MealSpin Plus không thấy quảng cáo.
+- Thành viên Yumwell Plus không thấy quảng cáo.
 
 ## Gợi ý theo thời tiết (tuỳ chọn, mặc định tắt)
 
@@ -47,11 +47,11 @@ các dịch vụ này được bật. Dữ liệu không gồm tên, email, món
 
 ## Mua hàng
 
-Thanh toán MealSpin Plus do Google Play hoặc App Store xử lý. Chúng tôi không nhận thông tin thanh toán của bạn.
+Thanh toán Yumwell Plus do Google Play hoặc App Store xử lý. Chúng tôi không nhận thông tin thanh toán của bạn.
 
 ## Trẻ em
 
-MealSpin là ứng dụng nấu ăn cho mọi người, không nhắm tới trẻ dưới 13 tuổi. Bố mẹ có thể nhập tuổi, chiều cao, cân nặng của con trong mục **Calo của tôi** để xem ước tính năng lượng cần để lớn; với người dưới 18 tuổi, app không bao giờ gợi ý giảm hay tăng cân. Giống mọi thông tin khác, dữ liệu này chỉ lưu trên điện thoại và không gửi đi đâu.
+Yumwell là ứng dụng nấu ăn cho mọi người, không nhắm tới trẻ dưới 13 tuổi. Bố mẹ có thể nhập tuổi, chiều cao, cân nặng của con trong mục **Calo của tôi** để xem ước tính năng lượng cần để lớn; với người dưới 18 tuổi, app không bao giờ gợi ý giảm hay tăng cân. Giống mọi thông tin khác, dữ liệu này chỉ lưu trên điện thoại và không gửi đi đâu.
 
 ## Quyền của bạn
 

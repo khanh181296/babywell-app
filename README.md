@@ -1,4 +1,4 @@
-# MealSpin – What to eat today (Hôm Nay Ăn Gì)
+# Yumwell – What to eat today (Hôm Nay Ăn Gì)
 
 App giúp trả lời câu hỏi "hôm nay ăn gì": vòng quay chọn món theo bữa và theo nền ẩm thực,
 tìm món từ nguyên liệu trong tủ lạnh, chế độ nấu từng bước có hẹn giờ, danh sách đi chợ.
@@ -27,7 +27,7 @@ Thêm:
 - **Nấu:** đọc to từng bước (expo-speech), huy hiệu và chuỗi ngày nấu. **Chia sẻ** ảnh thẻ món. **Món của tôi** (tự thêm, sửa, xoá).
 - **Calo ước tính** mỗi phần từ bảng dinh dưỡng xấp xỉ (`data/nutrition.ts`), luôn ghi "≈".
 - **Widget Android** "Gợi ý hôm nay" (`src/features/widget`, đăng ký trong `index.ts`).
-- **MealSpin Plus:** tắt quảng cáo, quay không giới hạn. Có giao diện và quyền lợi; nối thanh toán khi có sản phẩm trên Play Console (`src/features/premium/store.ts`).
+- **Yumwell Plus:** tắt quảng cáo, quay không giới hạn. Có giao diện và quyền lợi; nối thanh toán khi có sản phẩm trên Play Console (`src/features/premium/store.ts`).
 
 - **Ngôn ngữ:** tiếng Anh (mặc định), Việt, Tây Ban Nha, Hàn, Nhật, Trung giản thể. Giao diện và tên món đủ 6 thứ tiếng;
   mô tả và cách làm có tiếng Anh + tiếng Việt, ngôn ngữ khác tạm hiện tiếng Anh (có ghi chú). Test bắt buộc 6 file dịch đủ khoá.

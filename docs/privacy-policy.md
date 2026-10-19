@@ -1,8 +1,8 @@
-# MealSpin – Privacy Policy
+# Yumwell – Privacy Policy
 
 _Last updated: 2026-10-17_
 
-MealSpin ("the app") helps you decide what to eat and cook. We built it to work without an account,
+Yumwell ("the app") helps you decide what to eat and cook. We built it to work without an account,
 and we keep as little data as possible.
 
 ## What stays on your device
@@ -32,7 +32,7 @@ device's advertising identifier, IP address and general device information.
   in **Settings → Ad privacy choices**.
 - On iOS the app asks for tracking permission (App Tracking Transparency). If you decline, ads are not
   personalized.
-- MealSpin Plus members do not see ads.
+- Yumwell Plus members do not see ads.
 
 See how Google uses data: https://policies.google.com/technologies/partner-sites
 
@@ -53,12 +53,12 @@ Analytics) when these services are enabled. They do not include your name, email
 
 ## Purchases
 
-If you buy MealSpin Plus, the payment is handled by Google Play or the App Store. We do not receive
+If you buy Yumwell Plus, the payment is handled by Google Play or the App Store. We do not receive
 your payment details.
 
 ## Children
 
-MealSpin is a general audience cooking app and is not directed at children under 13. Parents may enter a child's age, height and weight in **My calories** to see an estimate of the energy a growing child needs; for anyone under 18 the app never suggests losing or gaining weight. Like all profile data, it stays on the phone and is never sent anywhere.
+Yumwell is a general audience cooking app and is not directed at children under 13. Parents may enter a child's age, height and weight in **My calories** to see an estimate of the energy a growing child needs; for anyone under 18 the app never suggests losing or gaining weight. Like all profile data, it stays on the phone and is never sent anywhere.
 
 ## Your choices
 

@@ -120,7 +120,7 @@
     "translationNote": "在翻译完成前，做法会以英文显示。",
     "kcal": "每份约 {{count}} 千卡",
     "share": "分享",
-    "shareMessage": "{{name}} 🍽️ 今天吃什么？用 MealSpin 找到的",
+    "shareMessage": "{{name}} 🍽️ 今天吃什么？用 Yumwell 找到的",
     "edit": "编辑",
     "delete": "删除菜品",
     "deleteConfirm": "删除这道菜？",
@@ -229,7 +229,7 @@
     "weather": "根据天气推荐",
     "weatherHint": "使用你的大致位置",
     "weatherDenied": "位置权限已关闭，请在手机设置中开启。",
-    "premium": "MealSpin Plus",
+    "premium": "Yumwell Plus",
     "body": "我的卡路里",
     "music": "背景音乐",
     "musicHint": "每个国家的小旋律",
@@ -356,7 +356,7 @@
     "empty": "还没有家庭成员"
   },
   "premium": {
-    "title": "MealSpin Plus",
+    "title": "Yumwell Plus",
     "subtitle": "支持独立小应用，安心做饭不被打扰。",
     "benefits": {
       "noAds": "无广告",
@@ -460,7 +460,7 @@
     "leftovers": "剩菜2小时内（天热时1小时内）冷藏，重新加热到热气腾腾。"
   },
   "welcome": {
-    "languageTitle": "欢迎来到 MealSpin",
+    "languageTitle": "欢迎来到 Yumwell",
     "languageHint": "不知道吃什么？我们帮你选，吃得香也吃得健康。请选择语言。",
     "cuisinesTitle": "你喜欢吃什么菜？",
     "cuisinesHint": "选择转盘里的菜系，随时可以更改。",

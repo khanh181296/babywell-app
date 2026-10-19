@@ -1,12 +1,12 @@
-# MealSpin – Terms of Use
+# Yumwell – Terms of Use
 
 _Last updated: 2026-10-19_
 
-By using MealSpin ("the app") you agree to these terms. If you do not agree, please do not use the app.
+By using Yumwell ("the app") you agree to these terms. If you do not agree, please do not use the app.
 
 ## What the app is
 
-MealSpin helps you decide what to eat and shows home-cooking recipes, a weekly menu, a fridge helper and calorie estimates. Recipes are written by us after studying many cooking sources and are provided for general home-cooking guidance.
+Yumwell helps you decide what to eat and shows home-cooking recipes, a weekly menu, a fridge helper and calorie estimates. Recipes are written by us after studying many cooking sources and are provided for general home-cooking guidance.
 
 ## Not medical or nutrition advice
 

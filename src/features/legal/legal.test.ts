@@ -5,7 +5,7 @@ describe('legal documents', () => {
     const text = legalText('terms', 'en', 'contact@example.com')
     expect(text).not.toContain('[CONTACT EMAIL]')
     const blocks = parseLegal(text)
-    expect(blocks[0]).toEqual({ kind: 'title', text: 'MealSpin – Terms of Use' })
+    expect(blocks[0]).toEqual({ kind: 'title', text: 'Yumwell – Terms of Use' })
     expect(
       blocks.some(
         (block) => block.kind === 'heading' && block.text === 'Not medical or nutrition advice',

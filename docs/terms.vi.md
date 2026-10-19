@@ -1,12 +1,12 @@
-# MealSpin – Điều khoản sử dụng
+# Yumwell – Điều khoản sử dụng
 
 _Cập nhật: 2026-10-19_
 
-Khi dùng MealSpin ("ứng dụng"), bạn đồng ý với các điều khoản này. Nếu không đồng ý, vui lòng không sử dụng ứng dụng.
+Khi dùng Yumwell ("ứng dụng"), bạn đồng ý với các điều khoản này. Nếu không đồng ý, vui lòng không sử dụng ứng dụng.
 
 ## Ứng dụng là gì
 
-MealSpin giúp bạn quyết định hôm nay ăn gì, đưa ra công thức nấu tại nhà, thực đơn tuần, gợi ý từ tủ lạnh và ước tính calo. Công thức do chúng tôi tự viết sau khi tham khảo nhiều nguồn nấu ăn, chỉ mang tính hướng dẫn nấu ăn tại nhà.
+Yumwell giúp bạn quyết định hôm nay ăn gì, đưa ra công thức nấu tại nhà, thực đơn tuần, gợi ý từ tủ lạnh và ước tính calo. Công thức do chúng tôi tự viết sau khi tham khảo nhiều nguồn nấu ăn, chỉ mang tính hướng dẫn nấu ăn tại nhà.
 
 ## Không phải lời khuyên y tế hay dinh dưỡng
 

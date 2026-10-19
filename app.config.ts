@@ -87,7 +87,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
         widgets: [
           {
             name: 'TodayIdea',
-            label: 'MealSpin',
+            label: 'Yumwell',
             description: "Today's dish idea",
             minWidth: '250dp',
             minHeight: '90dp',

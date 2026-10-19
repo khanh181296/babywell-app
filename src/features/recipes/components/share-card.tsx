@@ -50,7 +50,7 @@ export function ShareCard({ recipe }: { recipe: Recipe }) {
         }}
       >
         <Text className="font-nunito-bold text-base" style={{ color: '#FFFFFF' }}>
-          🎡 MealSpin
+          🎡 Yumwell
         </Text>
       </View>
     </View>

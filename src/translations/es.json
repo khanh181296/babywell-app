@@ -124,7 +124,7 @@
     "translationNote": "Los pasos se muestran en inglés hasta que se traduzcan a este idioma.",
     "kcal": "≈ {{count, number}} kcal por porción",
     "share": "Compartir",
-    "shareMessage": "{{name}} 🍽️ ¿Qué comemos hoy? Encontrado con MealSpin",
+    "shareMessage": "{{name}} 🍽️ ¿Qué comemos hoy? Encontrado con Yumwell",
     "edit": "Editar",
     "delete": "Eliminar plato",
     "deleteConfirm": "¿Eliminar este plato?",
@@ -236,7 +236,7 @@
     "weather": "Ideas según el tiempo",
     "weatherHint": "Usa tu ubicación aproximada",
     "weatherDenied": "La ubicación está desactivada. Actívala en los ajustes del teléfono.",
-    "premium": "MealSpin Plus",
+    "premium": "Yumwell Plus",
     "body": "Mis calorías",
     "music": "Música de fondo",
     "musicHint": "Una melodía de cada país",
@@ -363,7 +363,7 @@
     "empty": "Aún no hay miembros"
   },
   "premium": {
-    "title": "MealSpin Plus",
+    "title": "Yumwell Plus",
     "subtitle": "Apoya una pequeña app independiente y cocina sin interrupciones.",
     "benefits": {
       "noAds": "Sin anuncios",
@@ -467,7 +467,7 @@
     "leftovers": "Refrigera las sobras en menos de 2 horas (1 hora si hace calor) y recaliéntalas hasta que humeen."
   },
   "welcome": {
-    "languageTitle": "Bienvenido a MealSpin",
+    "languageTitle": "Bienvenido a Yumwell",
     "languageHint": "¿No sabes qué comer? Te ayudamos a comer rico y sano. Elige tu idioma.",
     "cuisinesTitle": "¿Qué te gusta comer?",
     "cuisinesHint": "Elige las cocinas para tu ruleta. Puedes cambiarlo cuando quieras.",

@@ -64,7 +64,7 @@ Mỗi món có thẻ "Nấu an toàn" theo nhiệt độ chín tối thiểu c�
 1. **Nhờ luật sư xem lại** chính sách bảo mật và điều khoản sử dụng trước khi phát hành. Em không phải luật sư; đây là cách duy nhất để yên tâm gần như tuyệt đối.
 2. **Email liên hệ thật:** điền vào `SUPPORT_EMAIL`. Các văn bản đang để `[CONTACT EMAIL]`; trong app, chỗ này tạm hiện "địa chỉ liên hệ trên trang của app ở cửa hàng".
 3. **Đưa chính sách bảo mật lên một đường link công khai** (Google Play bắt buộc). Có thể dùng trang miễn phí như GitHub Pages hoặc Google Sites.
-4. **Tên app:** trên App Store đã có một app tên "Hôm Nay Ăn Gì?". Nên đặt tên hiển thị là **MealSpin** (trang mô tả trên store đã dùng tên này), và tự tra nhãn hiệu MealSpin trước khi đăng: Cục Sở hữu trí tuệ Việt Nam (iplib.ipvietnam.gov.vn), WIPO (branddb.wipo.int), USPTO.
+4. **Tên app:** đã chốt **Yumwell** (trên App Store đã có một app tên "Hôm Nay Ăn Gì?", và "MealSpin" bị bỏ). Em mới tra sơ bộ trên web, chưa thấy app trùng. Anh vẫn phải tự tra nhãn hiệu Yumwell trước khi đăng: Cục Sở hữu trí tuệ Việt Nam (iplib.ipvietnam.gov.vn), WIPO (branddb.wipo.int), USPTO.
 5. **Thuế:** tiền quảng cáo nhận trực tiếp từ Google được coi là thu nhập kinh doanh của cá nhân, phải tự kê khai. Theo các nguồn tham khảo, ngưỡng là trên 100 triệu đồng/năm (5% thuế GTGT + 2% thuế TNCN), kê khai qua canhantmdt.gdt.gov.vn. Nên hỏi kế toán vì quy định có thể đã thay đổi.
 6. **Google Play với tài khoản cá nhân tạo sau 13/11/2023:** phải chạy thử kín với **ít nhất 12 người trong 14 ngày liên tục** mới được phát hành chính thức. Kiểm tra lại con số trong trang trợ giúp Play Console.
 7. **Khai báo trên Play Console:**
@@ -78,4 +78,4 @@ Mỗi món có thẻ "Nấu an toàn" theo nhiệt độ chín tối thiểu c�
 
 1. Điền email liên hệ vào `SUPPORT_EMAIL` (file `.env`) và vào chính sách bảo mật. MET Norway yêu cầu có liên hệ này.
 2. Khai báo trên Play Console như mục "Khi khai báo trên Play Console" ở trên, phần _Data safety_ khai theo mục "Dữ liệu cá nhân".
-3. Tên "MealSpin" và "Hôm Nay Ăn Gì": nên tự tra nhãn hiệu tại thị trường định bán trước khi đăng.
+3. Tên "Yumwell" và "Hôm Nay Ăn Gì": nên tự tra nhãn hiệu tại thị trường định bán trước khi đăng.

@@ -1,4 +1,4 @@
-# Hôm Nay Ăn Gì (MealSpin) — Tổng quan app
+# Hôm Nay Ăn Gì (Yumwell) — Tổng quan app
 
 > Vừa trả lời "hôm nay ăn gì", vừa giúp ăn để ngon, sống để khoẻ.
 

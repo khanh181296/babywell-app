@@ -15,7 +15,7 @@ export async function widgetTaskHandler({ widgetAction, renderWidget }: WidgetTa
     <TodayWidget
       title={i18n.t('widget.title')}
       emoji={recipe?.emoji ?? '🍽️'}
-      name={recipe ? localize(recipe.name, language) : 'MealSpin'}
+      name={recipe ? localize(recipe.name, language) : 'Yumwell'}
       hint={i18n.t('widget.tap')}
     />,
   )

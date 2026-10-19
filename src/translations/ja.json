@@ -120,7 +120,7 @@
     "translationNote": "翻訳が完了するまで、作り方は英語で表示されます。",
     "kcal": "1人分 約{{count, number}} kcal",
     "share": "シェア",
-    "shareMessage": "{{name}} 🍽️ 今日なに食べる？MealSpinで見つけたよ",
+    "shareMessage": "{{name}} 🍽️ 今日なに食べる？Yumwellで見つけたよ",
     "edit": "編集",
     "delete": "料理を削除",
     "deleteConfirm": "この料理を削除しますか？",
@@ -229,7 +229,7 @@
     "weather": "天気に合わせた提案",
     "weatherHint": "おおよその位置情報を使います",
     "weatherDenied": "位置情報がオフです。端末の設定でオンにしてください。",
-    "premium": "MealSpin Plus",
+    "premium": "Yumwell Plus",
     "body": "わたしのカロリー",
     "music": "BGM",
     "musicHint": "国ごとのちいさなメロディー",
@@ -356,7 +356,7 @@
     "empty": "まだメンバーがいません"
   },
   "premium": {
-    "title": "MealSpin Plus",
+    "title": "Yumwell Plus",
     "subtitle": "小さなインディーアプリを応援して、広告なしで料理を。",
     "benefits": {
       "noAds": "広告なし",
@@ -460,7 +460,7 @@
     "leftovers": "残り物は2時間以内（暑い日は1時間以内）に冷蔵し、湯気が立つまで温め直しましょう。"
   },
   "welcome": {
-    "languageTitle": "MealSpinへようこそ",
+    "languageTitle": "Yumwellへようこそ",
     "languageHint": "何を食べるか迷ったら、おいしく健康に選ぶお手伝いをします。言語を選んでください。",
     "cuisinesTitle": "どんな料理が好きですか？",
     "cuisinesHint": "ルーレットに入れる料理のジャンルを選びましょう。いつでも変更できます。",

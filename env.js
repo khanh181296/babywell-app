@@ -123,7 +123,7 @@ const BASE = {
 
 const VARIANTS = {
   development: { id: '.dev', name: ' (DEV)' },
-  staging: { id: '.staging', name: ' (STG)' },
+  staging: { id: '.staging', name: '' },
   production: { id: '', name: '' },
 }
 

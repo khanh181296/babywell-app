@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next'
-import { View } from 'react-native'
+import { Pressable, View } from 'react-native'
 
 import { SubScreen } from '@/components/layout/sub-screen'
 import { Card, Checkbox, Divider, Switch, Text } from '@/components/ui'
@@ -41,9 +41,20 @@ export default function DietScreen() {
           </View>
         ))}
       </Card>
-      <Card className="flex-row items-center gap-3 px-4 py-3">
-        <Text className="flex-1">🌶️ {t('diet.noSpicy')}</Text>
-        <Switch value={noSpicy} onValueChange={setNoSpicy} accessibilityLabel={t('diet.noSpicy')} />
+      <Card>
+        <Pressable
+          accessibilityRole="switch"
+          accessibilityState={{ checked: noSpicy }}
+          onPress={() => setNoSpicy(!noSpicy)}
+          className="flex-row items-center gap-3 px-4 py-3 active:opacity-70"
+        >
+          <Text className="flex-1">🌶️ {t('diet.noSpicy')}</Text>
+          <Switch
+            value={noSpicy}
+            onValueChange={setNoSpicy}
+            accessibilityLabel={t('diet.noSpicy')}
+          />
+        </Pressable>
       </Card>
       <Text variant="caption" tone="muted">
         ☪️ {t('diet.halal')}

@@ -6,6 +6,9 @@ import { renderScreen } from '@/test/render'
 
 import { TodayView } from './today-view'
 
+// The daily spin limit only applies to production builds
+jest.mock('@/lib/env', () => ({ ...jest.requireActual('@/lib/env'), isProduction: true }))
+
 jest.mock('expo-router', () => ({ router: { push: jest.fn() } }))
 
 describe('TodayView', () => {

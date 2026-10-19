@@ -39,6 +39,7 @@ import {
 } from '@/features/recipes'
 import { AdBanner, showRewardedAd } from '@/lib/ads'
 import { analytics } from '@/lib/analytics'
+import { isProduction } from '@/lib/env'
 import { playEffect, stopEffect, useScreenMusic, useSoundPrefs } from '@/lib/sound'
 import { useThemeColors } from '@/lib/theme'
 import { entering } from '@/lib/utils'
@@ -90,6 +91,8 @@ export function TodayView() {
   const weatherEnabled = useKitchenStore((state) => state.weatherEnabled)
   const customRecipes = useCustomRecipes((state) => state.recipes)
   const plus = usePremium((state) => state.plus)
+  // Test builds spin without a daily limit
+  const unlimited = plus || !isProduction
   const musicOn = useSoundPrefs((state) => state.music)
   useScreenMusic(cuisines.at(-1) ?? 'world')
   const { data: weather } = useQuery({
@@ -175,11 +178,11 @@ export function TodayView() {
     color: palette[index % palette.length]!,
   }))
 
-  const left = plus ? Infinity : spinsLeft(spins)
+  const left = unlimited ? Infinity : spinsLeft(spins)
 
   const spin = () => {
     if (spinning || !candidates.length) return
-    if (!plus && !consumeSpin()) return
+    if (!unlimited && !consumeSpin()) return
     const nextSeed = Math.floor(Math.random() * 2 ** 31)
     const next = sampleForWheel(candidates, recent, 8, seededRandom(nextSeed), prefer, liked)
     const index = Math.floor(Math.random() * next.length)
@@ -370,7 +373,7 @@ export function TodayView() {
             />
           )}
           <Text variant="caption" tone="muted">
-            {plus
+            {unlimited
               ? t('premium.unlimited')
               : left > 0
                 ? t('today.spinsLeft', { count: left })

@@ -203,6 +203,8 @@
     "addDish": "Add my dish"
   },
   "shopping": {
+    "search": "Search or add an ingredient",
+    "addHint": "Tap to add to your list",
     "title": "Shopping list",
     "empty": "Your list is empty. Add missing ingredients from a recipe.",
     "clearChecked": "Remove checked items",

@@ -203,6 +203,8 @@
     "addDish": "Añadir mi plato"
   },
   "shopping": {
+    "search": "Busca o añade un ingrediente",
+    "addHint": "Toca para añadir a tu lista",
     "title": "Lista de la compra",
     "empty": "Tu lista está vacía. Añade los ingredientes que faltan desde una receta.",
     "clearChecked": "Quitar los marcados",

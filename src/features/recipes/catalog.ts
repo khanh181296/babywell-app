@@ -30,6 +30,7 @@ export const builtInRecipes = () => RECIPES
 export const getRecipe = (id: string) =>
   byId.get(id) ?? useCustomRecipes.getState().recipes.find((recipe) => recipe.id === id)
 export const getIngredient = (id: string): Ingredient | undefined => INGREDIENTS[id]
+export const allIngredients = (): Ingredient[] => Object.values(INGREDIENTS)
 
 /** Ingredients that are not pantry staples or seasonings */
 export const mainIngredients = (recipe: Recipe) => [

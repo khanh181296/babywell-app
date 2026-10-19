@@ -203,6 +203,8 @@
     "addDish": "Thêm món của tôi"
   },
   "shopping": {
+    "search": "Tìm hoặc thêm nguyên liệu",
+    "addHint": "Chạm để thêm vào danh sách",
     "title": "Danh sách đi chợ",
     "empty": "Danh sách đang trống. Thêm nguyên liệu còn thiếu từ một món ăn.",
     "clearChecked": "Xoá các món đã mua",

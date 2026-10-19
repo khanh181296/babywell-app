@@ -196,6 +196,8 @@
     "addDish": "添加我的菜"
   },
   "shopping": {
+    "search": "搜索或添加食材",
+    "addHint": "点击加入清单",
     "title": "购物清单",
     "empty": "清单是空的。可以从菜谱里加入缺少的食材。",
     "clearChecked": "删除已勾选",

@@ -1,13 +1,21 @@
 import { router } from 'expo-router'
-import { ArrowLeft } from 'lucide-react-native'
+import { ArrowLeft, Plus, Search } from 'lucide-react-native'
+import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Pressable, ScrollView, View } from 'react-native'
+import { Pressable, ScrollView, TextInput, View } from 'react-native'
 import { SafeAreaView } from 'react-native-safe-area-context'
 
 import { dialog } from '@/components/feedback'
 import { Button, Checkbox, Icon, Text } from '@/components/ui'
 import { useKitchenStore } from '@/features/kitchen'
-import { getIngredient, useRecipeText } from '@/features/recipes'
+import { allIngredients, getIngredient, useRecipeText } from '@/features/recipes'
+import { useThemeColors } from '@/lib/theme'
+
+/** Lowercase without accents, so "ca chua" finds "Cà chua" */
+const fold = (value: string) =>
+  value.normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/gi, 'd').toLowerCase()
+
+const MAX_SUGGESTIONS = 8
 
 const GROUP_ORDER = ['protein', 'vegetable', 'staple', 'dairy', 'seasoning'] as const
 
@@ -15,14 +23,39 @@ export default function ShoppingScreen() {
   const { t } = useTranslation()
   const { ingredientName, amount } = useRecipeText()
   const shopping = useKitchenStore((state) => state.shopping)
-  const { toggleShopping, clearCheckedShopping, clearShopping } = useKitchenStore.getState()
+  const { toggleShopping, clearCheckedShopping, clearShopping, addToShopping } =
+    useKitchenStore.getState()
+  const { colors } = useThemeColors()
+  const [query, setQuery] = useState('')
+  const search = fold(query.trim())
+  const matches = (id: string) => {
+    const ingredient = getIngredient(id)
+    const names = [ingredientName(id), ...Object.values(ingredient?.name ?? {})]
+    return names.some((name) => name && fold(name).includes(search))
+  }
 
-  const sorted = [...shopping].sort(
-    (a, b) =>
-      Number(a.checked) - Number(b.checked) ||
-      GROUP_ORDER.indexOf(getIngredient(a.ingredientId)?.group ?? 'seasoning') -
-        GROUP_ORDER.indexOf(getIngredient(b.ingredientId)?.group ?? 'seasoning'),
-  )
+  const suggestions = useMemo(() => {
+    if (!search) return []
+    const listed = new Set(shopping.map((item) => item.ingredientId))
+    return allIngredients()
+      .filter((item) => !listed.has(item.id) && matches(item.id))
+      .slice(0, MAX_SUGGESTIONS)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [search, shopping, ingredientName])
+
+  const add = (ingredientId: string) => {
+    addToShopping([{ ingredientId, unit: 'toTaste', amount: null }])
+    setQuery('')
+  }
+
+  const sorted = shopping
+    .filter((item) => !search || matches(item.ingredientId))
+    .sort(
+      (a, b) =>
+        Number(a.checked) - Number(b.checked) ||
+        GROUP_ORDER.indexOf(getIngredient(a.ingredientId)?.group ?? 'seasoning') -
+          GROUP_ORDER.indexOf(getIngredient(b.ingredientId)?.group ?? 'seasoning'),
+    )
   const hasChecked = shopping.some((item) => item.checked)
 
   const clearAll = async () => {
@@ -53,7 +86,43 @@ export default function ShoppingScreen() {
         </Text>
       </View>
 
-      <ScrollView contentContainerClassName="gap-4 px-5 pb-10 pt-4">
+      <ScrollView
+        keyboardShouldPersistTaps="handled"
+        contentContainerClassName="gap-4 px-5 pb-10 pt-4"
+      >
+        <View className="h-12 flex-row items-center gap-2 rounded-full border border-input bg-card px-4">
+          <Icon as={Search} size={18} color="muted-foreground" />
+          <TextInput
+            value={query}
+            onChangeText={setQuery}
+            placeholder={t('shopping.search')}
+            placeholderTextColor={colors['muted-foreground']}
+            returnKeyType="done"
+            className="flex-1 font-nunito text-base text-foreground"
+            accessibilityLabel={t('shopping.search')}
+            testID="shopping-search"
+          />
+        </View>
+        {suggestions.length > 0 && (
+          <View className="gap-2">
+            <Text variant="caption" tone="muted">
+              {t('shopping.addHint')}
+            </Text>
+            <View className="flex-row flex-wrap gap-2">
+              {suggestions.map((item) => (
+                <Pressable
+                  key={item.id}
+                  accessibilityRole="button"
+                  onPress={() => add(item.id)}
+                  className="flex-row items-center gap-1 rounded-full bg-secondary px-3 py-2 active:opacity-70"
+                >
+                  <Icon as={Plus} size={14} color="foreground" />
+                  <Text variant="label">{ingredientName(item.id)}</Text>
+                </Pressable>
+              ))}
+            </View>
+          </View>
+        )}
         {sorted.length ? (
           <View className="rounded-xl border border-border bg-card">
             {sorted.map((item, index) => (
@@ -74,7 +143,7 @@ export default function ShoppingScreen() {
               </Pressable>
             ))}
           </View>
-        ) : (
+        ) : search ? null : (
           <View className="items-center gap-2 rounded-xl bg-muted p-8">
             <Text className="text-5xl">🧺</Text>
             <Text tone="muted" className="text-center">

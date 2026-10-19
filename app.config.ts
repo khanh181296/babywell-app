@@ -6,6 +6,8 @@ const firebasePlugins: NonNullable<ExpoConfig['plugins']> = clientEnv.FIREBASE_E
   ? [
       '@react-native-firebase/app',
       ['@react-native-firebase/analytics', { ios: { withoutAdIdSupport: true } }],
+      '@react-native-firebase/messaging',
+      '@react-native-firebase/crashlytics',
     ]
   : []
 

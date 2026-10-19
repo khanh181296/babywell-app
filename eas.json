@@ -29,7 +29,8 @@
         "APP_ENV": "staging",
         "EXPO_NO_DOTENV": "1",
         "SENTRY_DISABLE_AUTO_UPLOAD": "true",
-        "SUPPORT_EMAIL": "duckhanh181296@gmail.com"
+        "SUPPORT_EMAIL": "duckhanh181296@gmail.com",
+        "GOOGLE_SERVICES_JSON": "./google-services.json"
       },
       "android": {
         "buildType": "apk"
@@ -47,7 +48,8 @@
         "ADMOB_INTERSTITIAL_ANDROID": "ca-app-pub-2167756885523726/8124896359",
         "ADMOB_REWARDED_ANDROID": "ca-app-pub-2167756885523726/1892414517",
         "ADMOB_BANNER_ANDROID": "ca-app-pub-2167756885523726/1176344628",
-        "SUPPORT_EMAIL": "duckhanh181296@gmail.com"
+        "SUPPORT_EMAIL": "duckhanh181296@gmail.com",
+        "GOOGLE_SERVICES_JSON": "./google-services.json"
       }
     },
     "e2e": {

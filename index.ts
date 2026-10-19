@@ -9,4 +9,11 @@ if (Platform.OS === 'android') {
   const { registerWidgetTaskHandler } = require('react-native-android-widget')
   const { widgetTaskHandler } = require('@/features/widget/task-handler')
   registerWidgetTaskHandler(widgetTaskHandler)
+  // Firebase delivers background pushes itself; it only needs a handler registered.
+  try {
+    const messaging = require('@react-native-firebase/messaging')
+    messaging.setBackgroundMessageHandler(messaging.getMessaging(), async () => {})
+  } catch {
+    // Builds without Firebase have no native app to register with
+  }
 }

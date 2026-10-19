@@ -42,6 +42,16 @@ If you turn on **Weather-based ideas**, the app asks for your **approximate** lo
 are rounded to about 10 km on your device and sent to MET Norway (https://api.met.no, the Norwegian Meteorological Institute) only to get
 the current temperature. We do not store your location.
 
+## App analytics, crash reports and push notifications (Google Firebase)
+
+To understand which features are used and to fix problems, the app uses Google Firebase:
+
+- **Firebase Analytics** records app usage events (for example screens opened, a wheel spin, a recipe viewed) with an app instance ID, device model, OS version, language and approximate country. It does not record your name, email, body measurements or recipes.
+- **Firebase Crashlytics** sends a report when the app crashes or hits an error: device model, OS version, app version and the technical error.
+- **Firebase Cloud Messaging** gives your phone a push token so we can send occasional news (for example new recipes). You can turn notifications off in your phone settings at any time.
+
+Google processes this data on our behalf under its terms: https://firebase.google.com/support/privacy
+
 ## Dish photos
 
 Dish photos are not stored inside the app. When you view a dish, the app downloads its photo from our website

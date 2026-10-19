@@ -36,6 +36,16 @@ quảng cáo của thiết bị, địa chỉ IP và thông tin chung về thi�
 Nếu bật **Gợi ý theo thời tiết**, ứng dụng xin vị trí **gần đúng**. Toạ độ được làm tròn khoảng 10 km ngay trên máy
 và chỉ gửi tới MET Norway (https://api.met.no, Viện Khí tượng Na Uy) để lấy nhiệt độ hiện tại. Chúng tôi không lưu vị trí của bạn.
 
+## Thống kê, báo lỗi và thông báo đẩy (Google Firebase)
+
+Để biết tính năng nào được dùng và sửa lỗi, ứng dụng dùng Google Firebase:
+
+- **Firebase Analytics** ghi lại sự kiện sử dụng (ví dụ màn hình được mở, một lần quay, một món được xem) kèm mã cài đặt ứng dụng, dòng máy, phiên bản hệ điều hành, ngôn ngữ và quốc gia gần đúng. Không ghi tên, email, số đo cơ thể hay món ăn của bạn.
+- **Firebase Crashlytics** gửi báo cáo khi ứng dụng bị lỗi hoặc văng: dòng máy, phiên bản hệ điều hành, phiên bản ứng dụng và thông tin lỗi kỹ thuật.
+- **Firebase Cloud Messaging** cấp cho máy một mã nhận thông báo để chúng tôi thỉnh thoảng gửi tin (ví dụ món mới). Bạn có thể tắt thông báo trong cài đặt điện thoại bất cứ lúc nào.
+
+Google xử lý dữ liệu này thay mặt chúng tôi theo điều khoản: https://firebase.google.com/support/privacy
+
 ## Ảnh món ăn
 
 Ảnh món không nằm sẵn trong ứng dụng. Khi bạn xem một món, ứng dụng tải ảnh từ trang web của chúng tôi

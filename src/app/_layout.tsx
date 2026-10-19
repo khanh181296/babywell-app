@@ -21,7 +21,7 @@ import { upcomingReminders } from '@/features/reminders'
 import { initAds, setAdsEnabled } from '@/lib/ads'
 import { analytics } from '@/lib/analytics'
 import { setupQueryManagers } from '@/lib/api'
-import { initFirebase } from '@/lib/firebase'
+import { initFirebase, startPushNotifications } from '@/lib/firebase'
 import { initMonitoring, navigationIntegration, wrapRoot } from '@/lib/monitoring'
 import { useOtaUpdates } from '@/lib/ota'
 import { onReminderOpened, scheduleMealReminders } from '@/lib/reminders'
@@ -80,6 +80,10 @@ function RootLayout() {
 
   // A tapped reminder opens the suggested recipe
   useEffect(() => onReminderOpened((url) => router.push(url as Href)), [])
+  useEffect(
+    () => startPushNotifications(i18n.language, (url) => router.push(url as Href)),
+    [i18n.language],
+  )
 
   if (!fontsLoaded && !fontError) return null
 

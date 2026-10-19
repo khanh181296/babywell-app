@@ -73,10 +73,8 @@ const clientEnv = parse(clientSchema, {
   API_TIMEOUT_MS: process.env.API_TIMEOUT_MS,
   USE_MOCK_API: process.env.USE_MOCK_API,
   SENTRY_DSN: process.env.SENTRY_DSN,
-  // Firebase is on when both platform files are configured.
-  FIREBASE_ENABLED: Boolean(
-    process.env.GOOGLE_SERVICES_JSON && process.env.GOOGLE_SERVICE_INFO_PLIST,
-  ),
+  // Firebase is on once the Android file is configured (Android ships first; iOS adds its plist later).
+  FIREBASE_ENABLED: Boolean(process.env.GOOGLE_SERVICES_JSON),
   ADMOB_BANNER_ANDROID: process.env.ADMOB_BANNER_ANDROID,
   ADMOB_BANNER_IOS: process.env.ADMOB_BANNER_IOS,
   ADMOB_REWARDED_ANDROID: process.env.ADMOB_REWARDED_ANDROID,

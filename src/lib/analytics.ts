@@ -5,15 +5,8 @@
 import { isDev } from '@/lib/env'
 
 export type AnalyticsEvent =
-  | { name: 'wheel_spin'; meal: string }
-  | { name: 'rewarded_spins' }
-  | { name: 'recipe_view'; recipe: string }
-  | { name: 'cook_finished'; recipe: string }
-  | { name: 'fridge_search'; count: number }
-  | { name: 'plan_generated'; target: boolean }
   | { name: 'body_profile_saved'; child: boolean }
-  | { name: 'recipe_shared'; recipe: string }
-  | { name: 'out_of_spins' }
+  | { name: 'rewarded_spins' }
 
 type Properties = Record<string, string | number | boolean | undefined>
 

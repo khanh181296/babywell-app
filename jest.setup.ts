@@ -104,3 +104,5 @@ jest.mock('@/lib/sound', () => ({
 }))
 
 jest.mock('@/lib/review', () => ({ maybeAskForReview: jest.fn(async () => {}) }))
+
+jest.mock('@/lib/reset', () => ({ deleteAllData: jest.fn(async () => {}) }))

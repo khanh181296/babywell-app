@@ -229,7 +229,12 @@
     "effects": "효과음",
     "weatherSource": "날씨 데이터: {{source}}",
     "licenses": "오픈소스 라이선스",
-    "licensesHint": "이 앱은 아래 라이브러리와 자료로 만들어졌어요. 제작자분들께 감사드려요."
+    "licensesHint": "이 앱은 아래 라이브러리와 자료로 만들어졌어요. 제작자분들께 감사드려요.",
+    "privacyPolicy": "개인정보 처리방침",
+    "terms": "이용약관",
+    "deleteData": "내 데이터 모두 삭제",
+    "deleteDataConfirm": "모든 데이터를 삭제할까요?",
+    "deleteDataMessage": "이 휴대폰에 저장된 즐겨찾기, 기록, 식단, 목록, 칼로리 정보, 설정이 삭제되며 되돌릴 수 없어요."
   },
   "reminders": {
     "lunchTitle": "점심 뭐 먹지? 🍜",
@@ -455,5 +460,8 @@
     "remindersHint": "점심과 저녁 전에 메뉴를 추천해요",
     "next": "다음",
     "start": "돌려 볼까요!"
+  },
+  "legal": {
+    "contactInApp": "스토어 페이지의 연락처"
   }
 }

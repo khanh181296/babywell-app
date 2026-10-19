@@ -236,7 +236,12 @@
     "effects": "Sound effects",
     "weatherSource": "Weather data: {{source}}",
     "licenses": "Open-source licenses",
-    "licensesHint": "MealSpin is built with these libraries and resources. Thank you to their authors."
+    "licensesHint": "MealSpin is built with these libraries and resources. Thank you to their authors.",
+    "privacyPolicy": "Privacy policy",
+    "terms": "Terms of use",
+    "deleteData": "Delete all my data",
+    "deleteDataConfirm": "Delete all your data?",
+    "deleteDataMessage": "This erases your favorites, history, menu, lists, calorie profile and settings from this phone. It cannot be undone."
   },
   "reminders": {
     "lunchTitle": "What's for lunch? 🍜",
@@ -462,5 +467,8 @@
     "remindersHint": "A dish idea before lunch and dinner",
     "next": "Next",
     "start": "Let’s spin!"
+  },
+  "legal": {
+    "contactInApp": "the contact address on the store page"
   }
 }

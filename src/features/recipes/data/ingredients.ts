@@ -28,7 +28,7 @@ const ROWS: Row[] = [
   ['chicken_mince', 'protein', false, 'Ground chicken', 'Thịt gà xay', 'Pollo picado', '다진 닭고기', '鶏ひき肉', '鸡肉末'],
   ['chicken_wings', 'protein', false, 'Chicken wings', 'Cánh gà', 'Alitas de pollo', '닭 날개', '手羽先', '鸡翅'],
   ['sausage', 'protein', false, 'Hot dogs or sausages', 'Xúc xích', 'Salchichas', '소시지', 'ソーセージ', '香肠'],
-  ['luncheon_meat', 'protein', false, 'Luncheon meat (Spam)', 'Thịt hộp (Spam)', 'Carne enlatada (Spam)', '스팸', 'ランチョンミート', '午餐肉'],
+  ['luncheon_meat', 'protein', false, 'Luncheon meat', 'Thịt hộp', 'Carne enlatada', '런천미트', 'ランチョンミート', '午餐肉'],
   ['dried_shrimp', 'protein', false, 'Dried shrimp', 'Tôm khô', 'Camarones secos', '건새우', '干しえび', '虾米'],
   ['bacon', 'protein', false, 'Bacon', 'Thịt xông khói', 'Tocino', '베이컨', 'ベーコン', '培根'],
   ['shrimp', 'protein', false, 'Shrimp', 'Tôm', 'Camarones', '새우', 'エビ', '虾'],

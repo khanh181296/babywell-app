@@ -53,6 +53,11 @@ Thanh toán MealSpin Plus do Google Play hoặc App Store xử lý. Chúng tôi 
 
 MealSpin là ứng dụng nấu ăn cho mọi người, không nhắm tới trẻ dưới 13 tuổi. Bố mẹ có thể nhập tuổi, chiều cao, cân nặng của con trong mục **Calo của tôi** để xem ước tính năng lượng cần để lớn; với người dưới 18 tuổi, app không bao giờ gợi ý giảm hay tăng cân. Giống mọi thông tin khác, dữ liệu này chỉ lưu trên điện thoại và không gửi đi đâu.
 
+## Quyền của bạn
+
+- Xoá toàn bộ dữ liệu app lưu bất cứ lúc nào trong **Cài đặt → Xoá toàn bộ dữ liệu của tôi**, hoặc gỡ ứng dụng.
+- Theo Luật Bảo vệ dữ liệu cá nhân của Việt Nam và các luật tương tự (như GDPR), bạn có quyền biết, xem, sửa và yêu cầu xoá dữ liệu của mình. Vì dữ liệu nằm trên điện thoại của bạn, bạn có thể tự làm ngay trong app; bạn cũng có thể liên hệ với chúng tôi.
+
 ## Liên hệ
 
-Câu hỏi về quyền riêng tư: **[EMAIL LIÊN HỆ]**
+Câu hỏi về quyền riêng tư: **[CONTACT EMAIL]**

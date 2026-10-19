@@ -229,7 +229,12 @@
     "effects": "音效",
     "weatherSource": "天气数据：{{source}}",
     "licenses": "开源许可",
-    "licensesHint": "本应用使用了以下库和资源，感谢作者。"
+    "licensesHint": "本应用使用了以下库和资源，感谢作者。",
+    "privacyPolicy": "隐私政策",
+    "terms": "使用条款",
+    "deleteData": "删除我的所有数据",
+    "deleteDataConfirm": "删除所有数据？",
+    "deleteDataMessage": "这会从本机删除你的收藏、记录、菜单、清单、热量资料和设置，且无法恢复。"
   },
   "reminders": {
     "lunchTitle": "午饭吃什么？🍜",
@@ -455,5 +460,8 @@
     "remindersHint": "午餐和晚餐前推荐一道菜",
     "next": "下一步",
     "start": "开始转吧！"
+  },
+  "legal": {
+    "contactInApp": "应用商店页面上的联系方式"
   }
 }

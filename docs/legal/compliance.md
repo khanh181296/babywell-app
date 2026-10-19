@@ -51,6 +51,29 @@ Mỗi món có thẻ "Nấu an toàn" theo nhiệt độ chín tối thiểu c�
 - Khai báo Data safety: vị trí gần đúng được gửi tới MET Norway để lấy thời tiết (chỉ khi người dùng bật). Dữ liệu quảng cáo do AdMob thu thập (mã quảng cáo, IP). Thông tin cơ thể **không** thu thập, vì chỉ nằm trên máy.
 - Trẻ em: app không nhắm tới trẻ dưới 13 tuổi. Bố mẹ có thể nhập thông tin của con để xem năng lượng cần để lớn; dữ liệu chỉ lưu trên máy.
 
+## Văn bản pháp lý trong app
+
+- **Điều khoản sử dụng** (`docs/terms.md`, `docs/terms.vi.md`): không phải lời khuyên y tế, người dùng tự chịu trách nhiệm về dị ứng và an toàn thực phẩm, không bảo đảm, giới hạn trách nhiệm, áp dụng luật Việt Nam.
+- **Chính sách bảo mật** và **Điều khoản sử dụng** đọc được ngay trong app (Cài đặt). Sau khi sửa file `docs/*.md` thì chạy `node tools/legal.mjs`.
+- **Xoá toàn bộ dữ liệu của tôi** (Cài đặt): xoá sạch dữ liệu trên máy và huỷ thông báo, đáp ứng quyền yêu cầu xoá dữ liệu theo Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 (hiệu lực 01/01/2026) và GDPR.
+- **Giấy phép mã nguồn mở:** kèm **nguyên văn** giấy phép của 67 thành phần (MIT, Apache, ISC, OFL của font Nunito, CC BY 4.0 của MET Norway), đúng yêu cầu của các giấy phép. Đổi thư viện xong thì chạy `node tools/licenses.mjs`.
+- Bỏ tên nhãn hiệu "Spam" khỏi nội dung, dùng tên chung "thịt hộp".
+
+## Việc anh BẮT BUỘC tự làm (em không làm thay được)
+
+1. **Nhờ luật sư xem lại** chính sách bảo mật và điều khoản sử dụng trước khi phát hành. Em không phải luật sư; đây là cách duy nhất để yên tâm gần như tuyệt đối.
+2. **Email liên hệ thật:** điền vào `SUPPORT_EMAIL`. Các văn bản đang để `[CONTACT EMAIL]`; trong app, chỗ này tạm hiện "địa chỉ liên hệ trên trang của app ở cửa hàng".
+3. **Đưa chính sách bảo mật lên một đường link công khai** (Google Play bắt buộc). Có thể dùng trang miễn phí như GitHub Pages hoặc Google Sites.
+4. **Tên app:** trên App Store đã có một app tên "Hôm Nay Ăn Gì?". Nên đặt tên hiển thị là **MealSpin** (trang mô tả trên store đã dùng tên này), và tự tra nhãn hiệu MealSpin trước khi đăng: Cục Sở hữu trí tuệ Việt Nam (iplib.ipvietnam.gov.vn), WIPO (branddb.wipo.int), USPTO.
+5. **Thuế:** tiền quảng cáo nhận trực tiếp từ Google được coi là thu nhập kinh doanh của cá nhân, phải tự kê khai. Theo các nguồn tham khảo, ngưỡng là trên 100 triệu đồng/năm (5% thuế GTGT + 2% thuế TNCN), kê khai qua canhantmdt.gdt.gov.vn. Nên hỏi kế toán vì quy định có thể đã thay đổi.
+6. **Google Play với tài khoản cá nhân tạo sau 13/11/2023:** phải chạy thử kín với **ít nhất 12 người trong 14 ngày liên tục** mới được phát hành chính thức. Kiểm tra lại con số trong trang trợ giúp Play Console.
+7. **Khai báo trên Play Console:**
+   - Phần Health apps: chọn "Nutrition and weight management".
+   - Target audience: **13 tuổi trở lên**.
+   - Data safety: khai theo mục "Dữ liệu cá nhân" ở trên.
+   - Ads: chọn **Yes**.
+8. **app-ads.txt:** AdMob cần một trang web của nhà phát triển để chứa file này (có thể dùng chung trang chứa chính sách bảo mật).
+
 ## Việc anh cần làm
 
 1. Điền email liên hệ vào `SUPPORT_EMAIL` (file `.env`) và vào chính sách bảo mật. MET Norway yêu cầu có liên hệ này.

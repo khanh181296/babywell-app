@@ -236,7 +236,12 @@
     "effects": "Efectos de sonido",
     "weatherSource": "Datos del tiempo: {{source}}",
     "licenses": "Licencias de código abierto",
-    "licensesHint": "La app usa estas bibliotecas y recursos. Gracias a sus autores."
+    "licensesHint": "La app usa estas bibliotecas y recursos. Gracias a sus autores.",
+    "privacyPolicy": "Política de privacidad",
+    "terms": "Condiciones de uso",
+    "deleteData": "Borrar todos mis datos",
+    "deleteDataConfirm": "¿Borrar todos tus datos?",
+    "deleteDataMessage": "Se borrarán de este teléfono tus favoritos, historial, menú, listas, perfil de calorías y ajustes. No se puede deshacer."
   },
   "reminders": {
     "lunchTitle": "¿Qué comemos hoy? 🍜",
@@ -462,5 +467,8 @@
     "remindersHint": "Una idea de plato antes del almuerzo y la cena",
     "next": "Siguiente",
     "start": "¡A girar!"
+  },
+  "legal": {
+    "contactInApp": "la dirección de contacto de la ficha de la tienda"
   }
 }

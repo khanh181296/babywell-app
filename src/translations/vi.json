@@ -236,7 +236,12 @@
     "effects": "Hiệu ứng âm thanh",
     "weatherSource": "Dữ liệu thời tiết: {{source}}",
     "licenses": "Giấy phép mã nguồn mở",
-    "licensesHint": "App được xây dựng nhờ các thư viện và tài nguyên dưới đây. Cảm ơn các tác giả."
+    "licensesHint": "App được xây dựng nhờ các thư viện và tài nguyên dưới đây. Cảm ơn các tác giả.",
+    "privacyPolicy": "Chính sách bảo mật",
+    "terms": "Điều khoản sử dụng",
+    "deleteData": "Xoá toàn bộ dữ liệu của tôi",
+    "deleteDataConfirm": "Xoá toàn bộ dữ liệu?",
+    "deleteDataMessage": "Món yêu thích, lịch sử, thực đơn, danh sách, thông tin calo và cài đặt trên máy này sẽ bị xoá và không khôi phục được."
   },
   "reminders": {
     "lunchTitle": "Trưa nay ăn gì? 🍜",
@@ -462,5 +467,8 @@
     "remindersHint": "Gợi ý một món trước bữa trưa và bữa tối",
     "next": "Tiếp tục",
     "start": "Quay thôi!"
+  },
+  "legal": {
+    "contactInApp": "địa chỉ liên hệ trên trang của app ở cửa hàng ứng dụng"
   }
 }

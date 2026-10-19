@@ -64,7 +64,8 @@ MealSpin is a general audience cooking app and is not directed at children under
 
 - Change ad consent in Settings, or reset your advertising ID in your phone settings.
 - Turn off weather and reminders in Settings at any time.
-- Delete all data by uninstalling the app.
+- Delete everything the app stores at any time in **Settings → Delete all my data**, or by uninstalling the app.
+- Under data protection laws such as the GDPR and Vietnam’s Personal Data Protection Law, you can ask what we hold about you and ask us to delete it. Because your data stays on your phone, you can do both yourself in the app; you can also contact us.
 
 ## Contact
 

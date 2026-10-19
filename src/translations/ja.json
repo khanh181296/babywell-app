@@ -229,7 +229,12 @@
     "effects": "効果音",
     "weatherSource": "天気データ：{{source}}",
     "licenses": "オープンソースライセンス",
-    "licensesHint": "このアプリは以下のライブラリと素材で作られています。作者の皆さまに感謝します。"
+    "licensesHint": "このアプリは以下のライブラリと素材で作られています。作者の皆さまに感謝します。",
+    "privacyPolicy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "deleteData": "すべてのデータを削除",
+    "deleteDataConfirm": "すべてのデータを削除しますか？",
+    "deleteDataMessage": "この端末に保存されたお気に入り、履歴、献立、リスト、カロリー情報、設定が削除されます。元に戻せません。"
   },
   "reminders": {
     "lunchTitle": "お昼、何にする？🍜",
@@ -455,5 +460,8 @@
     "remindersHint": "昼ごはんと夜ごはんの前にメニューを提案",
     "next": "次へ",
     "start": "回してみよう！"
+  },
+  "legal": {
+    "contactInApp": "ストアページの連絡先"
   }
 }

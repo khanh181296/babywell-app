@@ -15,16 +15,15 @@ import { useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 
 import { ErrorFallback } from '@/components/error-fallback'
-import { useKitchenStore } from '@/features/kitchen'
+import { appReminders, useAppStore } from '@/features/app'
 import { usePremium } from '@/features/premium'
-import { upcomingReminders } from '@/features/reminders'
 import { initAds, setAdsEnabled } from '@/lib/ads'
 import { analytics } from '@/lib/analytics'
 import { setupQueryManagers } from '@/lib/api'
 import { initFirebase, startPushNotifications } from '@/lib/firebase'
 import { initMonitoring, navigationIntegration, wrapRoot } from '@/lib/monitoring'
 import { useOtaUpdates } from '@/lib/ota'
-import { onReminderOpened, scheduleMealReminders } from '@/lib/reminders'
+import { onReminderOpened, scheduleReminders } from '@/lib/reminders'
 import { initSound } from '@/lib/sound'
 import { loadColorSchemePreference } from '@/lib/theme'
 import { AppProviders } from '@/providers/app-providers'
@@ -43,7 +42,7 @@ function RootLayout() {
   const navigationRef = useNavigationContainerRef()
   const pathname = usePathname()
   const { i18n } = useTranslation()
-  const remindersEnabled = useKitchenStore((state) => state.remindersEnabled)
+  const remindersEnabled = useAppStore((state) => state.remindersEnabled)
   const plus = usePremium((state) => state.plus)
   const [fontsLoaded, fontError] = useFonts({
     Nunito_500Medium,
@@ -73,12 +72,12 @@ function RootLayout() {
     setAdsEnabled(!plus)
   }, [plus])
 
-  // Roll the dish suggestions forward on every start; text follows the app language
+  // Roll the reminders forward on every start; text follows the app language
   useEffect(() => {
-    if (remindersEnabled) void scheduleMealReminders(upcomingReminders())
+    if (remindersEnabled) void scheduleReminders(appReminders())
   }, [remindersEnabled, i18n.language])
 
-  // A tapped reminder opens the suggested recipe
+  // A tapped reminder or push opens the screen it points to
   useEffect(() => onReminderOpened((url) => router.push(url as Href)), [])
   useEffect(
     () => startPushNotifications(i18n.language, (url) => router.push(url as Href)),
@@ -91,17 +90,6 @@ function RootLayout() {
     <AppProviders>
       <Stack screenOptions={{ headerShown: false }}>
         <Stack.Screen name="(app)" />
-        <Stack.Screen name="recipe/[id]/index" />
-        <Stack.Screen
-          name="recipe/[id]/cook"
-          options={{ presentation: 'fullScreenModal', gestureEnabled: false }}
-        />
-        <Stack.Screen name="fridge" />
-        <Stack.Screen name="shopping" />
-        <Stack.Screen name="occasion/[id]" />
-        <Stack.Screen name="recipe/new" />
-        <Stack.Screen name="diet" />
-        <Stack.Screen name="household" />
         <Stack.Screen name="body" />
         <Stack.Screen name="licenses" />
         <Stack.Screen name="feedback" />

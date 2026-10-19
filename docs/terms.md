@@ -1,49 +1,37 @@
-# Yumwell – Terms of Use
+# {{APP}} – Terms of Use
 
-_Last updated: 2026-10-19_
+_Last updated: {{DATE}}_
 
-By using Yumwell ("the app") you agree to these terms. If you do not agree, please do not use the app.
+By using {{APP}} you agree to these terms.
 
-## What the app is
+## Using the app
 
-Yumwell helps you decide what to eat and shows home-cooking recipes, a weekly menu, a fridge helper and calorie estimates. Recipes are written by us after studying many cooking sources and are provided for general home-cooking guidance.
+{{APP}} is provided for personal, non-commercial use. Do not misuse it, try to break it, or copy its content to build a competing product.
 
-## Not medical or nutrition advice
+## Health and safety
 
-Calorie guides, nutrition numbers, BMI and meal suggestions are **estimates for information only**. They are not medical, dietary or health advice, and the app is not a medical device. Talk to a doctor or dietitian before changing your diet, especially if you are pregnant, have a health condition or an eating disorder, or are under 18. Parents are responsible for any information they enter for a child.
+Any health, nutrition or activity information in the app is general guidance, not medical advice. Talk to a doctor or other qualified professional before making changes to your diet, exercise or health routine, especially if you are pregnant, have a medical condition or are caring for a child.
 
-## Cooking, allergies and food safety
+## Content
 
-You are responsible for how you cook and what you eat. Always check ingredient and product labels if you have allergies or intolerances; hiding dishes by ingredient is a convenience and may miss ingredients in sauces or packaged products. Follow the safe cooking temperatures and hygiene tips in the app, use a thermometer where possible, and take extra care when cooking for young children, older adults, pregnant women or anyone unwell. Take care with knives, hot oil and heat.
+The app's text, designs, icons and sounds belong to Wellbits Studio or are used under their licenses (see Settings → Open-source licenses).
 
-## Your content
+## Ads and purchases
 
-Dishes you add yourself, your lists and settings stay on your phone. You are responsible for what you add and for anything you choose to share.
-
-## Ads and other services
-
-The free version shows ads from Google AdMob, and optional weather ideas use data from MET Norway. These services have their own terms and privacy policies. We are not responsible for the content of ads or for third-party websites.
-
-## Our content
-
-The app’s text, recipes as written, design, sounds and code belong to us or our licensors. You may use them for your own personal, non-commercial cooking. Please do not copy, resell or republish them. Open-source components are listed in Settings → Open-source licenses under their own licenses.
+The free version shows ads. {{APP}} Plus removes ads; purchases are handled and refunded under the rules of Google Play or the App Store.
 
 ## No warranty
 
-The app is provided “as is”. We work hard to keep recipes, translations and numbers accurate, but we cannot promise they are error-free, complete or always available.
+The app is provided "as is". We work to keep it accurate and available but cannot promise it will always be error-free.
 
 ## Limitation of liability
 
-To the fullest extent the law allows, we are not liable for any indirect or consequential loss, or for any illness, injury, allergic reaction or damage arising from cooking, eating or relying on information in the app. Nothing in these terms limits rights you have under consumer protection law that cannot be excluded.
+To the extent the law allows, Wellbits Studio is not liable for indirect or consequential losses from using the app.
 
 ## Changes
 
-We may update the app and these terms. The date above shows the latest version; continuing to use the app means you accept the updated terms.
-
-## Law
-
-These terms are governed by the laws of Vietnam, without affecting any mandatory consumer rights you have where you live.
+We may update these terms. The date at the top shows the latest version.
 
 ## Contact
 
-Questions about these terms: **[CONTACT EMAIL]**
+[CONTACT EMAIL]

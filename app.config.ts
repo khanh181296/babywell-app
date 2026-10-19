@@ -1,5 +1,6 @@
 import type { ConfigContext, ExpoConfig } from 'expo/config'
 
+import brand from './brand.json'
 import { appIdentity, buildTimeEnv, clientEnv } from './env'
 
 const firebasePlugins: NonNullable<ExpoConfig['plugins']> = clientEnv.FIREBASE_ENABLED
@@ -50,14 +51,12 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     package: appIdentity.bundleId,
     googleServicesFile: buildTimeEnv.GOOGLE_SERVICES_JSON,
     adaptiveIcon: {
-      backgroundColor: '#FF7F55',
+      backgroundColor: brand.color,
       foregroundImage: './assets/images/android-icon-foreground.png',
       backgroundImage: './assets/images/android-icon-background.png',
       monochromeImage: './assets/images/android-icon-monochrome.png',
     },
     predictiveBackGestureEnabled: false,
-    // Weather suggestions only need a rough location
-    blockedPermissions: ['android.permission.ACCESS_FINE_LOCATION'],
   },
   web: {
     output: 'single',
@@ -92,40 +91,14 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
         iosAppId: buildTimeEnv.ADMOB_IOS_APP_ID,
         delayAppMeasurementInit: true,
         userTrackingUsageDescription:
-          'This identifier is used to show you more relevant ads. Your recipes and lists stay on your device.',
-      },
-    ],
-    [
-      'react-native-android-widget',
-      {
-        widgets: [
-          {
-            name: 'TodayIdea',
-            label: 'Yumwell',
-            description: "Today's dish idea",
-            minWidth: '250dp',
-            minHeight: '90dp',
-            targetCellWidth: 4,
-            targetCellHeight: 1,
-            resizeMode: 'horizontal|vertical',
-            // Android's minimum; the dish follows the meal of the day
-            updatePeriodMillis: 1800000,
-          },
-        ],
-      },
-    ],
-    [
-      'expo-location',
-      {
-        locationWhenInUsePermission:
-          'Your approximate location is used to check the weather and suggest suitable dishes.',
+          'This identifier is used to show you more relevant ads. Your own data stays on your device.',
       },
     ],
     [
       'expo-tracking-transparency',
       {
         userTrackingPermission:
-          'This identifier is used to show you more relevant ads. Your recipes and lists stay on your device.',
+          'This identifier is used to show you more relevant ads. Your own data stays on your device.',
       },
     ],
     buildProperties,

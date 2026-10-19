@@ -18,198 +18,8 @@
     "servings_other": "{{count}} người ăn"
   },
   "tabs": {
-    "today": "Hôm nay",
-    "explore": "Khám phá",
-    "saved": "Đã lưu",
-    "settings": "Cài đặt",
-    "plan": "Thực đơn"
-  },
-  "meals": {
-    "breakfast": "Bữa sáng",
-    "lunch": "Bữa trưa",
-    "dinner": "Bữa tối"
-  },
-  "cuisines": {
-    "all": "Tất cả",
-    "vietnamese": "Việt Nam",
-    "chinese": "Trung Hoa",
-    "korean": "Hàn Quốc",
-    "japanese": "Nhật Bản",
-    "thai": "Thái Lan",
-    "western": "Âu - Mỹ"
-  },
-  "dishTypes": {
-    "noodles": "Món sợi",
-    "rice": "Món cơm",
-    "soup": "Canh, súp",
-    "main": "Món mặn",
-    "salad": "Gỏi, salad",
-    "snack": "Ăn vặt"
-  },
-  "difficulty": {
-    "1": "Dễ",
-    "2": "Vừa",
-    "3": "Khó"
-  },
-  "units": {
-    "g": "g",
-    "ml": "ml",
-    "piece": "",
-    "tbsp": "muỗng canh",
-    "tsp": "muỗng cà phê",
-    "clove": "tép",
-    "stalk": "nhánh",
-    "bunch": "bó",
-    "slice": "lát",
-    "cup": "chén",
-    "pinch": "nhúm",
-    "toTaste": "tuỳ khẩu vị",
-    "oz": "oz",
-    "lb": "lb",
-    "flOz": "fl oz"
-  },
-  "today": {
-    "greeting": {
-      "morning": "Chào buổi sáng",
-      "afternoon": "Chào buổi chiều",
-      "evening": "Chào buổi tối"
-    },
-    "question": {
-      "breakfast": "Sáng nay ăn gì?",
-      "lunch": "Trưa nay ăn gì?",
-      "dinner": "Tối nay ăn gì?"
-    },
-    "spin": "Quay!",
-    "spinAgain": "Quay lại",
-    "spinsLeft_one": "Còn {{count}} lượt quay miễn phí hôm nay",
-    "spinsLeft_other": "Còn {{count}} lượt quay miễn phí hôm nay",
-    "outOfSpins": "Bạn đã hết lượt quay miễn phí hôm nay",
-    "watchAd": "Xem quảng cáo ngắn để nhận thêm {{count}} lượt",
-    "adUnavailable": "Hiện chưa có quảng cáo. Bạn thử lại sau ít phút nhé.",
-    "vegetarian": "Món chay",
-    "quick": "Dưới 30 phút",
-    "noMatch": "Chưa có món hợp lựa chọn này. Thử chọn nước khác hoặc bữa khác nhé.",
-    "seeRecipe": "Xem cách làm",
-    "tapToSpin": "Bấm nút và để vòng quay chọn món giúp bạn",
-    "fridgeTitle": "Tủ lạnh có gì?",
-    "fridgeSubtitle": "Chọn nguyên liệu đang có, app tìm món cho bạn",
-    "shoppingTitle": "Danh sách đi chợ",
-    "shoppingSubtitle_one": "Cần mua {{count}} món",
-    "shoppingSubtitle_other": "Cần mua {{count}} món",
-    "lazy": "Chế độ lười",
-    "weather": {
-      "cold": "Ngoài trời {{temp}}°, ưu tiên món nóng",
-      "hot": "Ngoài trời {{temp}}°, ưu tiên món mát",
-      "mild": "Ngoài trời {{temp}}°, ăn gì cũng hợp"
-    },
-    "whoIsEating": "Hôm nay ai ăn?",
-    "me": "Mình",
-    "occasionCta": "Xem món",
-    "planTitle": "Thực đơn tuần",
-    "planSubtitle": "Sáng, trưa, tối cho 7 ngày",
-    "notForMe": "Không hợp với tôi"
-  },
-  "recipe": {
-    "ingredients": "Nguyên liệu",
-    "steps": "Cách làm",
-    "people": "Số người",
-    "startCooking": "Bắt đầu nấu",
-    "addMissing": "Thêm vào danh sách đi chợ",
-    "addedToShopping_one": "Đã thêm {{count}} món vào danh sách đi chợ",
-    "addedToShopping_other": "Đã thêm {{count}} món vào danh sách đi chợ",
-    "marinate": "+ {{time}} ướp/ngâm trước",
-    "favoriteAdded": "Đã lưu vào yêu thích",
-    "favoriteRemoved": "Đã bỏ khỏi yêu thích",
-    "notFound": "Không tìm thấy món này.",
-    "translationNote": "Các bước đang hiển thị bằng tiếng Anh cho tới khi có bản dịch.",
-    "kcal": "≈ {{count, number}} kcal mỗi phần",
-    "share": "Chia sẻ",
-    "shareMessage": "{{name}} 🍽️ Hôm nay ăn gì? Tìm bằng app Yumwell",
-    "edit": "Sửa",
-    "delete": "Xoá món",
-    "deleteConfirm": "Xoá món này?",
-    "myDish": "Món của tôi",
-    "readAloud": "Đọc to",
-    "dislike": "Không hợp",
-    "dislikeAdded": "Đã ẩn món này khỏi vòng quay, thực đơn và thông báo. Hiện lại trong Chế độ ăn của tôi.",
-    "dislikeRemoved": "Đã hiện lại món này"
-  },
-  "cook": {
-    "step": "Bước {{current}}/{{total}}",
-    "previous": "Bước trước",
-    "next": "Bước tiếp",
-    "finish": "Hoàn thành",
-    "startTimer": "Hẹn giờ",
-    "pauseTimer": "Tạm dừng",
-    "resetTimer": "Đặt lại",
-    "timerDone": "Hết giờ rồi!",
-    "doneTitle": "Chúc ngon miệng! 🎉",
-    "doneMessage": "Bạn đã nấu xong {{name}}. Món này đã được lưu vào lịch sử.",
-    "exit": "Thoát chế độ nấu?",
-    "exitMessage": "Tiến độ nấu món này sẽ không được lưu.",
-    "readAloud": "Đọc to",
-    "stopReading": "Dừng"
-  },
-  "fridge": {
-    "title": "Tủ lạnh có gì?",
-    "subtitle": "Chọn nguyên liệu bạn đang có. Muối, đường, dầu ăn, tỏi... coi như đã có sẵn.",
-    "search": "Tìm nguyên liệu",
-    "selected_one": "Đã chọn {{count}}",
-    "selected_other": "Đã chọn {{count}}",
-    "find": "Tìm món",
-    "groups": {
-      "protein": "Thịt, cá, trứng",
-      "vegetable": "Rau củ, trái cây",
-      "staple": "Gạo, bún, mì...",
-      "dairy": "Sữa, bơ, phô mai",
-      "seasoning": "Nước chấm, gia vị"
-    },
-    "readyToCook": "Nấu được ngay",
-    "almost": "Thiếu một chút",
-    "missing": "Còn thiếu: {{items}}",
-    "resultsTitle": "Món bạn có thể nấu",
-    "noResults": "Chưa có món phù hợp. Chọn thêm vài nguyên liệu nhé.",
-    "pickPrompt": "Chọn ít nhất một nguyên liệu để xem món",
-    "urgentHint": "Nhấn giữ một nguyên liệu để đánh dấu ⏰ cần dùng sớm. Món dùng tới nó sẽ lên đầu.",
-    "usesUp": "⏰ Dùng hết: {{items}}"
-  },
-  "explore": {
-    "title": "Khám phá",
-    "search": "Tìm món ăn",
-    "count_one": "{{count}} món",
-    "count_other": "{{count}} món",
-    "empty": "Không tìm thấy món nào"
-  },
-  "saved": {
-    "title": "Đã lưu",
-    "favorites": "Món yêu thích",
-    "history": "Đã nấu gần đây",
-    "emptyFavorites": "Bấm trái tim ở một món để lưu vào đây",
-    "emptyHistory": "Các món bạn nấu sẽ hiện ở đây",
-    "streak_one": "🔥 Nấu {{count}} ngày liên tiếp",
-    "streak_other": "🔥 Nấu {{count}} ngày liên tiếp",
-    "streakNone": "Nấu một món hôm nay để bắt đầu chuỗi ngày",
-    "badgesTitle": "Huy hiệu",
-    "badges": {
-      "firstDish": "Món đầu tiên",
-      "streak3": "3 ngày liên tiếp",
-      "streak7": "7 ngày liên tiếp",
-      "dishes10": "10 món",
-      "days30": "30 ngày nấu ăn",
-      "worldTour": "Đủ 6 nền ẩm thực"
-    },
-    "badgeEarned": "Huy hiệu mới: {{name}} {{emoji}}",
-    "myDishes": "Món của tôi",
-    "addDish": "Thêm món của tôi"
-  },
-  "shopping": {
-    "search": "Tìm hoặc thêm nguyên liệu",
-    "quickHint": "Thêm nhanh",
-    "addHint": "Chạm để thêm vào danh sách",
-    "title": "Danh sách đi chợ",
-    "empty": "Danh sách đang trống. Gõ tên nguyên liệu ở trên, chạm một món thêm nhanh, hoặc thêm phần còn thiếu từ một món ăn.",
-    "clearChecked": "Xoá các món đã mua",
-    "clearAll": "Xoá cả danh sách"
+    "home": "Trang chủ",
+    "settings": "Cài đặt"
   },
   "settings": {
     "title": "Cài đặt",
@@ -227,21 +37,14 @@
     "remindersDenied": "Thông báo đang tắt. Hãy bật lại trong cài đặt điện thoại.",
     "privacy": "Quyền riêng tư quảng cáo",
     "disclaimer": "Công thức mang tính tham khảo khi nấu ở nhà. Lưu ý dị ứng và nấu chín kỹ thịt, trứng.",
-    "food": "Sở thích ăn uống",
-    "diet": "Chế độ ăn của tôi",
-    "household": "Gia đình",
     "units": "Đơn vị đo",
     "unitsMetric": "Hệ mét (g, ml)",
     "unitsUs": "Kiểu Mỹ (oz, cup)",
-    "weather": "Gợi ý theo thời tiết",
-    "weatherHint": "Dùng vị trí gần đúng của bạn",
-    "weatherDenied": "Quyền vị trí đang tắt. Hãy bật trong cài đặt điện thoại.",
-    "premium": "Yumwell Plus",
+    "premium": "{{app}} Plus",
     "body": "Calo của tôi",
     "music": "Nhạc nền",
     "musicHint": "Giai điệu riêng cho món mỗi nước",
     "effects": "Hiệu ứng âm thanh",
-    "weatherSource": "Dữ liệu thời tiết: {{source}}",
     "licenses": "Giấy phép mã nguồn mở",
     "licensesHint": "App được xây dựng nhờ các thư viện và tài nguyên dưới đây. Cảm ơn các tác giả.",
     "privacyPolicy": "Chính sách bảo mật",
@@ -251,13 +54,8 @@
     "deleteDataMessage": "Món yêu thích, lịch sử, thực đơn, danh sách, thông tin calo và cài đặt trên máy này sẽ bị xoá và không khôi phục được."
   },
   "reminders": {
-    "lunchTitle": "Trưa nay ăn gì? 🍜",
-    "lunchBody": "Quay một vòng, chọn món trong vài giây.",
-    "dinnerTitle": "Tối nay ăn gì? 🍲",
-    "dinnerBody": "Chưa biết nấu gì? Để vòng quay chọn giúp bạn.",
-    "lunchDish": "Trưa nay ăn {{name}} nhé? 🍜",
-    "dinnerDish": "Tối nay nấu {{name}} nhé? 🍲",
-    "dishBody": "Khoảng {{minutes}} phút là xong. Bấm để xem cách làm."
+    "title": "{{app}} ✨",
+    "body": "Đến giờ rồi nè. Chạm để mở app."
   },
   "validation": {
     "required": "Không được để trống"
@@ -283,87 +81,8 @@
     "restart": "Khởi động lại",
     "later": "Để sau"
   },
-  "occasions": {
-    "lunarNewYear": {
-      "title": "Mâm cơm ngày Tết",
-      "subtitle": "Món ngon cho cả nhà dịp Tết"
-    },
-    "ramadan": {
-      "title": "Gợi ý cho tháng Ramadan",
-      "subtitle": "Món phù hợp halal, không thịt heo, không rượu"
-    },
-    "valentine": {
-      "title": "Bữa tối Valentine",
-      "subtitle": "Cùng nhau nấu một món thật đặc biệt"
-    },
-    "christmas": {
-      "title": "Bàn tiệc Giáng sinh",
-      "subtitle": "Món ấm áp cho mùa lễ"
-    }
-  },
-  "plan": {
-    "title": "Thực đơn tuần",
-    "subtitle": "App lên thực đơn sáng, trưa, tối cho 7 ngày, theo chế độ ăn của bạn và gia đình.",
-    "generate": "Lên thực đơn tuần",
-    "regenerate": "Tạo thực đơn mới",
-    "addAll": "Thêm nguyên liệu cả tuần vào danh sách đi chợ",
-    "today": "Hôm nay",
-    "swap": "Đổi món khác",
-    "empty": "Chưa có thực đơn",
-    "dayKcal": "≈ {{count, number}} kcal / ngày",
-    "dayOfTarget": "≈ {{count, number}} / {{target, number}} kcal"
-  },
-  "newRecipe": {
-    "title": "Thêm món của tôi",
-    "editTitle": "Sửa món của tôi",
-    "name": "Tên món",
-    "namePlaceholder": "Cơm chiên của bà",
-    "emoji": "Biểu tượng",
-    "cuisine": "Ẩm thực",
-    "meals": "Hợp với bữa",
-    "minutes": "Số phút",
-    "ingredients": "Nguyên liệu",
-    "ingredientsHint": "Mỗi dòng một thứ, ví dụ: 2 quả trứng",
-    "steps": "Cách làm",
-    "stepsHint": "Mỗi dòng một bước",
-    "vegetarian": "Món chay",
-    "spicy": "Món cay",
-    "save": "Lưu món",
-    "nameRequired": "Bạn đặt tên cho món nhé",
-    "mealRequired": "Chọn ít nhất một bữa"
-  },
-  "diet": {
-    "title": "Tôi không ăn",
-    "hint": "Vòng quay, thực đơn tuần và tủ lạnh sẽ bỏ qua các món này. Tính cả nước chấm (nước mắm là hải sản, nước tương có gluten).",
-    "tags": {
-      "pork": "Thịt heo",
-      "beef": "Thịt bò",
-      "poultry": "Gà, vịt",
-      "seafood": "Cá, hải sản",
-      "egg": "Trứng",
-      "dairy": "Sữa, bơ, phô mai",
-      "peanut": "Đậu phộng",
-      "gluten": "Gluten",
-      "alcohol": "Rượu (vang, mirin)"
-    },
-    "noSpicy": "Đồ cay",
-    "halal": "Halal: chọn thịt heo và rượu",
-    "hiddenTitle": "Món đã ẩn",
-    "hiddenHint": "Bấm vào món để hiện lại."
-  },
-  "household": {
-    "title": "Gia đình",
-    "hint": "Thêm những người bạn nấu cho. Ở màn Hôm nay, chọn ai ăn và vòng quay sẽ bỏ qua món họ không ăn được.",
-    "add": "Thêm thành viên",
-    "name": "Tên",
-    "avoid": "Không ăn",
-    "noSpicy": "Không ăn cay",
-    "delete": "Xoá",
-    "deleteConfirm": "Xoá {{name}}?",
-    "empty": "Chưa có thành viên nào"
-  },
   "premium": {
-    "title": "Yumwell Plus",
+    "title": "{{app}} Plus",
     "subtitle": "Ủng hộ app nhỏ độc lập và nấu ăn không bị làm phiền.",
     "benefits": {
       "noAds": "Không quảng cáo",
@@ -375,10 +94,6 @@
     "comingSoon": "Gói Plus sẽ mở khi app lên store. Cảm ơn bạn đã chờ!",
     "active": "Bạn đang dùng Plus 💛",
     "unlimited": "Quay không giới hạn với Plus"
-  },
-  "widget": {
-    "title": "Gợi ý hôm nay",
-    "tap": "Chạm để quay"
   },
   "body": {
     "title": "Calo của tôi",
@@ -452,37 +167,19 @@
     "growing": "Đang lớn",
     "growingHint": "Năng lượng để lớn khoẻ"
   },
-  "safety": {
-    "title": "Nấu an toàn",
-    "poultry": "Nấu gà chín tới 74°C ở chỗ dày nhất: thịt không còn hồng, nước chảy ra trong.",
-    "mince": "Thịt xay phải chín tới 71°C, bên trong không còn màu hồng.",
-    "wholeMeat": "Thịt heo, thịt bò miếng nấu chín ít nhất 63°C rồi để nghỉ 3 phút.",
-    "seafood": "Cá, tôm nấu tới 63°C: thịt chuyển trắng đục và dễ tách thớ.",
-    "softEgg": "Món này có thể có trứng lòng đào. Trẻ nhỏ, người già, bà bầu hoặc người đang ốm nên ăn trứng chín kỹ hoặc dùng trứng đã tiệt trùng.",
-    "rareBeef": "Bò tái: mua thịt tươi ở nơi uy tín và giữ lạnh. Trẻ nhỏ, người già, bà bầu hoặc người đang ốm nên ăn bò chín tới 63°C.",
-    "leftoverRice": "Cơm nguội để nguội nhanh, cho vào tủ lạnh trong vòng 1 giờ và dùng trong 1 ngày. Xào tới khi nóng bốc hơi.",
-    "rawSprouts": "Giá sống có thể mang vi khuẩn. Rửa thật sạch; trẻ nhỏ, người già, bà bầu hoặc người đang ốm nên chần giá trước khi ăn.",
-    "marinate": "Ướp thịt trong tủ lạnh. Bỏ nước ướp đã dính thịt sống, hoặc đun sôi trước khi dùng làm nước sốt.",
-    "hygiene": "Rửa tay sạch, dùng thớt và dao riêng cho thịt sống và đồ ăn chín.",
-    "leftovers": "Đồ ăn thừa cất tủ lạnh trong vòng 2 giờ (1 giờ nếu trời nóng) và hâm tới khi nóng bốc hơi."
-  },
   "welcome": {
-    "languageTitle": "Chào mừng bạn đến Yumwell",
-    "languageHint": "Không biết hôm nay ăn gì? Để app chọn giúp, ăn để ngon, sống để khoẻ. Chọn ngôn ngữ của bạn.",
-    "cuisinesTitle": "Bạn thích ăn món nước nào?",
-    "cuisinesHint": "Chọn các nền ẩm thực cho vòng quay. Đổi lại lúc nào cũng được.",
-    "dietTitle": "Bạn có kiêng gì không?",
-    "dietHint": "App sẽ ẩn món có các nguyên liệu này. Nếu bị dị ứng, hãy luôn kiểm tra nhãn sản phẩm.",
-    "remindersHint": "Gợi ý một món trước bữa trưa và bữa tối",
+    "languageTitle": "Chào mừng tới {{app}}",
+    "languageHint": "Thói quen nhỏ mỗi ngày, làm thật nhẹ nhàng. Chọn ngôn ngữ của bạn.",
+    "remindersHint": "Nhắc nhẹ mỗi ngày",
     "next": "Tiếp tục",
-    "start": "Quay thôi!"
+    "start": "Bắt đầu thôi!"
   },
   "legal": {
     "contactInApp": "địa chỉ liên hệ trên trang của app ở cửa hàng ứng dụng"
   },
   "feedback": {
     "title": "Hòm thư góp ý",
-    "heading": "Cùng Yumwell lớn lên nhé!",
+    "heading": "Cùng {{app}} lớn lên nhé!",
     "subtitle": "Có ý tưởng, gặp lỗi hay muốn thêm món? Gửi một lời nhắn, tụi mình đọc hết.",
     "kindLabel": "Bạn muốn góp ý về",
     "kinds": {
@@ -497,5 +194,14 @@
     "privacy": "Lời nhắn sẽ mở trong ứng dụng email của bạn. Tụi mình chỉ dùng để làm app tốt hơn.",
     "noEmail": "Hòm thư góp ý chưa được thiết lập.",
     "noMailApp": "Không tìm thấy ứng dụng email. Gửi cho tụi mình qua {{email}}"
+  },
+  "home": {
+    "title": "Xin chào! 👋",
+    "hint": "Đây là nhà của {{app}}. Mọi app Wellbits đều bắt đầu từ đây."
+  },
+  "meals": {
+    "breakfast": "Bữa sáng",
+    "lunch": "Bữa trưa",
+    "dinner": "Bữa tối"
   }
 }

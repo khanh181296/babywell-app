@@ -1,6 +1,6 @@
 import * as Notifications from 'expo-notifications'
 
-export type MealReminder = { id: string; date: Date; title: string; body: string; url: string }
+export type Reminder = { id: string; date: Date; title: string; body: string; url: string }
 
 Notifications.setNotificationHandler({
   handleNotification: async () => ({
@@ -12,17 +12,17 @@ Notifications.setNotificationHandler({
 })
 
 /** Ask for permission (once) and schedule the given reminders. */
-export async function enableMealReminders(reminders: MealReminder[]) {
+export async function enableReminders(reminders: Reminder[]) {
   let { status } = await Notifications.getPermissionsAsync()
   if (status !== 'granted') status = (await Notifications.requestPermissionsAsync()).status
   if (status !== 'granted') return false
-  await scheduleMealReminders(reminders)
+  await scheduleReminders(reminders)
   return true
 }
 
 /** Replaces every scheduled reminder with `reminders`, one notification each. */
-export async function scheduleMealReminders(reminders: MealReminder[]) {
-  await disableMealReminders()
+export async function scheduleReminders(reminders: Reminder[]) {
+  await disableReminders()
   for (const reminder of reminders) {
     await Notifications.scheduleNotificationAsync({
       identifier: reminder.id,
@@ -32,7 +32,7 @@ export async function scheduleMealReminders(reminders: MealReminder[]) {
   }
 }
 
-export async function disableMealReminders() {
+export async function disableReminders() {
   await Notifications.cancelAllScheduledNotificationsAsync().catch(() => undefined)
 }
 
@@ -45,4 +45,24 @@ export function onReminderOpened(open: (url: string) => void) {
   void Notifications.getLastNotificationResponseAsync().then(handle)
   const subscription = Notifications.addNotificationResponseReceivedListener(handle)
   return () => subscription.remove()
+}
+
+/** Daily reminders at fixed times ("HH:MM") for the next `days` days */
+export function dailyReminders(
+  times: readonly string[],
+  content: { title: string; body: string; url: string },
+  now = new Date(),
+  days = 7,
+): Reminder[] {
+  const reminders: Reminder[] = []
+  for (let day = 0; day < days; day++) {
+    for (const time of times) {
+      const [hours = 0, minutes = 0] = time.split(':').map(Number)
+      const date = new Date(now)
+      date.setDate(now.getDate() + day)
+      date.setHours(hours, minutes, 0, 0)
+      if (date > now) reminders.push({ id: `${date.toISOString()}`, date, ...content })
+    }
+  }
+  return reminders
 }

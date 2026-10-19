@@ -1,22 +1,20 @@
-import { fireEvent, screen } from '@testing-library/react-native'
+import { act, fireEvent, screen } from '@testing-library/react-native'
 
 import WelcomeScreen from '@/app/welcome'
-import { useKitchenStore } from '@/features/kitchen'
+import { BRAND } from '@/brand'
+import { useAppStore } from '@/features/app'
 
 import { renderScreen } from '../render'
 
 describe('WelcomeScreen', () => {
-  beforeEach(() => useKitchenStore.setState({ onboarded: false, exclude: [] }))
+  beforeEach(() => useAppStore.setState({ onboarded: false }))
 
-  it('walks through language, cuisines and diet, then marks the user onboarded', async () => {
+  it('greets with the app name and marks the user onboarded', async () => {
     await renderScreen(<WelcomeScreen />)
-    expect(screen.getByText('Welcome to Yumwell')).toBeTruthy()
-    await fireEvent.press(screen.getByTestId('welcome-next'))
-    expect(screen.getByText('What do you love to eat?')).toBeTruthy()
-    await fireEvent.press(screen.getByTestId('welcome-next'))
-    await fireEvent.press(screen.getByText('Pork'))
-    expect(useKitchenStore.getState().exclude).toContain('pork')
-    await fireEvent.press(screen.getByTestId('welcome-next'))
-    expect(useKitchenStore.getState().onboarded).toBe(true)
+    expect(screen.getByText(`Welcome to ${BRAND.name}`)).toBeTruthy()
+    await act(async () => {
+      await fireEvent.press(screen.getByTestId('welcome-next'))
+    })
+    expect(useAppStore.getState().onboarded).toBe(true)
   })
 })

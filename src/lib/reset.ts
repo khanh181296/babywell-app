@@ -1,7 +1,7 @@
 import * as Updates from 'expo-updates'
 import { DevSettings, Platform } from 'react-native'
 
-import { disableMealReminders } from './reminders'
+import { disableReminders } from './reminders'
 import { kv } from './storage'
 
 /**
@@ -9,7 +9,7 @@ import { kv } from './storage'
  * settings) and restarts it fresh. There is no server copy to remove.
  */
 export async function deleteAllData() {
-  await disableMealReminders()
+  await disableReminders()
   kv.clearAll()
   if (Platform.OS === 'web') return globalThis.location?.reload()
   try {

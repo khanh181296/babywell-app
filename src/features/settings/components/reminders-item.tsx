@@ -4,24 +4,23 @@ import { Platform, View } from 'react-native'
 
 import { toast } from '@/components/feedback'
 import { Icon, Switch, Text } from '@/components/ui'
-import { useKitchenStore } from '@/features/kitchen'
-import { upcomingReminders } from '@/features/reminders'
-import { disableMealReminders, enableMealReminders } from '@/lib/reminders'
+import { appReminders, useAppStore } from '@/features/app'
+import { disableReminders, enableReminders } from '@/lib/reminders'
 
 export function RemindersItem() {
   const { t } = useTranslation()
-  const enabled = useKitchenStore((state) => state.remindersEnabled)
+  const enabled = useAppStore((state) => state.remindersEnabled)
 
   if (Platform.OS === 'web') return null
 
   const toggle = async (value: boolean) => {
     if (!value) {
-      useKitchenStore.getState().setRemindersEnabled(false)
-      await disableMealReminders()
+      useAppStore.getState().setRemindersEnabled(false)
+      await disableReminders()
       return
     }
-    const granted = await enableMealReminders(upcomingReminders())
-    useKitchenStore.getState().setRemindersEnabled(granted)
+    const granted = await enableReminders(appReminders())
+    useAppStore.getState().setRemindersEnabled(granted)
     if (!granted) toast.info(t('settings.remindersDenied'))
   }
 

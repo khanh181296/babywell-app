@@ -1,23 +1,23 @@
-# Đưa Yumwell lên Google Play (Android)
+# Đưa <Tên app> lên Google Play (Android)
 
 Làm theo thứ tự. Phần **[anh]** là việc anh làm trên Play Console, phần **[em]** là việc em làm trong code.
 
 ## 0. Việc cần có trước
 
-| Việc                                                                                                                      | Ai       | Trạng thái                                                  |
-| ------------------------------------------------------------------------------------------------------------------------- | -------- | ----------------------------------------------------------- |
-| Tài khoản Play Console cá nhân, đã trả 25 USD                                                                             | anh      | ✅ xong                                                     |
-| Xác minh danh tính (CCCD), thiết bị Android, số điện thoại                                                                | anh      | ⏳ đang chờ                                                 |
-| Tài khoản **AdMob**: tạo app Android "Yumwell" và 2 đơn vị quảng cáo (Interstitial, Rewarded), gửi em App ID và 2 Unit ID | anh      | ⬜                                                          |
-| **Email liên hệ** công khai                                                                                               | anh      | ⬜                                                          |
-| **Link chính sách bảo mật** công khai                                                                                     | anh + em | ⬜ em đưa lên GitHub Pages khi có repo `mealspin`/`yumwell` |
-| Bản build phát hành (`.aab`) có ID AdMob thật                                                                             | em       | ⬜ chờ ID AdMob + email                                     |
+| Việc                                                                                                                        | Ai       | Trạng thái                                                  |
+| --------------------------------------------------------------------------------------------------------------------------- | -------- | ----------------------------------------------------------- |
+| Tài khoản Play Console cá nhân, đã trả 25 USD                                                                               | anh      | ✅ xong                                                     |
+| Xác minh danh tính (CCCD), thiết bị Android, số điện thoại                                                                  | anh      | ⏳ đang chờ                                                 |
+| Tài khoản **AdMob**: tạo app Android "<Tên app>" và 2 đơn vị quảng cáo (Interstitial, Rewarded), gửi em App ID và 2 Unit ID | anh      | ⬜                                                          |
+| **Email liên hệ** công khai                                                                                                 | anh      | ⬜                                                          |
+| **Link chính sách bảo mật** công khai                                                                                       | anh + em | ⬜ em đưa lên GitHub Pages khi có repo `mealspin`/`yumwell` |
+| Bản build phát hành (`.aab`) có ID AdMob thật                                                                               | em       | ⬜ chờ ID AdMob + email                                     |
 
 ## 1. Tạo app **[anh]**
 
 Play Console → **Tạo ứng dụng**:
 
-- Tên ứng dụng: `Yumwell`
+- Tên ứng dụng: `<Tên app>`
 - Ngôn ngữ mặc định: **English (United States) – en-US**
 - Ứng dụng hay trò chơi: **Ứng dụng**
 - Miễn phí hay có phí: **Miễn phí** (gói Plus là mua trong app, vẫn chọn Miễn phí)
@@ -77,7 +77,7 @@ Các loại dữ liệu:
 
 > Nếu sau này bật **Firebase Analytics** hoặc **Sentry** (đang tắt), khai thêm "Hoạt động trong ứng dụng" và "Nhật ký sự cố" cho chúng, và sửa chính sách bảo mật. Báo em trước khi bật.
 
-**Xác minh nhà phát triển Android:** đăng ký tên gói `com.khanhduc.yumwell`.
+**Xác minh nhà phát triển Android:** đăng ký tên gói `com.khanhduc.<slug>`.
 
 ## 3. Trang cửa hàng **[anh, em đã soạn sẵn]**
 

@@ -18,198 +18,8 @@
     "servings_other": "{{count}} servings"
   },
   "tabs": {
-    "today": "Today",
-    "explore": "Explore",
-    "saved": "Saved",
-    "settings": "Settings",
-    "plan": "Menu"
-  },
-  "meals": {
-    "breakfast": "Breakfast",
-    "lunch": "Lunch",
-    "dinner": "Dinner"
-  },
-  "cuisines": {
-    "all": "All",
-    "vietnamese": "Vietnamese",
-    "chinese": "Chinese",
-    "korean": "Korean",
-    "japanese": "Japanese",
-    "thai": "Thai",
-    "western": "Western"
-  },
-  "dishTypes": {
-    "noodles": "Noodles",
-    "rice": "Rice",
-    "soup": "Soup",
-    "main": "Main",
-    "salad": "Salad",
-    "snack": "Snack"
-  },
-  "difficulty": {
-    "1": "Easy",
-    "2": "Medium",
-    "3": "Challenging"
-  },
-  "units": {
-    "g": "g",
-    "ml": "ml",
-    "piece": "",
-    "tbsp": "tbsp",
-    "tsp": "tsp",
-    "clove": "cloves",
-    "stalk": "stalks",
-    "bunch": "bunch",
-    "slice": "slices",
-    "cup": "cups",
-    "pinch": "pinch",
-    "toTaste": "to taste",
-    "oz": "oz",
-    "lb": "lb",
-    "flOz": "fl oz"
-  },
-  "today": {
-    "greeting": {
-      "morning": "Good morning",
-      "afternoon": "Good afternoon",
-      "evening": "Good evening"
-    },
-    "question": {
-      "breakfast": "What's for breakfast?",
-      "lunch": "What's for lunch?",
-      "dinner": "What's for dinner?"
-    },
-    "spin": "Spin!",
-    "spinAgain": "Spin again",
-    "spinsLeft_one": "{{count}} free spin left today",
-    "spinsLeft_other": "{{count}} free spins left today",
-    "outOfSpins": "You're out of free spins for today",
-    "watchAd": "Watch a short ad for {{count}} more spins",
-    "adUnavailable": "No ad is available right now. Please try again in a moment.",
-    "vegetarian": "Vegetarian",
-    "quick": "Under 30 min",
-    "noMatch": "No dish matches these choices. Try another cuisine or meal.",
-    "seeRecipe": "See recipe",
-    "tapToSpin": "Tap the button and let fate pick your meal",
-    "fridgeTitle": "What's in my fridge?",
-    "fridgeSubtitle": "Pick what you have, we'll find dishes",
-    "shoppingTitle": "Shopping list",
-    "shoppingSubtitle_one": "{{count}} item to buy",
-    "shoppingSubtitle_other": "{{count}} items to buy",
-    "lazy": "Lazy mode",
-    "weather": {
-      "cold": "{{temp}}° outside, warming dishes first",
-      "hot": "{{temp}}° outside, light dishes first",
-      "mild": "{{temp}}° outside, enjoy anything"
-    },
-    "whoIsEating": "Who's eating?",
-    "me": "Me",
-    "occasionCta": "See dishes",
-    "planTitle": "Weekly menu",
-    "planSubtitle": "Breakfast, lunch and dinner for 7 days",
-    "notForMe": "Not for me"
-  },
-  "recipe": {
-    "ingredients": "Ingredients",
-    "steps": "Steps",
-    "people": "People",
-    "startCooking": "Start cooking",
-    "addMissing": "Add to shopping list",
-    "addedToShopping_one": "Added {{count}} item to your shopping list",
-    "addedToShopping_other": "Added {{count}} items to your shopping list",
-    "marinate": "+ {{time}} prep ahead",
-    "favoriteAdded": "Saved to favorites",
-    "favoriteRemoved": "Removed from favorites",
-    "notFound": "This recipe could not be found.",
-    "translationNote": "Steps are shown in English until this language is translated.",
-    "kcal": "≈ {{count, number}} kcal per serving",
-    "share": "Share",
-    "shareMessage": "{{name}} 🍽️ What should we eat today? Found with Yumwell",
-    "edit": "Edit",
-    "delete": "Delete dish",
-    "deleteConfirm": "Delete this dish?",
-    "myDish": "My dish",
-    "readAloud": "Read aloud",
-    "dislike": "Not for me",
-    "dislikeAdded": "Hidden from the wheel, menu and reminders. Undo in My diet.",
-    "dislikeRemoved": "Shown again"
-  },
-  "cook": {
-    "step": "Step {{current}} of {{total}}",
-    "previous": "Previous",
-    "next": "Next step",
-    "finish": "Finish",
-    "startTimer": "Start timer",
-    "pauseTimer": "Pause",
-    "resetTimer": "Reset",
-    "timerDone": "Time's up!",
-    "doneTitle": "Enjoy your meal! 🎉",
-    "doneMessage": "You cooked {{name}}. It's saved in your history.",
-    "exit": "Exit cooking mode?",
-    "exitMessage": "Your progress on this recipe will not be saved.",
-    "readAloud": "Read aloud",
-    "stopReading": "Stop"
-  },
-  "fridge": {
-    "title": "What's in my fridge?",
-    "subtitle": "Select what you have. Basics like salt, sugar, oil and garlic are assumed.",
-    "search": "Search ingredients",
-    "selected_one": "{{count}} selected",
-    "selected_other": "{{count}} selected",
-    "find": "Find dishes",
-    "groups": {
-      "protein": "Meat, fish & eggs",
-      "vegetable": "Vegetables & fruit",
-      "staple": "Rice, noodles & more",
-      "dairy": "Dairy",
-      "seasoning": "Sauces & spices"
-    },
-    "readyToCook": "Ready to cook",
-    "almost": "Almost there",
-    "missing": "Missing: {{items}}",
-    "resultsTitle": "Dishes you can make",
-    "noResults": "No match yet. Add a few more ingredients.",
-    "pickPrompt": "Pick at least one ingredient to see dishes",
-    "urgentHint": "Long-press an ingredient to mark it ⏰ use soon. Dishes that use it come first.",
-    "usesUp": "⏰ Uses up: {{items}}"
-  },
-  "explore": {
-    "title": "Explore",
-    "search": "Search dishes",
-    "count_one": "{{count}} dish",
-    "count_other": "{{count}} dishes",
-    "empty": "No dishes found"
-  },
-  "saved": {
-    "title": "Saved",
-    "favorites": "Favorites",
-    "history": "Cooked recently",
-    "emptyFavorites": "Tap the heart on a recipe to keep it here",
-    "emptyHistory": "Dishes you cook will show up here",
-    "streak_one": "🔥 {{count}}-day cooking streak",
-    "streak_other": "🔥 {{count}}-day cooking streak",
-    "streakNone": "Cook something today to start a streak",
-    "badgesTitle": "Badges",
-    "badges": {
-      "firstDish": "First dish",
-      "streak3": "3 days in a row",
-      "streak7": "7 days in a row",
-      "dishes10": "10 dishes",
-      "days30": "30 cooking days",
-      "worldTour": "All 6 cuisines"
-    },
-    "badgeEarned": "New badge: {{name}} {{emoji}}",
-    "myDishes": "My dishes",
-    "addDish": "Add my dish"
-  },
-  "shopping": {
-    "search": "Search or add an ingredient",
-    "quickHint": "Quick add",
-    "addHint": "Tap to add to your list",
-    "title": "Shopping list",
-    "empty": "Your list is empty. Type an ingredient above, tap a quick add, or add what a recipe is missing.",
-    "clearChecked": "Remove checked items",
-    "clearAll": "Clear list"
+    "home": "Home",
+    "settings": "Settings"
   },
   "settings": {
     "title": "Settings",
@@ -227,23 +37,16 @@
     "remindersDenied": "Notifications are off. Turn them on in your phone settings.",
     "privacy": "Ad privacy choices",
     "disclaimer": "Recipes are for home cooking guidance. Check allergens and cook meat and eggs thoroughly.",
-    "food": "Food preferences",
-    "diet": "My diet",
-    "household": "Family",
     "units": "Units",
     "unitsMetric": "Metric (g, ml)",
     "unitsUs": "US (oz, cups)",
-    "weather": "Weather-based ideas",
-    "weatherHint": "Uses your approximate location",
-    "weatherDenied": "Location is off. Turn it on in your phone settings.",
-    "premium": "Yumwell Plus",
+    "premium": "{{app}} Plus",
     "body": "My calories",
     "music": "Background music",
     "musicHint": "A little tune from each country",
     "effects": "Sound effects",
-    "weatherSource": "Weather data: {{source}}",
     "licenses": "Open-source licenses",
-    "licensesHint": "Yumwell is built with these libraries and resources. Thank you to their authors.",
+    "licensesHint": "{{app}} is built with these libraries and resources. Thank you to their authors.",
     "privacyPolicy": "Privacy policy",
     "terms": "Terms of use",
     "deleteData": "Delete all my data",
@@ -251,13 +54,8 @@
     "deleteDataMessage": "This erases your favorites, history, menu, lists, calorie profile and settings from this phone. It cannot be undone."
   },
   "reminders": {
-    "lunchTitle": "What's for lunch? 🍜",
-    "lunchBody": "Spin the wheel and decide in seconds.",
-    "dinnerTitle": "What's for dinner? 🍲",
-    "dinnerBody": "Not sure what to cook? Let the wheel choose.",
-    "lunchDish": "Lunch idea: {{name}} 🍜",
-    "dinnerDish": "Dinner idea: {{name}} 🍲",
-    "dishBody": "Ready in about {{minutes}} min. Tap for the recipe."
+    "title": "{{app}} ✨",
+    "body": "Your daily moment is ready. Tap to open."
   },
   "validation": {
     "required": "This field is required"
@@ -283,87 +81,8 @@
     "restart": "Restart",
     "later": "Later"
   },
-  "occasions": {
-    "lunarNewYear": {
-      "title": "Lunar New Year feast",
-      "subtitle": "Dishes for the family table"
-    },
-    "ramadan": {
-      "title": "Ramadan iftar ideas",
-      "subtitle": "Halal-friendly dishes, no pork or alcohol"
-    },
-    "valentine": {
-      "title": "Valentine's dinner",
-      "subtitle": "Cook something special together"
-    },
-    "christmas": {
-      "title": "Christmas table",
-      "subtitle": "Cozy dishes for the holidays"
-    }
-  },
-  "plan": {
-    "title": "Weekly menu",
-    "subtitle": "We plan breakfast, lunch and dinner for 7 days, following your diet and family.",
-    "generate": "Plan my week",
-    "regenerate": "New plan",
-    "addAll": "Add the week's ingredients to the shopping list",
-    "today": "Today",
-    "swap": "Swap this dish",
-    "empty": "No menu yet",
-    "dayKcal": "≈ {{count, number}} kcal / day",
-    "dayOfTarget": "≈ {{count, number}} / {{target, number}} kcal"
-  },
-  "newRecipe": {
-    "title": "Add my dish",
-    "editTitle": "Edit my dish",
-    "name": "Dish name",
-    "namePlaceholder": "Grandma's fried rice",
-    "emoji": "Icon",
-    "cuisine": "Cuisine",
-    "meals": "Good for",
-    "minutes": "Minutes",
-    "ingredients": "Ingredients",
-    "ingredientsHint": "One per line, e.g. 2 eggs",
-    "steps": "Steps",
-    "stepsHint": "One step per line",
-    "vegetarian": "Vegetarian",
-    "spicy": "Spicy",
-    "save": "Save dish",
-    "nameRequired": "Please name your dish",
-    "mealRequired": "Pick at least one meal"
-  },
-  "diet": {
-    "title": "I don't eat",
-    "hint": "The wheel, weekly menu and fridge skip these. Sauces count too (fish sauce is seafood, soy sauce has gluten).",
-    "tags": {
-      "pork": "Pork",
-      "beef": "Beef",
-      "poultry": "Chicken & poultry",
-      "seafood": "Fish & seafood",
-      "egg": "Eggs",
-      "dairy": "Dairy",
-      "peanut": "Peanuts",
-      "gluten": "Gluten",
-      "alcohol": "Alcohol (wine, mirin)"
-    },
-    "noSpicy": "Spicy food",
-    "halal": "Halal: turn off pork and alcohol",
-    "hiddenTitle": "Hidden dishes",
-    "hiddenHint": "Tap to show a dish again."
-  },
-  "household": {
-    "title": "Family",
-    "hint": "Add the people you cook for. On Today, pick who's eating and the wheel skips what they can't eat.",
-    "add": "Add member",
-    "name": "Name",
-    "avoid": "Doesn't eat",
-    "noSpicy": "No spicy food",
-    "delete": "Remove",
-    "deleteConfirm": "Remove {{name}}?",
-    "empty": "No family members yet"
-  },
   "premium": {
-    "title": "Yumwell Plus",
+    "title": "{{app}} Plus",
     "subtitle": "Support a small indie app and cook without interruptions.",
     "benefits": {
       "noAds": "No ads, ever",
@@ -375,10 +94,6 @@
     "comingSoon": "Plus opens once the app is on the store. Thanks for your patience!",
     "active": "You're a Plus member 💛",
     "unlimited": "Unlimited spins with Plus"
-  },
-  "widget": {
-    "title": "Today's idea",
-    "tap": "Tap to spin"
   },
   "body": {
     "title": "My calories",
@@ -452,37 +167,19 @@
     "growing": "Growing",
     "growingHint": "Energy to grow well"
   },
-  "safety": {
-    "title": "Cook it safely",
-    "poultry": "Cook chicken to 74°C (165°F) in the thickest part: no pink meat and the juices run clear.",
-    "mince": "Cook minced meat to 71°C (160°F) with no pink left inside.",
-    "wholeMeat": "Cook whole cuts of pork and beef to at least 63°C (145°F), then rest for 3 minutes.",
-    "seafood": "Cook fish and shrimp to 63°C (145°F): the flesh turns opaque and flakes easily.",
-    "softEgg": "This dish can have soft or runny eggs. For young children, older adults, pregnant women or anyone unwell, cook the eggs until firm or use pasteurised eggs.",
-    "rareBeef": "Rare beef: buy fresh meat from a trusted shop and keep it cold. For young children, older adults, pregnant women or anyone unwell, cook the beef through to 63°C (145°F).",
-    "leftoverRice": "Cool leftover rice quickly, refrigerate it within 1 hour and use it within 1 day. Fry until steaming hot.",
-    "rawSprouts": "Raw bean sprouts can carry bacteria. Rinse them well; for young children, older adults, pregnant women or anyone unwell, blanch them first.",
-    "marinate": "Marinate in the fridge. Throw away marinade that touched raw meat, or boil it before using it as a sauce.",
-    "hygiene": "Wash your hands, and use separate boards and knives for raw meat and ready-to-eat food.",
-    "leftovers": "Refrigerate leftovers within 2 hours (1 hour on hot days) and reheat until steaming hot."
-  },
   "welcome": {
-    "languageTitle": "Welcome to Yumwell",
-    "languageHint": "Can’t decide what to eat? We’ll help, and keep it tasty and healthy. Pick your language.",
-    "cuisinesTitle": "What do you love to eat?",
-    "cuisinesHint": "Pick the cuisines for your wheel. You can change this anytime.",
-    "dietTitle": "Anything you avoid?",
-    "dietHint": "We’ll hide dishes with these ingredients. Always check labels if you have allergies.",
-    "remindersHint": "A dish idea before lunch and dinner",
+    "languageTitle": "Welcome to {{app}}",
+    "languageHint": "Small daily habits, done the friendly way. Pick your language.",
+    "remindersHint": "A gentle daily reminder",
     "next": "Next",
-    "start": "Let’s spin!"
+    "start": "Let’s go!"
   },
   "legal": {
     "contactInApp": "the contact address on the store page"
   },
   "feedback": {
     "title": "Feedback box",
-    "heading": "Help Yumwell grow!",
+    "heading": "Help {{app}} grow!",
     "subtitle": "Got an idea, found a bug or want a new dish? Leave us a note, we read every one.",
     "kindLabel": "What is it about?",
     "kinds": {
@@ -494,8 +191,17 @@
     "moodLabel": "How do you feel about the app?",
     "placeholder": "Write your note here…",
     "send": "Send note",
-    "privacy": "Your note opens in your email app. We only use it to improve Yumwell.",
+    "privacy": "Your note opens in your email app. We only use it to improve {{app}}.",
     "noEmail": "The feedback box is not set up yet.",
     "noMailApp": "No email app found. Write to us at {{email}}"
+  },
+  "home": {
+    "title": "Hello! 👋",
+    "hint": "This is where {{app}} lives. Every Wellbits app starts here."
+  },
+  "meals": {
+    "breakfast": "Breakfast",
+    "lunch": "Lunch",
+    "dinner": "Dinner"
   }
 }

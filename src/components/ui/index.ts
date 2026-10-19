@@ -1,6 +1,7 @@
 export * from './button'
 export * from './card'
 export * from './checkbox'
+export * from './chip'
 export * from './date-picker'
 export * from './divider'
 export * from './empty-state'

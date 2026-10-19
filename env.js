@@ -112,11 +112,12 @@ if (appEnv === 'production') {
 }
 
 /** Static app identity. Non-production builds get a suffix so all variants install side by side. */
+const brand = require('./brand.json')
 const BASE = {
-  name: 'Yumwell',
-  slug: 'homnayangi',
-  scheme: 'yumwell',
-  bundleId: 'com.khanhduc.yumwell',
+  name: brand.name,
+  slug: brand.slug,
+  scheme: brand.scheme,
+  bundleId: brand.package,
 }
 
 const VARIANTS = {

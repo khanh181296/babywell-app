@@ -3,11 +3,11 @@ import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Linking, Platform, TextInput, View } from 'react-native'
 
+import { BRAND } from '@/brand'
 import { toast } from '@/components/feedback'
 import { SubScreen } from '@/components/layout/sub-screen'
 import { Float } from '@/components/motion'
-import { Button, Text } from '@/components/ui'
-import { Chip } from '@/features/recipes'
+import { Button, Chip, Text } from '@/components/ui'
 import { Env } from '@/lib/env'
 import { useThemeColors } from '@/lib/theme'
 
@@ -34,8 +34,8 @@ export default function FeedbackScreen() {
       return
     }
     const version = `${Application.nativeApplicationVersion ?? '-'} (${Application.nativeBuildVersion ?? '-'})`
-    const subject = `Yumwell – ${t(`feedback.kinds.${kind}`)} ${mood}`
-    const body = `${note.trim()}\n\n—\nYumwell ${version} · ${Platform.OS} ${Platform.Version}`
+    const subject = `${BRAND.name} – ${t(`feedback.kinds.${kind}`)} ${mood}`
+    const body = `${note.trim()}\n\n—\n${BRAND.name} ${version} · ${Platform.OS} ${Platform.Version}`
     const url = `mailto:${Env.SUPPORT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
     try {
       await Linking.openURL(url)

@@ -1,49 +1,37 @@
-# Yumwell – Điều khoản sử dụng
+# {{APP}} – Điều khoản sử dụng
 
-_Cập nhật: 2026-10-19_
+_Cập nhật lần cuối: {{DATE}}_
 
-Khi dùng Yumwell ("ứng dụng"), bạn đồng ý với các điều khoản này. Nếu không đồng ý, vui lòng không sử dụng ứng dụng.
+Khi dùng {{APP}}, bạn đồng ý với các điều khoản này.
 
-## Ứng dụng là gì
+## Sử dụng ứng dụng
 
-Yumwell giúp bạn quyết định hôm nay ăn gì, đưa ra công thức nấu tại nhà, thực đơn tuần, gợi ý từ tủ lạnh và ước tính calo. Công thức do chúng tôi tự viết sau khi tham khảo nhiều nguồn nấu ăn, chỉ mang tính hướng dẫn nấu ăn tại nhà.
+{{APP}} dành cho mục đích cá nhân, phi thương mại. Không lạm dụng, cố tình phá hoại hay sao chép nội dung để làm sản phẩm cạnh tranh.
 
-## Không phải lời khuyên y tế hay dinh dưỡng
+## Sức khoẻ và an toàn
 
-Calo gợi ý, số liệu dinh dưỡng, BMI và gợi ý bữa ăn chỉ là **ước tính để tham khảo**, không phải lời khuyên y tế, dinh dưỡng hay sức khoẻ, và ứng dụng không phải thiết bị y tế. Hãy hỏi bác sĩ hoặc chuyên gia dinh dưỡng trước khi thay đổi chế độ ăn, nhất là khi đang mang thai, có bệnh lý, rối loạn ăn uống hoặc dưới 18 tuổi. Bố mẹ chịu trách nhiệm với thông tin mình nhập cho con.
+Mọi thông tin về sức khoẻ, dinh dưỡng hay vận động trong ứng dụng chỉ là hướng dẫn chung, không phải lời khuyên y tế. Hãy hỏi bác sĩ hoặc chuyên gia trước khi thay đổi chế độ ăn, tập luyện hay chăm sóc sức khoẻ, nhất là khi bạn đang mang thai, có bệnh lý hoặc chăm sóc trẻ nhỏ.
 
-## Nấu ăn, dị ứng và an toàn thực phẩm
+## Nội dung
 
-Bạn tự chịu trách nhiệm về cách nấu và những gì mình ăn. Nếu bị dị ứng hoặc không dung nạp thực phẩm, hãy luôn kiểm tra nhãn nguyên liệu và sản phẩm; tính năng ẩn món theo nguyên liệu chỉ để tiện lợi và có thể bỏ sót thành phần trong nước sốt hay đồ đóng gói. Hãy làm theo nhiệt độ nấu an toàn và mẹo vệ sinh trong app, dùng nhiệt kế khi có thể, và đặc biệt cẩn thận khi nấu cho trẻ nhỏ, người già, bà bầu hoặc người đang ốm. Cẩn thận với dao, dầu nóng và lửa.
+Chữ, thiết kế, biểu tượng và âm thanh trong ứng dụng thuộc về Wellbits Studio hoặc được dùng theo giấy phép (xem Cài đặt → Giấy phép mã nguồn mở).
 
-## Nội dung của bạn
+## Quảng cáo và mua hàng
 
-Món bạn tự thêm, danh sách và cài đặt chỉ nằm trên điện thoại của bạn. Bạn chịu trách nhiệm về nội dung mình thêm và những gì mình chọn chia sẻ.
-
-## Quảng cáo và dịch vụ khác
-
-Bản miễn phí hiển thị quảng cáo của Google AdMob; gợi ý theo thời tiết (tuỳ chọn) dùng dữ liệu của MET Norway. Các dịch vụ này có điều khoản và chính sách riêng. Chúng tôi không chịu trách nhiệm về nội dung quảng cáo hay các trang web bên thứ ba.
-
-## Nội dung của chúng tôi
-
-Chữ, công thức theo cách chúng tôi viết, thiết kế, âm thanh và mã nguồn của ứng dụng thuộc về chúng tôi hoặc bên cấp phép. Bạn được dùng cho việc nấu ăn cá nhân, phi thương mại. Vui lòng không sao chép, bán lại hay đăng lại. Các thành phần mã nguồn mở được liệt kê tại Cài đặt → Giấy phép mã nguồn mở theo giấy phép riêng của chúng.
+Bản miễn phí có quảng cáo. {{APP}} Plus bỏ quảng cáo; việc mua và hoàn tiền theo quy định của Google Play hoặc App Store.
 
 ## Không bảo đảm
 
-Ứng dụng được cung cấp "nguyên trạng". Chúng tôi cố gắng giữ công thức, bản dịch và số liệu chính xác nhưng không thể cam kết luôn đúng, đầy đủ hay luôn hoạt động.
+Ứng dụng được cung cấp "nguyên trạng". Chúng tôi cố gắng giữ ứng dụng chính xác và hoạt động ổn định nhưng không thể cam kết luôn không có lỗi.
 
 ## Giới hạn trách nhiệm
 
-Trong phạm vi pháp luật cho phép, chúng tôi không chịu trách nhiệm về thiệt hại gián tiếp, hay bệnh tật, thương tích, phản ứng dị ứng hoặc tổn thất phát sinh từ việc nấu, ăn hoặc dựa vào thông tin trong ứng dụng. Điều khoản này không hạn chế các quyền của người tiêu dùng mà pháp luật không cho phép loại trừ.
+Trong phạm vi pháp luật cho phép, Wellbits Studio không chịu trách nhiệm cho thiệt hại gián tiếp phát sinh từ việc dùng ứng dụng.
 
 ## Thay đổi
 
-Chúng tôi có thể cập nhật ứng dụng và các điều khoản này. Ngày ở đầu trang cho biết phiên bản mới nhất; tiếp tục sử dụng nghĩa là bạn chấp nhận điều khoản đã cập nhật.
-
-## Luật áp dụng
-
-Điều khoản này tuân theo pháp luật Việt Nam, không ảnh hưởng đến các quyền bắt buộc của người tiêu dùng nơi bạn sinh sống.
+Chúng tôi có thể cập nhật điều khoản. Ngày ở đầu trang là phiên bản mới nhất.
 
 ## Liên hệ
 
-Câu hỏi về điều khoản: **[CONTACT EMAIL]**
+[CONTACT EMAIL]

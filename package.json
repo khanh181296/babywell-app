@@ -1,5 +1,5 @@
 {
-  "name": "homnayangi",
+  "name": "wellbits-app",
   "main": "index.ts",
   "version": "1.0.0",
   "dependencies": {
@@ -32,7 +32,6 @@
     "expo-linear-gradient": "~57.0.2",
     "expo-linking": "~57.0.13",
     "expo-localization": "~57.0.2",
-    "expo-location": "~57.0.21",
     "expo-notifications": "~57.0.23",
     "expo-router": "~57.0.28",
     "expo-secure-store": "~57.0.4",
@@ -52,7 +51,6 @@
     "react-hook-form": "^7.89.0",
     "react-i18next": "^17.0.16",
     "react-native": "0.86.3",
-    "react-native-android-widget": "0.22.1",
     "react-native-css-interop": "0.2.7",
     "react-native-gesture-handler": "~2.32.0",
     "react-native-google-mobile-ads": "^17.2.0",
@@ -124,7 +122,9 @@
     "rename": "node scripts/rename.js",
     "e2e": "maestro test .maestro",
     "build:e2e": "eas build --profile e2e --platform all",
-    "e2e:dev": "maestro test .maestro -e DEV_CLIENT_URL=expobase-dev://expo-development-client/?url=http%3A%2F%2Flocalhost%3A8082"
+    "e2e:dev": "maestro test .maestro -e DEV_CLIENT_URL=expobase-dev://expo-development-client/?url=http%3A%2F%2Flocalhost%3A8082",
+    "new-app": "node tools/new-app.mjs",
+    "icons": "node tools/icons.mjs"
   },
   "private": true,
   "packageManager": "pnpm@10.34.6",

@@ -4,7 +4,7 @@ import { createJSONStorage, persist } from 'zustand/middleware'
 import { zustandStorage } from '@/lib/storage'
 
 /**
- * Yumwell Plus entitlement. Billing is connected once the product exists in
+ * Plus entitlement. Billing is connected once the product exists in
  * Play Console / App Store Connect; until then `purchase` explains it is coming soon.
  */
 export const usePremium = create<{ plus: boolean; setPlus: (value: boolean) => void }>()(

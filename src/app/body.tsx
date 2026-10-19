@@ -4,7 +4,7 @@ import { View } from 'react-native'
 
 import { SubScreen } from '@/components/layout/sub-screen'
 import { CountUp, Float } from '@/components/motion'
-import { Button, Card, Divider, Input, SegmentedControl, Text } from '@/components/ui'
+import { Button, Card, Chip, Divider, Input, SegmentedControl, Text } from '@/components/ui'
 import {
   ACTIVITIES,
   type Activity,
@@ -22,13 +22,14 @@ import {
   kgFromPounds,
   macros,
   mealCalories,
+  MEALS,
   poundsFromKg,
   type Sex,
   useHealthProfile,
   waterLitres,
 } from '@/features/health'
-import { Chip, MEALS, useDisplayPrefs } from '@/features/recipes'
 import { analytics } from '@/lib/analytics'
+import { useDisplayPrefs } from '@/lib/units'
 
 const ACTIVITY_EMOJI: Record<Activity, string> = {
   sedentary: '🛋️',

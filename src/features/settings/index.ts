@@ -1,6 +1,6 @@
 export { AboutSection } from './components/about-section'
 export { AppearanceSection } from './components/appearance-section'
-export { FoodSection } from './components/food-section'
+export { GeneralSection } from './components/general-section'
 export { LanguageItem } from './components/language-item'
 export { PrivacyItem } from './components/privacy-item'
 export { RemindersItem } from './components/reminders-item'

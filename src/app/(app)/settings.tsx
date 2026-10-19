@@ -4,7 +4,7 @@ import { Card, Divider, Screen, Text } from '@/components/ui'
 import {
   AboutSection,
   AppearanceSection,
-  FoodSection,
+  GeneralSection,
   LanguageItem,
   PrivacyItem,
   RemindersItem,
@@ -16,7 +16,7 @@ export default function SettingsScreen() {
   return (
     <Screen scroll contentClassName="gap-4">
       <Text variant="h1">{t('settings.title')}</Text>
-      <FoodSection />
+      <GeneralSection />
       <AppearanceSection />
       <Card>
         <LanguageItem />

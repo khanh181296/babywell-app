@@ -17,192 +17,8 @@
     "servings_other": "{{count}}人分"
   },
   "tabs": {
-    "today": "今日",
-    "explore": "さがす",
-    "saved": "保存済み",
-    "settings": "設定",
-    "plan": "献立"
-  },
-  "meals": {
-    "breakfast": "朝ごはん",
-    "lunch": "昼ごはん",
-    "dinner": "夜ごはん"
-  },
-  "cuisines": {
-    "all": "すべて",
-    "vietnamese": "ベトナム",
-    "chinese": "中華",
-    "korean": "韓国",
-    "japanese": "和食",
-    "thai": "タイ",
-    "western": "洋食"
-  },
-  "dishTypes": {
-    "noodles": "麺",
-    "rice": "ごはんもの",
-    "soup": "スープ・汁物",
-    "main": "おかず",
-    "salad": "サラダ",
-    "snack": "軽食"
-  },
-  "difficulty": {
-    "1": "かんたん",
-    "2": "ふつう",
-    "3": "むずかしい"
-  },
-  "units": {
-    "g": "g",
-    "ml": "ml",
-    "piece": "",
-    "tbsp": "大さじ",
-    "tsp": "小さじ",
-    "clove": "かけ",
-    "stalk": "本",
-    "bunch": "束",
-    "slice": "枚",
-    "cup": "カップ",
-    "pinch": "ひとつまみ",
-    "toTaste": "適量",
-    "oz": "oz",
-    "lb": "lb",
-    "flOz": "fl oz"
-  },
-  "today": {
-    "greeting": {
-      "morning": "おはようございます",
-      "afternoon": "こんにちは",
-      "evening": "こんばんは"
-    },
-    "question": {
-      "breakfast": "朝ごはん、何にする？",
-      "lunch": "お昼、何にする？",
-      "dinner": "夜ごはん、何にする？"
-    },
-    "spin": "回す！",
-    "spinAgain": "もう一回",
-    "spinsLeft_other": "今日の無料ルーレット：残り{{count}}回",
-    "outOfSpins": "今日の無料ルーレットを使い切りました",
-    "watchAd": "短い広告を見て{{count}}回追加",
-    "adUnavailable": "現在、広告がありません。少し時間をおいてお試しください。",
-    "vegetarian": "ベジタリアン",
-    "quick": "30分以内",
-    "noMatch": "条件に合う料理がありません。別の国や食事を選んでみてください。",
-    "seeRecipe": "レシピを見る",
-    "tapToSpin": "ボタンを押して、今日のごはんを運まかせで決めよう",
-    "fridgeTitle": "冷蔵庫に何がある？",
-    "fridgeSubtitle": "ある材料を選ぶと料理を探します",
-    "shoppingTitle": "買い物リスト",
-    "shoppingSubtitle_other": "買うもの{{count}}点",
-    "lazy": "ずぼらモード",
-    "weather": {
-      "cold": "外は{{temp}}°、温かい料理を優先",
-      "hot": "外は{{temp}}°、さっぱり料理を優先",
-      "mild": "外は{{temp}}°、何でも合います"
-    },
-    "whoIsEating": "今日は誰が食べる？",
-    "me": "わたし",
-    "occasionCta": "料理を見る",
-    "planTitle": "1週間の献立",
-    "planSubtitle": "7日分の朝・昼・夜",
-    "notForMe": "好みじゃない"
-  },
-  "recipe": {
-    "ingredients": "材料",
-    "steps": "作り方",
-    "people": "人数",
-    "startCooking": "料理をはじめる",
-    "addMissing": "買い物リストに追加",
-    "addedToShopping_other": "買い物リストに{{count}}点追加しました",
-    "marinate": "+ 下準備{{time}}",
-    "favoriteAdded": "お気に入りに保存しました",
-    "favoriteRemoved": "お気に入りから削除しました",
-    "notFound": "このレシピは見つかりません。",
-    "translationNote": "翻訳が完了するまで、作り方は英語で表示されます。",
-    "kcal": "1人分 約{{count, number}} kcal",
-    "share": "シェア",
-    "shareMessage": "{{name}} 🍽️ 今日なに食べる？Yumwellで見つけたよ",
-    "edit": "編集",
-    "delete": "料理を削除",
-    "deleteConfirm": "この料理を削除しますか？",
-    "myDish": "マイ料理",
-    "readAloud": "読み上げ",
-    "dislike": "好みじゃない",
-    "dislikeAdded": "ルーレット、献立、通知から非表示にしました。食事制限の画面で元に戻せます。",
-    "dislikeRemoved": "再び表示します"
-  },
-  "cook": {
-    "step": "ステップ {{current}}/{{total}}",
-    "previous": "前へ",
-    "next": "次のステップ",
-    "finish": "完成",
-    "startTimer": "タイマー開始",
-    "pauseTimer": "一時停止",
-    "resetTimer": "リセット",
-    "timerDone": "時間です！",
-    "doneTitle": "めしあがれ！🎉",
-    "doneMessage": "{{name}}が完成しました。履歴に保存しました。",
-    "exit": "料理モードを終了しますか？",
-    "exitMessage": "このレシピの進み具合は保存されません。",
-    "readAloud": "読み上げ",
-    "stopReading": "停止"
-  },
-  "fridge": {
-    "title": "冷蔵庫に何がある？",
-    "subtitle": "手元にある材料を選んでください。塩・砂糖・油・にんにくなどの基本はあるものとします。",
-    "search": "材料を検索",
-    "selected_other": "{{count}}個選択中",
-    "find": "料理を探す",
-    "groups": {
-      "protein": "肉・魚・卵",
-      "vegetable": "野菜・果物",
-      "staple": "米・麺など",
-      "dairy": "乳製品",
-      "seasoning": "ソース・調味料"
-    },
-    "readyToCook": "すぐ作れる",
-    "almost": "あと少し",
-    "missing": "足りないもの：{{items}}",
-    "resultsTitle": "作れる料理",
-    "noResults": "まだ合う料理がありません。材料をもう少し追加してください。",
-    "pickPrompt": "材料を1つ以上選んでください",
-    "urgentHint": "材料を長押しすると ⏰ 早めに使う に設定できます。その材料を使う料理が先に表示されます。",
-    "usesUp": "⏰ 使い切り：{{items}}"
-  },
-  "explore": {
-    "title": "さがす",
-    "search": "料理を検索",
-    "count_other": "{{count}}品",
-    "empty": "料理が見つかりません"
-  },
-  "saved": {
-    "title": "保存済み",
-    "favorites": "お気に入り",
-    "history": "最近作った料理",
-    "emptyFavorites": "レシピのハートをタップするとここに保存されます",
-    "emptyHistory": "作った料理がここに表示されます",
-    "streak_other": "🔥 {{count}}日連続で料理中",
-    "streakNone": "今日料理して連続記録をはじめよう",
-    "badgesTitle": "バッジ",
-    "badges": {
-      "firstDish": "はじめての料理",
-      "streak3": "3日連続",
-      "streak7": "7日連続",
-      "dishes10": "10品",
-      "days30": "料理した日 30日",
-      "worldTour": "6か国の料理制覇"
-    },
-    "badgeEarned": "新しいバッジ：{{name}} {{emoji}}",
-    "myDishes": "マイ料理",
-    "addDish": "マイ料理を追加"
-  },
-  "shopping": {
-    "search": "材料を検索・追加",
-    "quickHint": "クイック追加",
-    "addHint": "タップしてリストに追加",
-    "title": "買い物リスト",
-    "empty": "リストは空です。上で材料を入力するか、クイック追加をタップするか、レシピから足りない材料を追加しましょう。",
-    "clearChecked": "チェック済みを削除",
-    "clearAll": "リストを空にする"
+    "home": "ホーム",
+    "settings": "設定"
   },
   "settings": {
     "title": "設定",
@@ -220,21 +36,14 @@
     "remindersDenied": "通知がオフです。端末の設定でオンにしてください。",
     "privacy": "広告のプライバシー設定",
     "disclaimer": "レシピは家庭料理の参考です。アレルギーに注意し、肉や卵は十分に加熱してください。",
-    "food": "食の好み",
-    "diet": "わたしの食事制限",
-    "household": "家族",
     "units": "単位",
     "unitsMetric": "メートル法（g、ml）",
     "unitsUs": "米国式（oz、カップ）",
-    "weather": "天気に合わせた提案",
-    "weatherHint": "おおよその位置情報を使います",
-    "weatherDenied": "位置情報がオフです。端末の設定でオンにしてください。",
-    "premium": "Yumwell Plus",
+    "premium": "{{app}} Plus",
     "body": "わたしのカロリー",
     "music": "BGM",
     "musicHint": "国ごとのちいさなメロディー",
     "effects": "効果音",
-    "weatherSource": "天気データ：{{source}}",
     "licenses": "オープンソースライセンス",
     "licensesHint": "このアプリは以下のライブラリと素材で作られています。作者の皆さまに感謝します。",
     "privacyPolicy": "プライバシーポリシー",
@@ -244,13 +53,8 @@
     "deleteDataMessage": "この端末に保存されたお気に入り、履歴、献立、リスト、カロリー情報、設定が削除されます。元に戻せません。"
   },
   "reminders": {
-    "lunchTitle": "お昼、何にする？🍜",
-    "lunchBody": "ルーレットを回して数秒で決めよう。",
-    "dinnerTitle": "夜ごはん、何にする？🍲",
-    "dinnerBody": "迷ったらルーレットにおまかせ。",
-    "lunchDish": "お昼は{{name}}はいかが？🍜",
-    "dinnerDish": "夜ごはんは{{name}}はいかが？🍲",
-    "dishBody": "約{{minutes}}分でできます。タップしてレシピを見る。"
+    "title": "{{app}} ✨",
+    "body": "今日の時間です。タップして開きましょう。"
   },
   "validation": {
     "required": "必須項目です"
@@ -276,87 +80,8 @@
     "restart": "再起動",
     "later": "あとで"
   },
-  "occasions": {
-    "lunarNewYear": {
-      "title": "旧正月のごちそう",
-      "subtitle": "家族で囲む料理"
-    },
-    "ramadan": {
-      "title": "ラマダンのイフタール",
-      "subtitle": "豚肉・アルコールなしのハラール向け料理"
-    },
-    "valentine": {
-      "title": "バレンタインディナー",
-      "subtitle": "ふたりで特別な料理を"
-    },
-    "christmas": {
-      "title": "クリスマスの食卓",
-      "subtitle": "ホリデーにぴったりのあったか料理"
-    }
-  },
-  "plan": {
-    "title": "1週間の献立",
-    "subtitle": "食事制限や家族に合わせて、7日分の朝・昼・夜を考えます。",
-    "generate": "今週の献立を作る",
-    "regenerate": "新しい献立",
-    "addAll": "今週の材料を買い物リストに追加",
-    "today": "今日",
-    "swap": "別の料理に変える",
-    "empty": "まだ献立がありません",
-    "dayKcal": "1日 約{{count, number}} kcal",
-    "dayOfTarget": "≈ {{count, number}} / {{target, number}} kcal"
-  },
-  "newRecipe": {
-    "title": "マイ料理を追加",
-    "editTitle": "マイ料理を編集",
-    "name": "料理名",
-    "namePlaceholder": "おばあちゃんのチャーハン",
-    "emoji": "アイコン",
-    "cuisine": "ジャンル",
-    "meals": "合う食事",
-    "minutes": "調理時間（分）",
-    "ingredients": "材料",
-    "ingredientsHint": "1行に1つ（例：卵 2個）",
-    "steps": "作り方",
-    "stepsHint": "1行に1ステップ",
-    "vegetarian": "ベジタリアン",
-    "spicy": "辛い",
-    "save": "料理を保存",
-    "nameRequired": "料理名を入力してください",
-    "mealRequired": "食事を1つ以上選んでください"
-  },
-  "diet": {
-    "title": "食べないもの",
-    "hint": "ルーレット、献立、冷蔵庫から除外されます。調味料も含みます（ナンプラーは魚介、醤油には小麦）。",
-    "tags": {
-      "pork": "豚肉",
-      "beef": "牛肉",
-      "poultry": "鶏肉・鳥類",
-      "seafood": "魚・魚介",
-      "egg": "卵",
-      "dairy": "乳製品",
-      "peanut": "ピーナッツ",
-      "gluten": "グルテン",
-      "alcohol": "アルコール（ワイン、みりん）"
-    },
-    "noSpicy": "辛いもの",
-    "halal": "ハラール：豚肉とアルコールを選択",
-    "hiddenTitle": "非表示の料理",
-    "hiddenHint": "料理をタップすると再表示します。"
-  },
-  "household": {
-    "title": "家族",
-    "hint": "料理を作る相手を追加しましょう。今日の画面で食べる人を選ぶと、食べられない料理をルーレットから外します。",
-    "add": "メンバーを追加",
-    "name": "名前",
-    "avoid": "食べないもの",
-    "noSpicy": "辛いものNG",
-    "delete": "削除",
-    "deleteConfirm": "{{name}}を削除しますか？",
-    "empty": "まだメンバーがいません"
-  },
   "premium": {
-    "title": "Yumwell Plus",
+    "title": "{{app}} Plus",
     "subtitle": "小さなインディーアプリを応援して、広告なしで料理を。",
     "benefits": {
       "noAds": "広告なし",
@@ -368,10 +93,6 @@
     "comingSoon": "Plusはストア公開後に利用できます。お待ちいただきありがとうございます！",
     "active": "Plusメンバーです 💛",
     "unlimited": "Plusならルーレット無制限"
-  },
-  "widget": {
-    "title": "今日のごはん",
-    "tap": "タップして回す"
   },
   "body": {
     "title": "わたしのカロリー",
@@ -445,37 +166,19 @@
     "growing": "成長期",
     "growingHint": "元気に育つためのエネルギー"
   },
-  "safety": {
-    "title": "安全においしく",
-    "poultry": "鶏肉は一番厚い部分が74°Cになるまで加熱し、赤みがなく肉汁が透明になるまで火を通しましょう。",
-    "mince": "ひき肉は中心まで71°Cに加熱し、赤みが残らないようにしましょう。",
-    "wholeMeat": "豚肉や牛肉のかたまりは63°C以上に加熱し、3分休ませましょう。",
-    "seafood": "魚やえびは63°Cまで加熱。身が白く不透明になり、ほぐれやすくなります。",
-    "softEgg": "この料理は半熟卵になることがあります。小さな子ども、高齢の方、妊娠中の方、体調の悪い方は、卵をしっかり加熱するか殺菌卵を使いましょう。",
-    "rareBeef": "レアの牛肉：信頼できるお店で新鮮な肉を買い、冷やして保存しましょう。小さな子ども、高齢の方、妊娠中の方、体調の悪い方は63°Cまで加熱しましょう。",
-    "leftoverRice": "残りご飯は手早く冷まして1時間以内に冷蔵し、1日以内に使いましょう。湯気が立つまでしっかり炒めます。",
-    "rawSprouts": "生のもやしは菌がつきやすい食材です。よく洗い、小さな子ども、高齢の方、妊娠中の方、体調の悪い方はゆでてから食べましょう。",
-    "marinate": "漬け込みは冷蔵庫で。生肉に触れた漬けだれは捨てるか、加熱してからソースに使いましょう。",
-    "hygiene": "手を洗い、生肉と加熱済みの食品でまな板と包丁を分けましょう。",
-    "leftovers": "残り物は2時間以内（暑い日は1時間以内）に冷蔵し、湯気が立つまで温め直しましょう。"
-  },
   "welcome": {
-    "languageTitle": "Yumwellへようこそ",
-    "languageHint": "何を食べるか迷ったら、おいしく健康に選ぶお手伝いをします。言語を選んでください。",
-    "cuisinesTitle": "どんな料理が好きですか？",
-    "cuisinesHint": "ルーレットに入れる料理のジャンルを選びましょう。いつでも変更できます。",
-    "dietTitle": "避けたい食材はありますか？",
-    "dietHint": "これらの食材を使う料理は表示しません。アレルギーがある方は必ず表示を確認してください。",
-    "remindersHint": "昼ごはんと夜ごはんの前にメニューを提案",
+    "languageTitle": "{{app}}へようこそ",
+    "languageHint": "毎日の小さな習慣を、やさしく。言語を選んでください。",
+    "remindersHint": "毎日のやさしいリマインダー",
     "next": "次へ",
-    "start": "回してみよう！"
+    "start": "はじめよう！"
   },
   "legal": {
     "contactInApp": "ストアページの連絡先"
   },
   "feedback": {
     "title": "ご意見箱",
-    "heading": "Yumwellを一緒に育てよう！",
+    "heading": "{{app}}を一緒に育てよう！",
     "subtitle": "アイデアやバグ、追加してほしい料理はありますか？メモを送ってください。全部読みます。",
     "kindLabel": "内容",
     "kinds": {
@@ -487,8 +190,17 @@
     "moodLabel": "アプリの感想は？",
     "placeholder": "ここにメモを書いてください…",
     "send": "メモを送る",
-    "privacy": "メモはメールアプリで開きます。Yumwellの改善にのみ使います。",
+    "privacy": "メモはメールアプリで開きます。{{app}}の改善にのみ使います。",
     "noEmail": "ご意見箱はまだ設定されていません。",
     "noMailApp": "メールアプリが見つかりません。{{email}} までお送りください"
+  },
+  "home": {
+    "title": "こんにちは！👋",
+    "hint": "ここが{{app}}のおうちです。Wellbitsのアプリはここから始まります。"
+  },
+  "meals": {
+    "breakfast": "朝ごはん",
+    "lunch": "昼ごはん",
+    "dinner": "夜ごはん"
   }
 }

@@ -1,4 +1,5 @@
-import type { Meal } from '@/features/recipes'
+export type Meal = 'breakfast' | 'lunch' | 'dinner'
+export const MEALS: Meal[] = ['breakfast', 'lunch', 'dinner']
 
 export type Sex = 'female' | 'male'
 export type Activity = 'sedentary' | 'light' | 'moderate' | 'active' | 'veryActive'

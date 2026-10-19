@@ -17,192 +17,8 @@
     "servings_other": "{{count}} 人份"
   },
   "tabs": {
-    "today": "今天",
-    "explore": "发现",
-    "saved": "收藏",
-    "settings": "设置",
-    "plan": "菜单"
-  },
-  "meals": {
-    "breakfast": "早餐",
-    "lunch": "午餐",
-    "dinner": "晚餐"
-  },
-  "cuisines": {
-    "all": "全部",
-    "vietnamese": "越南菜",
-    "chinese": "中餐",
-    "korean": "韩餐",
-    "japanese": "日料",
-    "thai": "泰餐",
-    "western": "西餐"
-  },
-  "dishTypes": {
-    "noodles": "面食",
-    "rice": "饭类",
-    "soup": "汤",
-    "main": "主菜",
-    "salad": "沙拉",
-    "snack": "小吃"
-  },
-  "difficulty": {
-    "1": "简单",
-    "2": "中等",
-    "3": "有挑战"
-  },
-  "units": {
-    "g": "克",
-    "ml": "毫升",
-    "piece": "",
-    "tbsp": "汤匙",
-    "tsp": "茶匙",
-    "clove": "瓣",
-    "stalk": "根",
-    "bunch": "把",
-    "slice": "片",
-    "cup": "杯",
-    "pinch": "撮",
-    "toTaste": "适量",
-    "oz": "盎司",
-    "lb": "磅",
-    "flOz": "液盎司"
-  },
-  "today": {
-    "greeting": {
-      "morning": "早上好",
-      "afternoon": "下午好",
-      "evening": "晚上好"
-    },
-    "question": {
-      "breakfast": "早餐吃什么？",
-      "lunch": "午饭吃什么？",
-      "dinner": "晚饭吃什么？"
-    },
-    "spin": "转一转！",
-    "spinAgain": "再转一次",
-    "spinsLeft_other": "今天还剩 {{count}} 次免费转盘",
-    "outOfSpins": "今天的免费次数已用完",
-    "watchAd": "看一段短广告，再得 {{count}} 次",
-    "adUnavailable": "暂时没有广告，请稍后再试。",
-    "vegetarian": "素食",
-    "quick": "30 分钟以内",
-    "noMatch": "没有符合条件的菜。换个菜系或餐次试试吧。",
-    "seeRecipe": "查看做法",
-    "tapToSpin": "点一下按钮，让转盘帮你决定吃什么",
-    "fridgeTitle": "冰箱里有什么？",
-    "fridgeSubtitle": "选出现有食材，帮你找菜",
-    "shoppingTitle": "购物清单",
-    "shoppingSubtitle_other": "要买 {{count}} 样",
-    "lazy": "懒人模式",
-    "weather": {
-      "cold": "外面 {{temp}}°，优先暖身的菜",
-      "hot": "外面 {{temp}}°，优先清爽的菜",
-      "mild": "外面 {{temp}}°，吃什么都合适"
-    },
-    "whoIsEating": "今天谁吃饭？",
-    "me": "我",
-    "occasionCta": "看看菜品",
-    "planTitle": "一周菜单",
-    "planSubtitle": "7 天的早餐、午餐和晚餐",
-    "notForMe": "不合我口味"
-  },
-  "recipe": {
-    "ingredients": "食材",
-    "steps": "做法",
-    "people": "人数",
-    "startCooking": "开始做菜",
-    "addMissing": "加入购物清单",
-    "addedToShopping_other": "已将 {{count}} 样加入购物清单",
-    "marinate": "+ 提前准备 {{time}}",
-    "favoriteAdded": "已收藏",
-    "favoriteRemoved": "已取消收藏",
-    "notFound": "找不到这道菜。",
-    "translationNote": "在翻译完成前，做法会以英文显示。",
-    "kcal": "每份约 {{count}} 千卡",
-    "share": "分享",
-    "shareMessage": "{{name}} 🍽️ 今天吃什么？用 Yumwell 找到的",
-    "edit": "编辑",
-    "delete": "删除菜品",
-    "deleteConfirm": "删除这道菜？",
-    "myDish": "我的菜",
-    "readAloud": "朗读",
-    "dislike": "不合口味",
-    "dislikeAdded": "已从转盘、菜单和提醒中隐藏，可在“我的饮食禁忌”中恢复。",
-    "dislikeRemoved": "已重新显示"
-  },
-  "cook": {
-    "step": "第 {{current}} 步，共 {{total}} 步",
-    "previous": "上一步",
-    "next": "下一步",
-    "finish": "完成",
-    "startTimer": "开始计时",
-    "pauseTimer": "暂停",
-    "resetTimer": "重置",
-    "timerDone": "时间到！",
-    "doneTitle": "开饭啦！🎉",
-    "doneMessage": "你做好了{{name}}，已保存到记录中。",
-    "exit": "退出烹饪模式？",
-    "exitMessage": "这道菜的进度不会被保存。",
-    "readAloud": "朗读",
-    "stopReading": "停止"
-  },
-  "fridge": {
-    "title": "冰箱里有什么？",
-    "subtitle": "选出你现有的食材。盐、糖、油、蒜等基础调料默认已有。",
-    "search": "搜索食材",
-    "selected_other": "已选 {{count}} 样",
-    "find": "找菜",
-    "groups": {
-      "protein": "肉、鱼、蛋",
-      "vegetable": "蔬菜水果",
-      "staple": "米面等主食",
-      "dairy": "奶制品",
-      "seasoning": "酱料调味"
-    },
-    "readyToCook": "马上能做",
-    "almost": "差一点点",
-    "missing": "还缺：{{items}}",
-    "resultsTitle": "你可以做的菜",
-    "noResults": "暂时没有合适的菜，再多选几样食材吧。",
-    "pickPrompt": "至少选择一样食材来查看菜品",
-    "urgentHint": "长按食材可标记 ⏰ 尽快用掉，用到它的菜会排在前面。",
-    "usesUp": "⏰ 用掉：{{items}}"
-  },
-  "explore": {
-    "title": "发现",
-    "search": "搜索菜品",
-    "count_other": "{{count}} 道菜",
-    "empty": "没有找到菜品"
-  },
-  "saved": {
-    "title": "收藏",
-    "favorites": "我的收藏",
-    "history": "最近做过",
-    "emptyFavorites": "点一下菜谱上的爱心即可收藏到这里",
-    "emptyHistory": "你做过的菜会显示在这里",
-    "streak_other": "🔥 连续做饭 {{count}} 天",
-    "streakNone": "今天做一道菜，开始连续记录",
-    "badgesTitle": "徽章",
-    "badges": {
-      "firstDish": "第一道菜",
-      "streak3": "连续 3 天",
-      "streak7": "连续 7 天",
-      "dishes10": "10 道菜",
-      "days30": "做饭 30 天",
-      "worldTour": "6 种菜系全尝遍"
-    },
-    "badgeEarned": "新徽章：{{name}} {{emoji}}",
-    "myDishes": "我的菜",
-    "addDish": "添加我的菜"
-  },
-  "shopping": {
-    "search": "搜索或添加食材",
-    "quickHint": "快速添加",
-    "addHint": "点击加入清单",
-    "title": "购物清单",
-    "empty": "清单是空的。在上方输入食材、点击快速添加，或从菜谱里加入缺少的食材。",
-    "clearChecked": "删除已勾选",
-    "clearAll": "清空清单"
+    "home": "首页",
+    "settings": "设置"
   },
   "settings": {
     "title": "设置",
@@ -220,21 +36,14 @@
     "remindersDenied": "通知已关闭，请在手机设置中开启。",
     "privacy": "广告隐私选项",
     "disclaimer": "菜谱仅供家庭烹饪参考。请注意过敏原，肉类和蛋类请彻底煮熟。",
-    "food": "饮食偏好",
-    "diet": "我的饮食",
-    "household": "家人",
     "units": "单位",
     "unitsMetric": "公制（克、毫升）",
     "unitsUs": "美制（盎司、杯）",
-    "weather": "根据天气推荐",
-    "weatherHint": "使用你的大致位置",
-    "weatherDenied": "位置权限已关闭，请在手机设置中开启。",
-    "premium": "Yumwell Plus",
+    "premium": "{{app}} Plus",
     "body": "我的卡路里",
     "music": "背景音乐",
     "musicHint": "每个国家的小旋律",
     "effects": "音效",
-    "weatherSource": "天气数据：{{source}}",
     "licenses": "开源许可",
     "licensesHint": "本应用使用了以下库和资源，感谢作者。",
     "privacyPolicy": "隐私政策",
@@ -244,13 +53,8 @@
     "deleteDataMessage": "这会从本机删除你的收藏、记录、菜单、清单、热量资料和设置，且无法恢复。"
   },
   "reminders": {
-    "lunchTitle": "午饭吃什么？🍜",
-    "lunchBody": "转一下转盘，几秒钟就决定。",
-    "dinnerTitle": "晚饭吃什么？🍲",
-    "dinnerBody": "不知道做什么？让转盘帮你选。",
-    "lunchDish": "午餐推荐：{{name}} 🍜",
-    "dinnerDish": "晚餐推荐：{{name}} 🍲",
-    "dishBody": "大约{{minutes}}分钟就好，点开看做法。"
+    "title": "{{app}} ✨",
+    "body": "你的每日时刻到了，点击打开。"
   },
   "validation": {
     "required": "此项为必填"
@@ -276,87 +80,8 @@
     "restart": "重启",
     "later": "稍后"
   },
-  "occasions": {
-    "lunarNewYear": {
-      "title": "春节年夜饭",
-      "subtitle": "全家团圆的菜"
-    },
-    "ramadan": {
-      "title": "斋月开斋饭灵感",
-      "subtitle": "清真友好，不含猪肉和酒"
-    },
-    "valentine": {
-      "title": "情人节晚餐",
-      "subtitle": "一起做一道特别的菜"
-    },
-    "christmas": {
-      "title": "圣诞餐桌",
-      "subtitle": "节日里的温暖菜肴"
-    }
-  },
-  "plan": {
-    "title": "一周菜单",
-    "subtitle": "根据你和家人的饮食习惯，安排 7 天的早餐、午餐和晚餐。",
-    "generate": "安排本周菜单",
-    "regenerate": "重新安排",
-    "addAll": "把本周食材加入购物清单",
-    "today": "今天",
-    "swap": "换一道菜",
-    "empty": "还没有菜单",
-    "dayKcal": "每天约 {{count}} 千卡",
-    "dayOfTarget": "≈ {{count, number}} / {{target, number}} kcal"
-  },
-  "newRecipe": {
-    "title": "添加我的菜",
-    "editTitle": "编辑我的菜",
-    "name": "菜名",
-    "namePlaceholder": "外婆的炒饭",
-    "emoji": "图标",
-    "cuisine": "菜系",
-    "meals": "适合",
-    "minutes": "分钟",
-    "ingredients": "食材",
-    "ingredientsHint": "每行一样，例如：鸡蛋 2 个",
-    "steps": "做法",
-    "stepsHint": "每行一个步骤",
-    "vegetarian": "素食",
-    "spicy": "辣",
-    "save": "保存菜品",
-    "nameRequired": "给你的菜起个名字吧",
-    "mealRequired": "至少选择一个餐次"
-  },
-  "diet": {
-    "title": "我不吃",
-    "hint": "转盘、一周菜单和冰箱都会跳过这些。酱料也算（鱼露属于海鲜，酱油含麸质）。",
-    "tags": {
-      "pork": "猪肉",
-      "beef": "牛肉",
-      "poultry": "鸡肉禽类",
-      "seafood": "鱼和海鲜",
-      "egg": "鸡蛋",
-      "dairy": "奶制品",
-      "peanut": "花生",
-      "gluten": "麸质",
-      "alcohol": "酒（红酒、味醂）"
-    },
-    "noSpicy": "辣的食物",
-    "halal": "清真：选择猪肉和酒",
-    "hiddenTitle": "已隐藏的菜",
-    "hiddenHint": "点一下菜即可重新显示。"
-  },
-  "household": {
-    "title": "家人",
-    "hint": "添加你为之做饭的人。在“今天”页选择谁吃饭，转盘会跳过他们不能吃的菜。",
-    "add": "添加成员",
-    "name": "名字",
-    "avoid": "不吃",
-    "noSpicy": "不吃辣",
-    "delete": "移除",
-    "deleteConfirm": "移除 {{name}}？",
-    "empty": "还没有家庭成员"
-  },
   "premium": {
-    "title": "Yumwell Plus",
+    "title": "{{app}} Plus",
     "subtitle": "支持独立小应用，安心做饭不被打扰。",
     "benefits": {
       "noAds": "无广告",
@@ -368,10 +93,6 @@
     "comingSoon": "应用上架后即可开通 Plus，感谢耐心等待！",
     "active": "你已是 Plus 会员 💛",
     "unlimited": "开通 Plus 转盘无限次"
-  },
-  "widget": {
-    "title": "今日推荐",
-    "tap": "点一下转盘"
   },
   "body": {
     "title": "我的卡路里",
@@ -445,37 +166,19 @@
     "growing": "成长中",
     "growingHint": "健康成长所需能量"
   },
-  "safety": {
-    "title": "安全烹饪",
-    "poultry": "鸡肉最厚处需加热到74°C：肉不再粉红，流出的汁水清澈。",
-    "mince": "肉末需加热到71°C，内部不再粉红。",
-    "wholeMeat": "整块猪肉、牛肉至少加热到63°C，然后静置3分钟。",
-    "seafood": "鱼虾加热到63°C：肉质变得不透明且容易分开。",
-    "softEgg": "这道菜可能有溏心蛋。幼儿、老人、孕妇或身体不适者请把蛋煮熟，或使用巴氏杀菌蛋。",
-    "rareBeef": "生牛肉：请在可靠的店铺购买新鲜牛肉并冷藏。幼儿、老人、孕妇或身体不适者请把牛肉煮到63°C。",
-    "leftoverRice": "剩饭要尽快放凉，1小时内冷藏，1天内吃完。炒到热气腾腾。",
-    "rawSprouts": "生豆芽可能带有细菌。请彻底洗净；幼儿、老人、孕妇或身体不适者请先焯水。",
-    "marinate": "请在冰箱里腌制。接触过生肉的腌料要倒掉，或煮沸后再当酱汁。",
-    "hygiene": "勤洗手，生肉和熟食使用不同的砧板和刀具。",
-    "leftovers": "剩菜2小时内（天热时1小时内）冷藏，重新加热到热气腾腾。"
-  },
   "welcome": {
-    "languageTitle": "欢迎来到 Yumwell",
-    "languageHint": "不知道吃什么？我们帮你选，吃得香也吃得健康。请选择语言。",
-    "cuisinesTitle": "你喜欢吃什么菜？",
-    "cuisinesHint": "选择转盘里的菜系，随时可以更改。",
-    "dietTitle": "有什么忌口吗？",
-    "dietHint": "我们会隐藏含有这些食材的菜。如有过敏，请务必查看食品标签。",
-    "remindersHint": "午餐和晚餐前推荐一道菜",
+    "languageTitle": "欢迎来到 {{app}}",
+    "languageHint": "每天的小习惯，轻松完成。请选择语言。",
+    "remindersHint": "每天一次温柔提醒",
     "next": "下一步",
-    "start": "开始转吧！"
+    "start": "开始吧！"
   },
   "legal": {
     "contactInApp": "应用商店页面上的联系方式"
   },
   "feedback": {
     "title": "意见箱",
-    "heading": "和 Yumwell 一起成长！",
+    "heading": "和 {{app}} 一起成长！",
     "subtitle": "有想法、发现问题或想要新菜？给我们留言吧，每条都会认真看。",
     "kindLabel": "关于什么？",
     "kinds": {
@@ -487,8 +190,17 @@
     "moodLabel": "你觉得这个应用怎么样？",
     "placeholder": "在这里写下你的留言…",
     "send": "发送留言",
-    "privacy": "留言会在你的邮件应用中打开，我们只用来改进 Yumwell。",
+    "privacy": "留言会在你的邮件应用中打开，我们只用来改进 {{app}}。",
     "noEmail": "意见箱尚未设置。",
     "noMailApp": "找不到邮件应用，请发送到 {{email}}"
+  },
+  "home": {
+    "title": "你好！👋",
+    "hint": "这里是 {{app}} 的家。每个 Wellbits 应用都从这里开始。"
+  },
+  "meals": {
+    "breakfast": "早餐",
+    "lunch": "午餐",
+    "dinner": "晚餐"
   }
 }

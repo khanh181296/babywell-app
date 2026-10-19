@@ -17,192 +17,8 @@
     "servings_other": "{{count}}인분"
   },
   "tabs": {
-    "today": "오늘",
-    "explore": "둘러보기",
-    "saved": "저장됨",
-    "settings": "설정",
-    "plan": "식단"
-  },
-  "meals": {
-    "breakfast": "아침",
-    "lunch": "점심",
-    "dinner": "저녁"
-  },
-  "cuisines": {
-    "all": "전체",
-    "vietnamese": "베트남",
-    "chinese": "중국",
-    "korean": "한국",
-    "japanese": "일본",
-    "thai": "태국",
-    "western": "양식"
-  },
-  "dishTypes": {
-    "noodles": "면 요리",
-    "rice": "밥 요리",
-    "soup": "국·찌개",
-    "main": "메인 요리",
-    "salad": "샐러드",
-    "snack": "간식"
-  },
-  "difficulty": {
-    "1": "쉬움",
-    "2": "보통",
-    "3": "어려움"
-  },
-  "units": {
-    "g": "g",
-    "ml": "ml",
-    "piece": "",
-    "tbsp": "큰술",
-    "tsp": "작은술",
-    "clove": "쪽",
-    "stalk": "대",
-    "bunch": "단",
-    "slice": "조각",
-    "cup": "컵",
-    "pinch": "꼬집",
-    "toTaste": "기호에 맞게",
-    "oz": "oz",
-    "lb": "lb",
-    "flOz": "fl oz"
-  },
-  "today": {
-    "greeting": {
-      "morning": "좋은 아침이에요",
-      "afternoon": "좋은 오후예요",
-      "evening": "좋은 저녁이에요"
-    },
-    "question": {
-      "breakfast": "아침 뭐 먹지?",
-      "lunch": "점심 뭐 먹지?",
-      "dinner": "저녁 뭐 먹지?"
-    },
-    "spin": "돌리기!",
-    "spinAgain": "다시 돌리기",
-    "spinsLeft_other": "오늘 무료 돌리기 {{count}}회 남음",
-    "outOfSpins": "오늘의 무료 돌리기를 모두 사용했어요",
-    "watchAd": "짧은 광고를 보고 {{count}}회 더 받기",
-    "adUnavailable": "지금은 광고가 없어요. 잠시 후 다시 시도해 주세요.",
-    "vegetarian": "채식",
-    "quick": "30분 이내",
-    "noMatch": "조건에 맞는 요리가 없어요. 다른 나라나 식사를 골라 보세요.",
-    "seeRecipe": "레시피 보기",
-    "tapToSpin": "버튼을 누르면 오늘의 메뉴를 골라 드려요",
-    "fridgeTitle": "냉장고에 뭐가 있지?",
-    "fridgeSubtitle": "가진 재료를 고르면 요리를 찾아 드려요",
-    "shoppingTitle": "장보기 목록",
-    "shoppingSubtitle_other": "살 것 {{count}}개",
-    "lazy": "귀찮은 날 모드",
-    "weather": {
-      "cold": "바깥 {{temp}}°, 따뜻한 요리 먼저",
-      "hot": "바깥 {{temp}}°, 가벼운 요리 먼저",
-      "mild": "바깥 {{temp}}°, 뭐든 좋아요"
-    },
-    "whoIsEating": "오늘 누가 먹나요?",
-    "me": "나",
-    "occasionCta": "요리 보기",
-    "planTitle": "주간 식단",
-    "planSubtitle": "7일간의 아침, 점심, 저녁",
-    "notForMe": "나랑 안 맞아요"
-  },
-  "recipe": {
-    "ingredients": "재료",
-    "steps": "만드는 법",
-    "people": "인원",
-    "startCooking": "요리 시작",
-    "addMissing": "장보기 목록에 추가",
-    "addedToShopping_other": "장보기 목록에 {{count}}개를 추가했어요",
-    "marinate": "+ 미리 준비 {{time}}",
-    "favoriteAdded": "즐겨찾기에 저장했어요",
-    "favoriteRemoved": "즐겨찾기에서 삭제했어요",
-    "notFound": "레시피를 찾을 수 없어요.",
-    "translationNote": "번역이 준비될 때까지 조리 과정은 영어로 표시돼요.",
-    "kcal": "1인분 약 {{count, number}} kcal",
-    "share": "공유",
-    "shareMessage": "{{name}} 🍽️ 오늘 뭐 먹지? Yumwell에서 찾았어요",
-    "edit": "수정",
-    "delete": "요리 삭제",
-    "deleteConfirm": "이 요리를 삭제할까요?",
-    "myDish": "나의 요리",
-    "readAloud": "소리내어 읽기",
-    "dislike": "안 맞아요",
-    "dislikeAdded": "룰렛, 식단, 알림에서 숨겼어요. 내 식단 설정에서 되돌릴 수 있어요.",
-    "dislikeRemoved": "다시 보이게 했어요"
-  },
-  "cook": {
-    "step": "{{total}}단계 중 {{current}}단계",
-    "previous": "이전",
-    "next": "다음 단계",
-    "finish": "완료",
-    "startTimer": "타이머 시작",
-    "pauseTimer": "일시정지",
-    "resetTimer": "초기화",
-    "timerDone": "시간이 다 됐어요!",
-    "doneTitle": "맛있게 드세요! 🎉",
-    "doneMessage": "{{name}} 완성! 기록에 저장했어요.",
-    "exit": "요리 모드를 종료할까요?",
-    "exitMessage": "이 레시피의 진행 상황은 저장되지 않아요.",
-    "readAloud": "소리내어 읽기",
-    "stopReading": "멈추기"
-  },
-  "fridge": {
-    "title": "냉장고에 뭐가 있지?",
-    "subtitle": "가진 재료를 골라 주세요. 소금, 설탕, 기름, 마늘 같은 기본 재료는 있다고 가정해요.",
-    "search": "재료 검색",
-    "selected_other": "{{count}}개 선택됨",
-    "find": "요리 찾기",
-    "groups": {
-      "protein": "고기·생선·달걀",
-      "vegetable": "채소·과일",
-      "staple": "쌀·면 등",
-      "dairy": "유제품",
-      "seasoning": "소스·양념"
-    },
-    "readyToCook": "바로 만들 수 있어요",
-    "almost": "거의 다 있어요",
-    "missing": "부족한 재료: {{items}}",
-    "resultsTitle": "만들 수 있는 요리",
-    "noResults": "아직 맞는 요리가 없어요. 재료를 더 골라 보세요.",
-    "pickPrompt": "재료를 하나 이상 골라 주세요",
-    "urgentHint": "재료를 길게 눌러 ⏰ 빨리 써야 함으로 표시하세요. 그 재료를 쓰는 요리가 먼저 나와요.",
-    "usesUp": "⏰ 소진: {{items}}"
-  },
-  "explore": {
-    "title": "둘러보기",
-    "search": "요리 검색",
-    "count_other": "요리 {{count}}개",
-    "empty": "요리를 찾을 수 없어요"
-  },
-  "saved": {
-    "title": "저장됨",
-    "favorites": "즐겨찾기",
-    "history": "최근 만든 요리",
-    "emptyFavorites": "레시피의 하트를 누르면 여기에 저장돼요",
-    "emptyHistory": "만든 요리가 여기에 표시돼요",
-    "streak_other": "🔥 {{count}}일 연속 요리",
-    "streakNone": "오늘 요리하면 연속 기록이 시작돼요",
-    "badgesTitle": "배지",
-    "badges": {
-      "firstDish": "첫 요리",
-      "streak3": "3일 연속",
-      "streak7": "7일 연속",
-      "dishes10": "요리 10개",
-      "days30": "요리한 날 30일",
-      "worldTour": "6개 나라 요리 모두"
-    },
-    "badgeEarned": "새 배지: {{name}} {{emoji}}",
-    "myDishes": "나의 요리",
-    "addDish": "나의 요리 추가"
-  },
-  "shopping": {
-    "search": "재료 검색 또는 추가",
-    "quickHint": "빠른 추가",
-    "addHint": "눌러서 목록에 추가",
-    "title": "장보기 목록",
-    "empty": "목록이 비어 있어요. 위에 재료를 입력하거나 빠른 추가를 누르거나, 레시피에서 부족한 재료를 추가해 보세요.",
-    "clearChecked": "체크한 항목 삭제",
-    "clearAll": "목록 비우기"
+    "home": "홈",
+    "settings": "설정"
   },
   "settings": {
     "title": "설정",
@@ -220,21 +36,14 @@
     "remindersDenied": "알림이 꺼져 있어요. 휴대폰 설정에서 켜 주세요.",
     "privacy": "광고 개인정보 설정",
     "disclaimer": "레시피는 가정 요리를 위한 참고용입니다. 알레르기 성분을 확인하고 고기와 달걀은 충분히 익혀 주세요.",
-    "food": "음식 취향",
-    "diet": "나의 식단",
-    "household": "가족",
     "units": "단위",
     "unitsMetric": "미터법(g, ml)",
     "unitsUs": "미국식(oz, 컵)",
-    "weather": "날씨에 맞춘 추천",
-    "weatherHint": "대략적인 위치를 사용해요",
-    "weatherDenied": "위치 권한이 꺼져 있어요. 휴대폰 설정에서 켜 주세요.",
-    "premium": "Yumwell Plus",
+    "premium": "{{app}} Plus",
     "body": "내 칼로리",
     "music": "배경 음악",
     "musicHint": "나라마다 다른 작은 멜로디",
     "effects": "효과음",
-    "weatherSource": "날씨 데이터: {{source}}",
     "licenses": "오픈소스 라이선스",
     "licensesHint": "이 앱은 아래 라이브러리와 자료로 만들어졌어요. 제작자분들께 감사드려요.",
     "privacyPolicy": "개인정보 처리방침",
@@ -244,13 +53,8 @@
     "deleteDataMessage": "이 휴대폰에 저장된 즐겨찾기, 기록, 식단, 목록, 칼로리 정보, 설정이 삭제되며 되돌릴 수 없어요."
   },
   "reminders": {
-    "lunchTitle": "점심 뭐 먹지? 🍜",
-    "lunchBody": "룰렛을 돌려서 몇 초 만에 정해 보세요.",
-    "dinnerTitle": "저녁 뭐 먹지? 🍲",
-    "dinnerBody": "뭘 요리할지 고민될 땐 룰렛에 맡겨 보세요.",
-    "lunchDish": "점심 메뉴 추천: {{name}} 🍜",
-    "dinnerDish": "저녁 메뉴 추천: {{name}} 🍲",
-    "dishBody": "약 {{minutes}}분이면 완성. 눌러서 레시피 보기."
+    "title": "{{app}} ✨",
+    "body": "오늘의 시간이에요. 눌러서 열어 보세요."
   },
   "validation": {
     "required": "필수 입력 항목이에요"
@@ -276,87 +80,8 @@
     "restart": "다시 시작",
     "later": "나중에"
   },
-  "occasions": {
-    "lunarNewYear": {
-      "title": "설날 상차림",
-      "subtitle": "온 가족을 위한 요리"
-    },
-    "ramadan": {
-      "title": "라마단 이프타르 아이디어",
-      "subtitle": "돼지고기와 술이 없는 할랄 친화 요리"
-    },
-    "valentine": {
-      "title": "발렌타인 디너",
-      "subtitle": "함께 특별한 요리를 만들어 보세요"
-    },
-    "christmas": {
-      "title": "크리스마스 식탁",
-      "subtitle": "연말에 어울리는 따뜻한 요리"
-    }
-  },
-  "plan": {
-    "title": "주간 식단",
-    "subtitle": "내 식단과 가족에 맞춰 7일간의 아침, 점심, 저녁을 짜 드려요.",
-    "generate": "이번 주 식단 짜기",
-    "regenerate": "새 식단",
-    "addAll": "이번 주 재료를 장보기 목록에 추가",
-    "today": "오늘",
-    "swap": "다른 요리로 바꾸기",
-    "empty": "아직 식단이 없어요",
-    "dayKcal": "하루 약 {{count, number}} kcal",
-    "dayOfTarget": "≈ {{count, number}} / {{target, number}} kcal"
-  },
-  "newRecipe": {
-    "title": "나의 요리 추가",
-    "editTitle": "나의 요리 수정",
-    "name": "요리 이름",
-    "namePlaceholder": "할머니표 볶음밥",
-    "emoji": "아이콘",
-    "cuisine": "나라",
-    "meals": "어울리는 식사",
-    "minutes": "조리 시간(분)",
-    "ingredients": "재료",
-    "ingredientsHint": "한 줄에 하나씩, 예: 달걀 2개",
-    "steps": "만드는 법",
-    "stepsHint": "한 줄에 한 단계",
-    "vegetarian": "채식",
-    "spicy": "매운 요리",
-    "save": "요리 저장",
-    "nameRequired": "요리 이름을 입력해 주세요",
-    "mealRequired": "식사를 하나 이상 골라 주세요"
-  },
-  "diet": {
-    "title": "먹지 않는 것",
-    "hint": "룰렛, 주간 식단, 냉장고에서 제외돼요. 소스도 포함돼요(피시 소스는 해산물, 간장에는 글루텐).",
-    "tags": {
-      "pork": "돼지고기",
-      "beef": "소고기",
-      "poultry": "닭고기·가금류",
-      "seafood": "생선·해산물",
-      "egg": "달걀",
-      "dairy": "유제품",
-      "peanut": "땅콩",
-      "gluten": "글루텐",
-      "alcohol": "술(와인, 미림)"
-    },
-    "noSpicy": "매운 음식",
-    "halal": "할랄: 돼지고기와 술을 선택하세요",
-    "hiddenTitle": "숨긴 요리",
-    "hiddenHint": "요리를 누르면 다시 보여요."
-  },
-  "household": {
-    "title": "가족",
-    "hint": "요리해 주는 사람을 추가하세요. 오늘 화면에서 누가 먹는지 고르면 룰렛이 못 먹는 요리를 빼 줘요.",
-    "add": "구성원 추가",
-    "name": "이름",
-    "avoid": "먹지 않는 것",
-    "noSpicy": "매운 음식 안 먹음",
-    "delete": "삭제",
-    "deleteConfirm": "{{name}}님을 삭제할까요?",
-    "empty": "아직 가족이 없어요"
-  },
   "premium": {
-    "title": "Yumwell Plus",
+    "title": "{{app}} Plus",
     "subtitle": "작은 인디 앱을 응원하고 방해 없이 요리하세요.",
     "benefits": {
       "noAds": "광고 없음",
@@ -368,10 +93,6 @@
     "comingSoon": "Plus는 앱이 스토어에 출시되면 열려요. 기다려 주셔서 감사해요!",
     "active": "Plus 회원이에요 💛",
     "unlimited": "Plus로 룰렛 무제한"
-  },
-  "widget": {
-    "title": "오늘의 메뉴",
-    "tap": "눌러서 돌리기"
   },
   "body": {
     "title": "내 칼로리",
@@ -445,37 +166,19 @@
     "growing": "성장 중",
     "growingHint": "건강한 성장을 위한 에너지"
   },
-  "safety": {
-    "title": "안전하게 요리하기",
-    "poultry": "닭고기는 가장 두꺼운 부분이 74°C가 될 때까지 익히세요. 분홍빛이 없고 육즙이 맑아야 해요.",
-    "mince": "다진 고기는 속까지 71°C로 익혀 분홍빛이 없어야 해요.",
-    "wholeMeat": "돼지고기와 소고기 덩어리는 최소 63°C까지 익힌 뒤 3분간 두세요.",
-    "seafood": "생선과 새우는 63°C까지 익히세요. 살이 불투명해지고 잘 갈라져요.",
-    "softEgg": "이 요리는 반숙 달걀이 들어갈 수 있어요. 어린이, 노인, 임산부, 아픈 분은 달걀을 완전히 익히거나 살균 달걀을 사용하세요.",
-    "rareBeef": "덜 익힌 소고기: 믿을 수 있는 곳에서 신선한 고기를 사서 차갑게 보관하세요. 어린이, 노인, 임산부, 아픈 분은 63°C까지 익혀 드세요.",
-    "leftoverRice": "남은 밥은 빨리 식혀 1시간 안에 냉장하고 하루 안에 드세요. 김이 날 때까지 볶으세요.",
-    "rawSprouts": "생숙주에는 세균이 있을 수 있어요. 잘 씻고, 어린이, 노인, 임산부, 아픈 분은 데쳐서 드세요.",
-    "marinate": "양념은 냉장고에서 재우세요. 생고기에 닿은 양념은 버리거나 끓인 뒤 소스로 쓰세요.",
-    "hygiene": "손을 씻고, 생고기와 바로 먹는 음식은 도마와 칼을 따로 쓰세요.",
-    "leftovers": "남은 음식은 2시간(더운 날은 1시간) 안에 냉장하고 김이 날 때까지 데우세요."
-  },
   "welcome": {
-    "languageTitle": "Yumwell에 오신 걸 환영해요",
-    "languageHint": "뭐 먹을지 고민될 땐 맛있고 건강하게 골라 드릴게요. 언어를 선택하세요.",
-    "cuisinesTitle": "어떤 음식을 좋아하세요?",
-    "cuisinesHint": "룰렛에 넣을 나라 음식을 골라요. 언제든 바꿀 수 있어요.",
-    "dietTitle": "피하는 재료가 있나요?",
-    "dietHint": "이 재료가 들어간 요리는 숨길게요. 알레르기가 있다면 제품 표시를 꼭 확인하세요.",
-    "remindersHint": "점심과 저녁 전에 메뉴를 추천해요",
+    "languageTitle": "{{app}}에 오신 걸 환영해요",
+    "languageHint": "매일의 작은 습관을 다정하게. 언어를 선택하세요.",
+    "remindersHint": "하루 한 번 부드러운 알림",
     "next": "다음",
-    "start": "돌려 볼까요!"
+    "start": "시작해요!"
   },
   "legal": {
     "contactInApp": "스토어 페이지의 연락처"
   },
   "feedback": {
     "title": "의견함",
-    "heading": "Yumwell과 함께 자라요!",
+    "heading": "{{app}}과 함께 자라요!",
     "subtitle": "아이디어, 버그, 새로운 요리 제안이 있나요? 메모를 남겨 주세요. 모두 읽어요.",
     "kindLabel": "어떤 내용인가요?",
     "kinds": {
@@ -487,8 +190,17 @@
     "moodLabel": "앱은 어떠세요?",
     "placeholder": "여기에 메모를 적어 주세요…",
     "send": "메모 보내기",
-    "privacy": "메모는 이메일 앱에서 열려요. Yumwell을 개선하는 데만 사용해요.",
+    "privacy": "메모는 이메일 앱에서 열려요. {{app}}을 개선하는 데만 사용해요.",
     "noEmail": "의견함이 아직 설정되지 않았어요.",
     "noMailApp": "이메일 앱이 없어요. {{email}}로 보내 주세요"
+  },
+  "home": {
+    "title": "안녕하세요! 👋",
+    "hint": "여기가 {{app}}의 집이에요. 모든 Wellbits 앱은 여기서 시작해요."
+  },
+  "meals": {
+    "breakfast": "아침",
+    "lunch": "점심",
+    "dinner": "저녁"
   }
 }

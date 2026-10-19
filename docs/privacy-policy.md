@@ -1,88 +1,53 @@
-# Yumwell – Privacy Policy
+# {{APP}} – Privacy Policy
 
-_Last updated: 2026-10-17_
+_Last updated: {{DATE}}_
 
-Yumwell ("the app") helps you decide what to eat and cook. We built it to work without an account,
-and we keep as little data as possible.
+{{APP}} ("the app") is made by Wellbits Studio. It works without an account, and most of what you enter stays on your phone.
 
 ## What stays on your device
 
-Your favorites, cooking history, weekly menu, shopping list, fridge selections, family members,
-diet choices, your own dishes and settings are stored **only on your phone**. We do not have a server
-and we cannot see this data. Deleting the app deletes it.
+Your settings, history and everything you type into the app are stored only on your phone. We do not have servers that receive them. Deleting the app, or tapping **Delete all my data** in Settings, removes them.
 
-## Your calorie profile (optional)
+## Your body profile (optional)
 
-If you fill in **My calories**, your sex, age, height, weight, activity level and goal are used on your
-phone to estimate a daily calorie guide. This information is stored **only on your phone**, is never
-sent to us, to advertisers or to anyone else, and is not used for ads. You can change it at any time,
-and deleting the app deletes it.
-
-The calorie guide and the per-dish calories are estimates for healthy adults. They are not medical
-advice and the app is not a medical device. If you are pregnant, have a health condition or an eating
-disorder, or are under 18, please talk to a doctor or dietitian.
+If you fill in **My profile** (age, sex, height, weight, activity level), the app uses it on your phone to estimate daily needs. It is never sent anywhere. These numbers are general estimates, not medical advice.
 
 ## Advertising (Google AdMob)
 
-The free version shows ads from Google AdMob. To show and measure ads, Google may collect your
-device's advertising identifier, IP address and general device information.
+The free version shows ads from Google AdMob. To show and measure ads, Google may collect your device's advertising ID, approximate location from your IP address, and how you interact with ads.
 
-- In the European Economic Area, the UK and Switzerland, and in US states that require it, the app
-  asks for your consent first (Google User Messaging Platform). You can change your choice anytime
-  in **Settings → Ad privacy choices**.
-- On iOS the app asks for tracking permission (App Tracking Transparency). If you decline, ads are not
-  personalized.
-- Yumwell Plus members do not see ads.
+- In the EU, UK and some US states we ask for your consent first, and you can change it anytime in Settings → Privacy options.
+- On iPhone, ads are personalized only if you allow tracking.
+- {{APP}} Plus members do not see ads.
 
-See how Google uses data: https://policies.google.com/technologies/partner-sites
-
-## Weather suggestions (optional, off by default)
-
-If you turn on **Weather-based ideas**, the app asks for your **approximate** location. The coordinates
-are rounded to about 10 km on your device and sent to MET Norway (https://api.met.no, the Norwegian Meteorological Institute) only to get
-the current temperature. We do not store your location.
+How Google uses data: https://policies.google.com/technologies/partner-sites
 
 ## App analytics, crash reports and push notifications (Google Firebase)
 
-To understand which features are used and to fix problems, the app uses Google Firebase:
-
-- **Firebase Analytics** records app usage events (for example screens opened, a wheel spin, a recipe viewed) with an app instance ID, device model, OS version, language and approximate country. It does not record your name, email, body measurements or recipes.
+- **Firebase Analytics** records app usage events (for example which screens are opened) with an app instance ID, device model, OS version, language and approximate country. It does not record your name, email or what you enter in the app.
 - **Firebase Crashlytics** sends a report when the app crashes or hits an error: device model, OS version, app version and the technical error.
-- **Firebase Cloud Messaging** gives your phone a push token so we can send occasional news (for example new recipes). You can turn notifications off in your phone settings at any time.
+- **Firebase Cloud Messaging** gives your phone a push token so we can send occasional news. You can turn notifications off in your phone settings at any time.
 
-Google processes this data on our behalf under its terms: https://firebase.google.com/support/privacy
-
-## Dish photos
-
-Dish photos are not stored inside the app. When you view a dish, the app downloads its photo from our website
-(khanh181296.github.io, hosted by GitHub Pages) and keeps a copy on your phone. Like any website, GitHub receives your
-IP address to deliver the image. No account, profile or personal data is sent.
+Google processes this data on our behalf: https://firebase.google.com/support/privacy
 
 ## Notifications (optional)
 
-Meal reminders are scheduled on your device. No notification data leaves your phone.
-
-## Crash reports and analytics
-
-To fix bugs, release builds may send crash reports (Sentry) and anonymous usage events (Firebase
-Analytics) when these services are enabled. They do not include your name, email, recipes or lists.
+Reminders are scheduled on your device. No reminder data leaves your phone.
 
 ## Purchases
 
-If you buy Yumwell Plus, the payment is handled by Google Play or the App Store. We do not receive
-your payment details.
+If you buy {{APP}} Plus, the payment is handled by Google Play or the App Store. We do not receive your card details.
 
 ## Children
 
-Yumwell is a general audience cooking app and is not directed at children under 13. Parents may enter a child's age, height and weight in **My calories** to see an estimate of the energy a growing child needs; for anyone under 18 the app never suggests losing or gaining weight. Like all profile data, it stays on the phone and is never sent anywhere.
+{{APP}} is a general audience app and is not directed at children under 13.
 
 ## Your choices
 
-- Change ad consent in Settings, or reset your advertising ID in your phone settings.
-- Turn off weather and reminders in Settings at any time.
-- Delete everything the app stores at any time in **Settings → Delete all my data**, or by uninstalling the app.
-- Under data protection laws such as the GDPR and Vietnam’s Personal Data Protection Law, you can ask what we hold about you and ask us to delete it. Because your data stays on your phone, you can do both yourself in the app; you can also contact us.
+- Change ad consent in Settings → Privacy options.
+- Turn reminders off in Settings at any time.
+- Tap **Delete all my data** in Settings to erase everything stored by the app on your phone.
 
 ## Contact
 
-Questions about privacy: **[CONTACT EMAIL]**
+Questions or requests: [CONTACT EMAIL]

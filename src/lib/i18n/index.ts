@@ -2,6 +2,7 @@ import { getLocales } from 'expo-localization'
 import i18n from 'i18next'
 import { initReactI18next, useTranslation } from 'react-i18next'
 
+import { BRAND } from '@/brand'
 import { kvStorage, STORAGE_KEYS } from '@/lib/storage'
 
 import { FALLBACK_LANGUAGE, isSupportedLanguage, type Language, resources } from './resources'
@@ -18,7 +19,8 @@ void i18n.use(initReactI18next).init({
   resources,
   lng: detectLanguage(),
   fallbackLng: FALLBACK_LANGUAGE,
-  interpolation: { escapeValue: false },
+  // {{app}} in any string becomes this app's name
+  interpolation: { escapeValue: false, defaultVariables: { app: BRAND.name } },
 })
 
 export function changeLanguage(language: Language) {

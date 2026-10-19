@@ -18,198 +18,8 @@
     "servings_other": "{{count}} porciones"
   },
   "tabs": {
-    "today": "Hoy",
-    "explore": "Explorar",
-    "saved": "Guardados",
-    "settings": "Ajustes",
-    "plan": "Menú"
-  },
-  "meals": {
-    "breakfast": "Desayuno",
-    "lunch": "Almuerzo",
-    "dinner": "Cena"
-  },
-  "cuisines": {
-    "all": "Todas",
-    "vietnamese": "Vietnamita",
-    "chinese": "China",
-    "korean": "Coreana",
-    "japanese": "Japonesa",
-    "thai": "Tailandesa",
-    "western": "Occidental"
-  },
-  "dishTypes": {
-    "noodles": "Fideos",
-    "rice": "Arroz",
-    "soup": "Sopa",
-    "main": "Plato principal",
-    "salad": "Ensalada",
-    "snack": "Snack"
-  },
-  "difficulty": {
-    "1": "Fácil",
-    "2": "Media",
-    "3": "Difícil"
-  },
-  "units": {
-    "g": "g",
-    "ml": "ml",
-    "piece": "",
-    "tbsp": "cda",
-    "tsp": "cdta",
-    "clove": "dientes",
-    "stalk": "tallos",
-    "bunch": "manojo",
-    "slice": "rodajas",
-    "cup": "tazas",
-    "pinch": "pizca",
-    "toTaste": "al gusto",
-    "oz": "oz",
-    "lb": "lb",
-    "flOz": "fl oz"
-  },
-  "today": {
-    "greeting": {
-      "morning": "Buenos días",
-      "afternoon": "Buenas tardes",
-      "evening": "Buenas noches"
-    },
-    "question": {
-      "breakfast": "¿Qué desayunamos?",
-      "lunch": "¿Qué comemos hoy?",
-      "dinner": "¿Qué cenamos?"
-    },
-    "spin": "¡Girar!",
-    "spinAgain": "Girar otra vez",
-    "spinsLeft_one": "Te queda {{count}} giro gratis hoy",
-    "spinsLeft_other": "Te quedan {{count}} giros gratis hoy",
-    "outOfSpins": "Ya no te quedan giros gratis hoy",
-    "watchAd": "Mira un anuncio corto para {{count}} giros más",
-    "adUnavailable": "No hay anuncios disponibles ahora. Inténtalo en un momento.",
-    "vegetarian": "Vegetariano",
-    "quick": "Menos de 30 min",
-    "noMatch": "Ningún plato coincide. Prueba otra cocina u otra comida.",
-    "seeRecipe": "Ver receta",
-    "tapToSpin": "Pulsa el botón y deja que el destino elija tu comida",
-    "fridgeTitle": "¿Qué hay en mi nevera?",
-    "fridgeSubtitle": "Elige lo que tienes y te buscamos platos",
-    "shoppingTitle": "Lista de la compra",
-    "shoppingSubtitle_one": "{{count}} artículo por comprar",
-    "shoppingSubtitle_other": "{{count}} artículos por comprar",
-    "lazy": "Modo perezoso",
-    "weather": {
-      "cold": "{{temp}}° fuera, primero platos calientes",
-      "hot": "{{temp}}° fuera, primero platos ligeros",
-      "mild": "{{temp}}° fuera, cualquier cosa va bien"
-    },
-    "whoIsEating": "¿Quién come hoy?",
-    "me": "Yo",
-    "occasionCta": "Ver platos",
-    "planTitle": "Menú semanal",
-    "planSubtitle": "Desayuno, almuerzo y cena para 7 días",
-    "notForMe": "No es para mí"
-  },
-  "recipe": {
-    "ingredients": "Ingredientes",
-    "steps": "Pasos",
-    "people": "Personas",
-    "startCooking": "Empezar a cocinar",
-    "addMissing": "Añadir a la lista de la compra",
-    "addedToShopping_one": "Se añadió {{count}} artículo a tu lista",
-    "addedToShopping_other": "Se añadieron {{count}} artículos a tu lista",
-    "marinate": "+ {{time}} de preparación previa",
-    "favoriteAdded": "Guardado en favoritos",
-    "favoriteRemoved": "Eliminado de favoritos",
-    "notFound": "No se encontró esta receta.",
-    "translationNote": "Los pasos se muestran en inglés hasta que se traduzcan a este idioma.",
-    "kcal": "≈ {{count, number}} kcal por porción",
-    "share": "Compartir",
-    "shareMessage": "{{name}} 🍽️ ¿Qué comemos hoy? Encontrado con Yumwell",
-    "edit": "Editar",
-    "delete": "Eliminar plato",
-    "deleteConfirm": "¿Eliminar este plato?",
-    "myDish": "Mi plato",
-    "readAloud": "Leer en voz alta",
-    "dislike": "No es para mí",
-    "dislikeAdded": "Oculto de la ruleta, el menú y los avisos. Puedes deshacerlo en Mi dieta.",
-    "dislikeRemoved": "Se vuelve a mostrar"
-  },
-  "cook": {
-    "step": "Paso {{current}} de {{total}}",
-    "previous": "Anterior",
-    "next": "Siguiente paso",
-    "finish": "Terminar",
-    "startTimer": "Iniciar temporizador",
-    "pauseTimer": "Pausar",
-    "resetTimer": "Reiniciar",
-    "timerDone": "¡Se acabó el tiempo!",
-    "doneTitle": "¡Buen provecho! 🎉",
-    "doneMessage": "Cocinaste {{name}}. Se guardó en tu historial.",
-    "exit": "¿Salir del modo cocina?",
-    "exitMessage": "No se guardará tu progreso en esta receta.",
-    "readAloud": "Leer en voz alta",
-    "stopReading": "Detener"
-  },
-  "fridge": {
-    "title": "¿Qué hay en mi nevera?",
-    "subtitle": "Elige lo que tienes. Damos por hecho lo básico: sal, azúcar, aceite y ajo.",
-    "search": "Buscar ingredientes",
-    "selected_one": "{{count}} seleccionado",
-    "selected_other": "{{count}} seleccionados",
-    "find": "Buscar platos",
-    "groups": {
-      "protein": "Carne, pescado y huevos",
-      "vegetable": "Verduras y frutas",
-      "staple": "Arroz, fideos y más",
-      "dairy": "Lácteos",
-      "seasoning": "Salsas y especias"
-    },
-    "readyToCook": "Listo para cocinar",
-    "almost": "Casi lo tienes",
-    "missing": "Falta: {{items}}",
-    "resultsTitle": "Platos que puedes preparar",
-    "noResults": "Aún no hay coincidencias. Añade algunos ingredientes más.",
-    "pickPrompt": "Elige al menos un ingrediente para ver platos",
-    "urgentHint": "Mantén pulsado un ingrediente para marcarlo ⏰ usar pronto. Los platos que lo usan salen primero.",
-    "usesUp": "⏰ Aprovecha: {{items}}"
-  },
-  "explore": {
-    "title": "Explorar",
-    "search": "Buscar platos",
-    "count_one": "{{count}} plato",
-    "count_other": "{{count}} platos",
-    "empty": "No se encontraron platos"
-  },
-  "saved": {
-    "title": "Guardados",
-    "favorites": "Favoritos",
-    "history": "Cocinado recientemente",
-    "emptyFavorites": "Toca el corazón en una receta para guardarla aquí",
-    "emptyHistory": "Los platos que cocines aparecerán aquí",
-    "streak_one": "🔥 Racha de {{count}} día cocinando",
-    "streak_other": "🔥 Racha de {{count}} días cocinando",
-    "streakNone": "Cocina algo hoy para empezar una racha",
-    "badgesTitle": "Insignias",
-    "badges": {
-      "firstDish": "Primer plato",
-      "streak3": "3 días seguidos",
-      "streak7": "7 días seguidos",
-      "dishes10": "10 platos",
-      "days30": "30 días cocinando",
-      "worldTour": "Las 6 cocinas"
-    },
-    "badgeEarned": "Nueva insignia: {{name}} {{emoji}}",
-    "myDishes": "Mis platos",
-    "addDish": "Añadir mi plato"
-  },
-  "shopping": {
-    "search": "Busca o añade un ingrediente",
-    "quickHint": "Añadir rápido",
-    "addHint": "Toca para añadir a tu lista",
-    "title": "Lista de la compra",
-    "empty": "Tu lista está vacía. Escribe un ingrediente arriba, toca uno de añadir rápido o añade lo que falta de una receta.",
-    "clearChecked": "Quitar los marcados",
-    "clearAll": "Vaciar lista"
+    "home": "Inicio",
+    "settings": "Ajustes"
   },
   "settings": {
     "title": "Ajustes",
@@ -227,21 +37,14 @@
     "remindersDenied": "Las notificaciones están desactivadas. Actívalas en los ajustes del teléfono.",
     "privacy": "Privacidad de anuncios",
     "disclaimer": "Las recetas son una guía para cocinar en casa. Revisa los alérgenos y cocina bien la carne y los huevos.",
-    "food": "Preferencias de comida",
-    "diet": "Mi dieta",
-    "household": "Familia",
     "units": "Unidades",
     "unitsMetric": "Métrico (g, ml)",
     "unitsUs": "EE. UU. (oz, tazas)",
-    "weather": "Ideas según el tiempo",
-    "weatherHint": "Usa tu ubicación aproximada",
-    "weatherDenied": "La ubicación está desactivada. Actívala en los ajustes del teléfono.",
-    "premium": "Yumwell Plus",
+    "premium": "{{app}} Plus",
     "body": "Mis calorías",
     "music": "Música de fondo",
     "musicHint": "Una melodía de cada país",
     "effects": "Efectos de sonido",
-    "weatherSource": "Datos del tiempo: {{source}}",
     "licenses": "Licencias de código abierto",
     "licensesHint": "La app usa estas bibliotecas y recursos. Gracias a sus autores.",
     "privacyPolicy": "Política de privacidad",
@@ -251,13 +54,8 @@
     "deleteDataMessage": "Se borrarán de este teléfono tus favoritos, historial, menú, listas, perfil de calorías y ajustes. No se puede deshacer."
   },
   "reminders": {
-    "lunchTitle": "¿Qué comemos hoy? 🍜",
-    "lunchBody": "Gira la ruleta y decide en segundos.",
-    "dinnerTitle": "¿Qué cenamos? 🍲",
-    "dinnerBody": "¿No sabes qué cocinar? Deja que la ruleta elija.",
-    "lunchDish": "Idea para comer: {{name}} 🍜",
-    "dinnerDish": "Idea para cenar: {{name}} 🍲",
-    "dishBody": "Listo en unos {{minutes}} min. Toca para ver la receta."
+    "title": "{{app}} ✨",
+    "body": "Es tu momento del día. Toca para abrir."
   },
   "validation": {
     "required": "Este campo es obligatorio"
@@ -283,87 +81,8 @@
     "restart": "Reiniciar",
     "later": "Más tarde"
   },
-  "occasions": {
-    "lunarNewYear": {
-      "title": "Festín de Año Nuevo Lunar",
-      "subtitle": "Platos para la mesa familiar"
-    },
-    "ramadan": {
-      "title": "Ideas para el iftar de Ramadán",
-      "subtitle": "Platos aptos halal, sin cerdo ni alcohol"
-    },
-    "valentine": {
-      "title": "Cena de San Valentín",
-      "subtitle": "Cocinen algo especial juntos"
-    },
-    "christmas": {
-      "title": "Mesa de Navidad",
-      "subtitle": "Platos acogedores para las fiestas"
-    }
-  },
-  "plan": {
-    "title": "Menú semanal",
-    "subtitle": "Planificamos desayuno, almuerzo y cena para 7 días según tu dieta y tu familia.",
-    "generate": "Planificar mi semana",
-    "regenerate": "Nuevo plan",
-    "addAll": "Añadir los ingredientes de la semana a la lista",
-    "today": "Hoy",
-    "swap": "Cambiar este plato",
-    "empty": "Aún no hay menú",
-    "dayKcal": "≈ {{count, number}} kcal / día",
-    "dayOfTarget": "≈ {{count, number}} / {{target, number}} kcal"
-  },
-  "newRecipe": {
-    "title": "Añadir mi plato",
-    "editTitle": "Editar mi plato",
-    "name": "Nombre del plato",
-    "namePlaceholder": "El arroz frito de la abuela",
-    "emoji": "Icono",
-    "cuisine": "Cocina",
-    "meals": "Ideal para",
-    "minutes": "Minutos",
-    "ingredients": "Ingredientes",
-    "ingredientsHint": "Uno por línea, p. ej. 2 huevos",
-    "steps": "Pasos",
-    "stepsHint": "Un paso por línea",
-    "vegetarian": "Vegetariano",
-    "spicy": "Picante",
-    "save": "Guardar plato",
-    "nameRequired": "Ponle nombre a tu plato",
-    "mealRequired": "Elige al menos una comida"
-  },
-  "diet": {
-    "title": "No como",
-    "hint": "La ruleta, el menú semanal y la nevera los omiten. Las salsas cuentan (la salsa de pescado es marisco, la soja tiene gluten).",
-    "tags": {
-      "pork": "Cerdo",
-      "beef": "Ternera",
-      "poultry": "Pollo y aves",
-      "seafood": "Pescado y marisco",
-      "egg": "Huevos",
-      "dairy": "Lácteos",
-      "peanut": "Cacahuetes",
-      "gluten": "Gluten",
-      "alcohol": "Alcohol (vino, mirin)"
-    },
-    "noSpicy": "Comida picante",
-    "halal": "Halal: marca cerdo y alcohol",
-    "hiddenTitle": "Platos ocultos",
-    "hiddenHint": "Toca un plato para volver a mostrarlo."
-  },
-  "household": {
-    "title": "Familia",
-    "hint": "Añade a las personas para las que cocinas. En Hoy, elige quién come y la ruleta omite lo que no pueden comer.",
-    "add": "Añadir miembro",
-    "name": "Nombre",
-    "avoid": "No come",
-    "noSpicy": "Sin picante",
-    "delete": "Quitar",
-    "deleteConfirm": "¿Quitar a {{name}}?",
-    "empty": "Aún no hay miembros"
-  },
   "premium": {
-    "title": "Yumwell Plus",
+    "title": "{{app}} Plus",
     "subtitle": "Apoya una pequeña app independiente y cocina sin interrupciones.",
     "benefits": {
       "noAds": "Sin anuncios",
@@ -375,10 +94,6 @@
     "comingSoon": "Plus estará disponible cuando la app llegue a la tienda. ¡Gracias por tu paciencia!",
     "active": "Eres miembro Plus 💛",
     "unlimited": "Giros ilimitados con Plus"
-  },
-  "widget": {
-    "title": "Idea de hoy",
-    "tap": "Toca para girar"
   },
   "body": {
     "title": "Mis calorías",
@@ -452,37 +167,19 @@
     "growing": "Creciendo",
     "growingHint": "Energía para crecer bien"
   },
-  "safety": {
-    "title": "Cocina con seguridad",
-    "poultry": "Cocina el pollo hasta 74 °C en la parte más gruesa: sin carne rosada y con jugos claros.",
-    "mince": "Cocina la carne picada hasta 71 °C, sin nada rosado por dentro.",
-    "wholeMeat": "Cocina las piezas de cerdo y res al menos a 63 °C y déjalas reposar 3 minutos.",
-    "seafood": "Cocina pescado y gambas hasta 63 °C: la carne se vuelve opaca y se separa fácilmente.",
-    "softEgg": "Este plato puede llevar huevo poco cuajado. Para niños pequeños, mayores, embarazadas o personas enfermas, cuaja bien el huevo o usa huevo pasteurizado.",
-    "rareBeef": "Res poco hecha: compra carne fresca en un lugar de confianza y mantenla fría. Para niños pequeños, mayores, embarazadas o personas enfermas, cocínala hasta 63 °C.",
-    "leftoverRice": "Enfría rápido el arroz sobrante, refrigéralo en menos de 1 hora y úsalo en 1 día. Saltéalo hasta que humee.",
-    "rawSprouts": "Los brotes de soja crudos pueden tener bacterias. Lávalos bien; para niños pequeños, mayores, embarazadas o personas enfermas, escáldalos antes.",
-    "marinate": "Marina en la nevera. Desecha la marinada que tocó carne cruda o hiérvela antes de usarla como salsa.",
-    "hygiene": "Lávate las manos y usa tablas y cuchillos distintos para carne cruda y alimentos listos para comer.",
-    "leftovers": "Refrigera las sobras en menos de 2 horas (1 hora si hace calor) y recaliéntalas hasta que humeen."
-  },
   "welcome": {
-    "languageTitle": "Bienvenido a Yumwell",
-    "languageHint": "¿No sabes qué comer? Te ayudamos a comer rico y sano. Elige tu idioma.",
-    "cuisinesTitle": "¿Qué te gusta comer?",
-    "cuisinesHint": "Elige las cocinas para tu ruleta. Puedes cambiarlo cuando quieras.",
-    "dietTitle": "¿Evitas algo?",
-    "dietHint": "Ocultaremos los platos con estos ingredientes. Si tienes alergias, revisa siempre las etiquetas.",
-    "remindersHint": "Una idea de plato antes del almuerzo y la cena",
+    "languageTitle": "Bienvenido a {{app}}",
+    "languageHint": "Pequeños hábitos diarios, de forma amable. Elige tu idioma.",
+    "remindersHint": "Un recordatorio diario suave",
     "next": "Siguiente",
-    "start": "¡A girar!"
+    "start": "¡Vamos!"
   },
   "legal": {
     "contactInApp": "la dirección de contacto de la ficha de la tienda"
   },
   "feedback": {
     "title": "Buzón de sugerencias",
-    "heading": "¡Ayuda a Yumwell a crecer!",
+    "heading": "¡Ayuda a {{app}} a crecer!",
     "subtitle": "¿Tienes una idea, un error o quieres un plato nuevo? Déjanos una nota, las leemos todas.",
     "kindLabel": "¿Sobre qué es?",
     "kinds": {
@@ -494,8 +191,17 @@
     "moodLabel": "¿Qué te parece la app?",
     "placeholder": "Escribe tu nota aquí…",
     "send": "Enviar nota",
-    "privacy": "Tu nota se abre en tu app de correo. Solo la usamos para mejorar Yumwell.",
+    "privacy": "Tu nota se abre en tu app de correo. Solo la usamos para mejorar {{app}}.",
     "noEmail": "El buzón aún no está configurado.",
     "noMailApp": "No hay app de correo. Escríbenos a {{email}}"
+  },
+  "home": {
+    "title": "¡Hola! 👋",
+    "hint": "Aquí vive {{app}}. Toda app de Wellbits empieza aquí."
+  },
+  "meals": {
+    "breakfast": "Desayuno",
+    "lunch": "Almuerzo",
+    "dinner": "Cena"
   }
 }

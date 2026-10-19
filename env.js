@@ -97,19 +97,19 @@ const buildTimeEnv = parse(buildTimeSchema, {
   ADMOB_IOS_APP_ID: process.env.ADMOB_IOS_APP_ID || undefined,
 })
 
-// Production must ship real AdMob IDs; Google's sample IDs earn nothing and only suit testing
+// Production must ship real AdMob IDs; Google's sample IDs earn nothing and only suit testing.
+// EAS sets EAS_BUILD_PLATFORM, so an Android release does not wait for the iOS IDs.
 if (appEnv === 'production') {
-  const missing = [
-    'ADMOB_ANDROID_APP_ID',
-    'ADMOB_IOS_APP_ID',
-    'ADMOB_BANNER_ANDROID',
-    'ADMOB_BANNER_IOS',
-    'ADMOB_REWARDED_ANDROID',
-    'ADMOB_REWARDED_IOS',
-    'ADMOB_INTERSTITIAL_ANDROID',
-    'ADMOB_INTERSTITIAL_IOS',
-    'SUPPORT_EMAIL',
-  ].filter((key) => !process.env[key])
+  const platform = process.env.EAS_BUILD_PLATFORM
+  const ids = (os) => [
+    `ADMOB_${os.toUpperCase()}_APP_ID`,
+    `ADMOB_BANNER_${os.toUpperCase()}`,
+    `ADMOB_REWARDED_${os.toUpperCase()}`,
+    `ADMOB_INTERSTITIAL_${os.toUpperCase()}`,
+  ]
+  const missing = [...(platform ? ids(platform) : []), 'SUPPORT_EMAIL'].filter(
+    (key) => !process.env[key],
+  )
   if (missing.length) throw new Error(`Production build is missing: ${missing.join(', ')}`)
 }
 

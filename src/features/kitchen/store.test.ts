@@ -74,8 +74,19 @@ describe('streaks and exclusions', () => {
         { id: 'b', name: 'B', emoji: '👦', avoid: ['peanut'], noSpicy: false },
       ],
       eatingToday: ['a'],
+      disliked: ['pho-bo'],
     })
     expect(result.exclude.sort()).toEqual(['pork', 'seafood'])
     expect(result.noSpicy).toBe(true)
+    expect(result.hide).toEqual(['pho-bo'])
+  })
+
+  it('hides a disliked dish and drops it from favorites', () => {
+    const store = useKitchenStore.getState()
+    store.toggleFavorite('bun-cha')
+    expect(useKitchenStore.getState().toggleDisliked('bun-cha')).toBe(true)
+    expect(useKitchenStore.getState().favorites).not.toContain('bun-cha')
+    expect(useKitchenStore.getState().disliked).toContain('bun-cha')
+    expect(useKitchenStore.getState().toggleDisliked('bun-cha')).toBe(false)
   })
 })

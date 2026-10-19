@@ -24,3 +24,16 @@ describe('sampleForWheel weather preference', () => {
     expect(picked.filter((recipe) => recipe.type === 'soup').length).toBeGreaterThanOrEqual(4)
   })
 })
+
+describe('sampleForWheel taste', () => {
+  it('gives loved dishes a few seats but keeps room for new ideas', () => {
+    const recipes = allRecipes()
+    const liked = recipes.slice(0, 6).map((recipe) => recipe.id)
+    for (let run = 0; run < 10; run++) {
+      const picked = sampleForWheel(recipes, [], 9, Math.random, [], liked)
+      const loved = picked.filter((recipe) => liked.includes(recipe.id)).length
+      expect(loved).toBeGreaterThanOrEqual(3)
+      expect(picked.length - loved).toBeGreaterThanOrEqual(3)
+    }
+  })
+})

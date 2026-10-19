@@ -6,6 +6,7 @@ import {
   Pencil,
   Share2,
   ShoppingBasket,
+  ThumbsDown,
   Timer,
   Trash2,
 } from 'lucide-react-native'
@@ -45,6 +46,7 @@ export default function RecipeScreen() {
   const insets = useSafeAreaInsets()
   const { scheme } = useThemeColors()
   const isFavorite = useKitchenStore((state) => state.favorites.includes(id))
+  const isDisliked = useKitchenStore((state) => state.disliked.includes(id))
   const [servings, setServings] = useState(recipe?.servings ?? 2)
   const [have, setHave] = useState<Set<string>>(new Set())
   const shareCardRef = useRef<View>(null)
@@ -61,6 +63,12 @@ export default function RecipeScreen() {
         <EmptyState title="🍽️" description={t('recipe.notFound')} />
       </SafeAreaView>
     )
+  }
+
+  const toggleDisliked = () => {
+    void Haptics.selectionAsync()
+    const hidden = useKitchenStore.getState().toggleDisliked(recipe.id)
+    toast.info(t(hidden ? 'recipe.dislikeAdded' : 'recipe.dislikeRemoved'))
   }
 
   const toggleFavorite = () => {
@@ -134,6 +142,13 @@ export default function RecipeScreen() {
                   <Icon as={Pencil} size={20} color="foreground" />
                 </RoundButton>
               )}
+              <RoundButton
+                label={t(isDisliked ? 'recipe.dislikeRemoved' : 'recipe.dislike')}
+                onPress={toggleDisliked}
+                testID="dislike-button"
+              >
+                <Icon as={ThumbsDown} size={20} color={isDisliked ? 'destructive' : 'foreground'} />
+              </RoundButton>
               <RoundButton label={t('recipe.share')} onPress={share} testID="share-button">
                 <Icon as={Share2} size={20} color="foreground" />
               </RoundButton>

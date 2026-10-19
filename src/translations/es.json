@@ -106,7 +106,8 @@
     "me": "Yo",
     "occasionCta": "Ver platos",
     "planTitle": "Menú semanal",
-    "planSubtitle": "Desayuno, almuerzo y cena para 7 días"
+    "planSubtitle": "Desayuno, almuerzo y cena para 7 días",
+    "notForMe": "No es para mí"
   },
   "recipe": {
     "ingredients": "Ingredientes",
@@ -128,7 +129,10 @@
     "delete": "Eliminar plato",
     "deleteConfirm": "¿Eliminar este plato?",
     "myDish": "Mi plato",
-    "readAloud": "Leer en voz alta"
+    "readAloud": "Leer en voz alta",
+    "dislike": "No es para mí",
+    "dislikeAdded": "Oculto de la ruleta, el menú y los avisos. Puedes deshacerlo en Mi dieta.",
+    "dislikeRemoved": "Se vuelve a mostrar"
   },
   "cook": {
     "step": "Paso {{current}} de {{total}}",
@@ -340,7 +344,9 @@
       "alcohol": "Alcohol (vino, mirin)"
     },
     "noSpicy": "Comida picante",
-    "halal": "Halal: marca cerdo y alcohol"
+    "halal": "Halal: marca cerdo y alcohol",
+    "hiddenTitle": "Platos ocultos",
+    "hiddenHint": "Toca un plato para volver a mostrarlo."
   },
   "household": {
     "title": "Familia",

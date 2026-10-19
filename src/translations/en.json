@@ -106,7 +106,8 @@
     "me": "Me",
     "occasionCta": "See dishes",
     "planTitle": "Weekly menu",
-    "planSubtitle": "Breakfast, lunch and dinner for 7 days"
+    "planSubtitle": "Breakfast, lunch and dinner for 7 days",
+    "notForMe": "Not for me"
   },
   "recipe": {
     "ingredients": "Ingredients",
@@ -128,7 +129,10 @@
     "delete": "Delete dish",
     "deleteConfirm": "Delete this dish?",
     "myDish": "My dish",
-    "readAloud": "Read aloud"
+    "readAloud": "Read aloud",
+    "dislike": "Not for me",
+    "dislikeAdded": "Hidden from the wheel, menu and reminders. Undo in My diet.",
+    "dislikeRemoved": "Shown again"
   },
   "cook": {
     "step": "Step {{current}} of {{total}}",
@@ -340,7 +344,9 @@
       "alcohol": "Alcohol (wine, mirin)"
     },
     "noSpicy": "Spicy food",
-    "halal": "Halal: turn off pork and alcohol"
+    "halal": "Halal: turn off pork and alcohol",
+    "hiddenTitle": "Hidden dishes",
+    "hiddenHint": "Tap to show a dish again."
   },
   "household": {
     "title": "Family",

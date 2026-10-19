@@ -103,7 +103,8 @@
     "me": "我",
     "occasionCta": "看看菜品",
     "planTitle": "一周菜单",
-    "planSubtitle": "7 天的早餐、午餐和晚餐"
+    "planSubtitle": "7 天的早餐、午餐和晚餐",
+    "notForMe": "不合我口味"
   },
   "recipe": {
     "ingredients": "食材",
@@ -124,7 +125,10 @@
     "delete": "删除菜品",
     "deleteConfirm": "删除这道菜？",
     "myDish": "我的菜",
-    "readAloud": "朗读"
+    "readAloud": "朗读",
+    "dislike": "不合口味",
+    "dislikeAdded": "已从转盘、菜单和提醒中隐藏，可在“我的饮食禁忌”中恢复。",
+    "dislikeRemoved": "已重新显示"
   },
   "cook": {
     "step": "第 {{current}} 步，共 {{total}} 步",
@@ -333,7 +337,9 @@
       "alcohol": "酒（红酒、味醂）"
     },
     "noSpicy": "辣的食物",
-    "halal": "清真：选择猪肉和酒"
+    "halal": "清真：选择猪肉和酒",
+    "hiddenTitle": "已隐藏的菜",
+    "hiddenHint": "点一下菜即可重新显示。"
   },
   "household": {
     "title": "家人",

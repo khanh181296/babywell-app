@@ -121,6 +121,8 @@ export type RecipeFilter = {
   lazy?: boolean
   /** Only these ids (an occasion collection) */
   ids?: string[]
+  /** Dishes the user said they don't like */
+  hide?: string[]
 }
 
 export function filterRecipes(filter: RecipeFilter, recipes: Recipe[] = allRecipes()) {
@@ -133,6 +135,7 @@ export function filterRecipes(filter: RecipeFilter, recipes: Recipe[] = allRecip
     if (filter.noSpicy && recipe.spicy) return false
     if (filter.lazy && !isLazy(recipe)) return false
     if (filter.ids && !filter.ids.includes(recipe.id)) return false
+    if (filter.hide?.includes(recipe.id)) return false
     if (filter.exclude?.length) {
       const tags = recipeTags(recipe)
       if (filter.exclude.some((tag) => tags.has(tag))) return false

@@ -106,7 +106,8 @@
     "me": "Mình",
     "occasionCta": "Xem món",
     "planTitle": "Thực đơn tuần",
-    "planSubtitle": "Sáng, trưa, tối cho 7 ngày"
+    "planSubtitle": "Sáng, trưa, tối cho 7 ngày",
+    "notForMe": "Không hợp với tôi"
   },
   "recipe": {
     "ingredients": "Nguyên liệu",
@@ -128,7 +129,10 @@
     "delete": "Xoá món",
     "deleteConfirm": "Xoá món này?",
     "myDish": "Món của tôi",
-    "readAloud": "Đọc to"
+    "readAloud": "Đọc to",
+    "dislike": "Không hợp",
+    "dislikeAdded": "Đã ẩn món này khỏi vòng quay, thực đơn và thông báo. Hiện lại trong Chế độ ăn của tôi.",
+    "dislikeRemoved": "Đã hiện lại món này"
   },
   "cook": {
     "step": "Bước {{current}}/{{total}}",
@@ -340,7 +344,9 @@
       "alcohol": "Rượu (vang, mirin)"
     },
     "noSpicy": "Đồ cay",
-    "halal": "Halal: chọn thịt heo và rượu"
+    "halal": "Halal: chọn thịt heo và rượu",
+    "hiddenTitle": "Món đã ẩn",
+    "hiddenHint": "Bấm vào món để hiện lại."
   },
   "household": {
     "title": "Gia đình",

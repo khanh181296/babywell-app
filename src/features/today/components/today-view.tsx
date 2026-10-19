@@ -83,6 +83,8 @@ export function TodayView() {
   const noSpicy = useKitchenStore((state) => state.noSpicy)
   const members = useKitchenStore((state) => state.members)
   const eatingToday = useKitchenStore((state) => state.eatingToday)
+  const disliked = useKitchenStore((state) => state.disliked)
+  const favorites = useKitchenStore((state) => state.favorites)
   const weatherEnabled = useKitchenStore((state) => state.weatherEnabled)
   const customRecipes = useCustomRecipes((state) => state.recipes)
   const plus = usePremium((state) => state.plus)
@@ -100,8 +102,8 @@ export function TodayView() {
   const { consumeSpin, addBonusSpins } = useKitchenStore.getState()
 
   const exclusions = useMemo(
-    () => activeExclusions({ exclude, noSpicy, members, eatingToday }),
-    [exclude, noSpicy, members, eatingToday],
+    () => activeExclusions({ exclude, noSpicy, members, eatingToday, disliked }),
+    [exclude, noSpicy, members, eatingToday, disliked],
   )
   const candidates = useMemo(
     () =>
@@ -123,12 +125,17 @@ export function TodayView() {
     return history.filter((entry) => entry.at >= since).map((entry) => entry.recipeId)
   }, [history, now])
 
+  // Favorites and dishes cooked before teach the wheel what the user enjoys
+  const liked = useMemo(
+    () => [...new Set([...favorites, ...history.map((entry) => entry.recipeId)])],
+    [favorites, history],
+  )
   const [seed, setSeed] = useState(1)
   const wheel = useMemo(
-    () => sampleForWheel(candidates, recent, 8, seededRandom(seed), prefer),
+    () => sampleForWheel(candidates, recent, 8, seededRandom(seed), prefer, liked),
     // prefer only changes with the weather
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [candidates, recent, seed, weather?.mood],
+    [candidates, recent, seed, weather?.mood, liked],
   )
   const [spinning, setSpinning] = useState(false)
   const [result, setResult] = useState<Recipe | null>(null)
@@ -172,7 +179,7 @@ export function TodayView() {
     if (spinning || !candidates.length) return
     if (!plus && !consumeSpin()) return
     const nextSeed = Math.floor(Math.random() * 2 ** 31)
-    const next = sampleForWheel(candidates, recent, 8, seededRandom(nextSeed), prefer)
+    const next = sampleForWheel(candidates, recent, 8, seededRandom(nextSeed), prefer, liked)
     const index = Math.floor(Math.random() * next.length)
     setResult(null)
     setSpinning(true)
@@ -373,7 +380,7 @@ export function TodayView() {
         </View>
       )}
 
-      {result && <ResultCard recipe={result} meal={meal} />}
+      {result && <ResultCard recipe={result} meal={meal} onHide={() => setResult(null)} />}
       {!result && !spinning && candidates.length > 0 && (
         <Text tone="muted" className="px-8 text-center">
           {t('today.tapToSpin')}
@@ -414,7 +421,7 @@ export function TodayView() {
   )
 }
 
-function ResultCard({ recipe, meal }: { recipe: Recipe; meal: Meal }) {
+function ResultCard({ recipe, meal, onHide }: { recipe: Recipe; meal: Meal; onHide: () => void }) {
   const { t } = useTranslation()
   const { text } = useRecipeText()
   const isFavorite = useKitchenStore((state) => state.favorites.includes(recipe.id))
@@ -446,6 +453,17 @@ function ResultCard({ recipe, meal }: { recipe: Recipe; meal: Meal }) {
         </View>
         <Text tone="muted">{text(recipe.description)}</Text>
         <Button label={t('today.seeRecipe')} onPress={() => router.push(`/recipe/${recipe.id}`)} />
+        <Button
+          variant="ghost"
+          label={`👎 ${t('today.notForMe')}`}
+          testID="dislike-result"
+          onPress={() => {
+            void Haptics.selectionAsync()
+            useKitchenStore.getState().toggleDisliked(recipe.id)
+            toast.info(t('recipe.dislikeAdded'))
+            onHide()
+          }}
+        />
       </View>
     </Animated.View>
   )

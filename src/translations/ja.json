@@ -103,7 +103,8 @@
     "me": "わたし",
     "occasionCta": "料理を見る",
     "planTitle": "1週間の献立",
-    "planSubtitle": "7日分の朝・昼・夜"
+    "planSubtitle": "7日分の朝・昼・夜",
+    "notForMe": "好みじゃない"
   },
   "recipe": {
     "ingredients": "材料",
@@ -124,7 +125,10 @@
     "delete": "料理を削除",
     "deleteConfirm": "この料理を削除しますか？",
     "myDish": "マイ料理",
-    "readAloud": "読み上げ"
+    "readAloud": "読み上げ",
+    "dislike": "好みじゃない",
+    "dislikeAdded": "ルーレット、献立、通知から非表示にしました。食事制限の画面で元に戻せます。",
+    "dislikeRemoved": "再び表示します"
   },
   "cook": {
     "step": "ステップ {{current}}/{{total}}",
@@ -333,7 +337,9 @@
       "alcohol": "アルコール（ワイン、みりん）"
     },
     "noSpicy": "辛いもの",
-    "halal": "ハラール：豚肉とアルコールを選択"
+    "halal": "ハラール：豚肉とアルコールを選択",
+    "hiddenTitle": "非表示の料理",
+    "hiddenHint": "料理をタップすると再表示します。"
   },
   "household": {
     "title": "家族",

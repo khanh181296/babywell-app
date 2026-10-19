@@ -49,6 +49,9 @@ type KitchenState = {
   spins: { day: string; used: number; bonus: number }
 
   toggleFavorite: (recipeId: string) => boolean
+  /** Dishes hidden from the wheel, menu and reminders */
+  disliked: string[]
+  toggleDisliked: (recipeId: string) => boolean
   markCooked: (recipeId: string) => void
   addToShopping: (items: Omit<ShoppingItem, 'key' | 'checked'>[]) => number
   toggleShopping: (key: string) => void
@@ -82,6 +85,7 @@ export const useKitchenStore = create<KitchenState>()(
   persist(
     (set, get) => ({
       favorites: [],
+      disliked: [],
       history: [],
       shopping: [],
       fridge: [],
@@ -100,6 +104,17 @@ export const useKitchenStore = create<KitchenState>()(
       remindersEnabled: false,
       spins: { day: today(), used: 0, bonus: 0 },
 
+      toggleDisliked: (recipeId) => {
+        const hidden = get().disliked.includes(recipeId)
+        set((state) => ({
+          disliked: hidden
+            ? state.disliked.filter((id) => id !== recipeId)
+            : [recipeId, ...state.disliked],
+          // A disliked dish is no longer a favorite
+          favorites: hidden ? state.favorites : state.favorites.filter((id) => id !== recipeId),
+        }))
+        return !hidden
+      },
       toggleFavorite: (recipeId) => {
         const isFavorite = get().favorites.includes(recipeId)
         set((state) => ({
@@ -239,12 +254,13 @@ export function spinsLeft(spins: KitchenState['spins']) {
 
 /** Everything the current eaters avoid: my own exclusions plus today's members */
 export function activeExclusions(
-  state: Pick<KitchenState, 'exclude' | 'noSpicy' | 'members' | 'eatingToday'>,
+  state: Pick<KitchenState, 'exclude' | 'noSpicy' | 'members' | 'eatingToday' | 'disliked'>,
 ) {
   const members = state.members.filter((member) => state.eatingToday.includes(member.id))
   return {
     exclude: [...new Set([...state.exclude, ...members.flatMap((member) => member.avoid)])],
     noSpicy: state.noSpicy || members.some((member) => member.noSpicy),
+    hide: state.disliked,
   }
 }
 

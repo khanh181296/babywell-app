@@ -1,17 +1,39 @@
+import { Image } from 'expo-image'
 import { View } from 'react-native'
 
 import { Text } from '@/components/ui'
 import { useThemeColors } from '@/lib/theme'
 import { cn } from '@/lib/utils'
 
+import { DISH_IMAGES } from '../data/images'
 import { CUISINE_STYLE } from '../style'
 import type { Cuisine } from '../types'
 
-type EmojiTileProps = { emoji: string; cuisine: Cuisine; size?: number; className?: string }
+type EmojiTileProps = {
+  emoji: string
+  cuisine: Cuisine
+  size?: number
+  className?: string
+  /** Shows the dish photo when one exists */
+  recipeId?: string
+}
 
-/** Big friendly emoji on the cuisine's pastel color, used in place of a photo */
-export function EmojiTile({ emoji, cuisine, size = 64, className }: EmojiTileProps) {
+export const hasDishImage = (recipeId: string) => recipeId in DISH_IMAGES
+
+/** Dish photo when there is one, otherwise a big friendly emoji on the cuisine's pastel color */
+export function EmojiTile({ emoji, cuisine, size = 64, className, recipeId }: EmojiTileProps) {
   const { scheme } = useThemeColors()
+  const photo = recipeId ? DISH_IMAGES[recipeId] : undefined
+  if (photo)
+    return (
+      <Image
+        source={photo}
+        contentFit="cover"
+        transition={150}
+        accessibilityIgnoresInvertColors
+        style={{ width: size, height: size, borderRadius: Math.max(12, size * 0.16) }}
+      />
+    )
   return (
     <View
       className={cn('items-center justify-center rounded-xl', className)}

@@ -1,6 +1,6 @@
 export * from './catalog'
 export { Chip } from './components/chip'
-export { EmojiText, EmojiTile } from './components/emoji-tile'
+export { EmojiText, EmojiTile, hasDishImage } from './components/emoji-tile'
 export { RecipeCard } from './components/recipe-card'
 export { RecipeMeta } from './components/recipe-meta'
 export { SafetyCard } from './components/safety-card'

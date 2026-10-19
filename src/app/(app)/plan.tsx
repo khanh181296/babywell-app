@@ -178,7 +178,7 @@ function PlanSlot({ day, meal, onSwap }: { day: PlanDay; meal: Meal; onSwap: () 
         onPress={() => router.push(`/recipe/${recipe.id}`)}
         className="flex-1 flex-row items-center gap-3 active:opacity-70"
       >
-        <EmojiTile emoji={recipe.emoji} cuisine={recipe.cuisine} size={48} />
+        <EmojiTile emoji={recipe.emoji} cuisine={recipe.cuisine} size={48} recipeId={recipe.id} />
         <View className="flex-1">
           <Text variant="caption" tone="muted">
             {MEAL_EMOJI[meal]} {t(`meals.${meal}`)} · {duration(recipe.minutes)}

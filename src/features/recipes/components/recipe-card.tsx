@@ -30,7 +30,7 @@ export function RecipeCard({ recipe, note, right, className }: RecipeCardProps) 
         className,
       )}
     >
-      <EmojiTile emoji={recipe.emoji} cuisine={recipe.cuisine} size={64} />
+      <EmojiTile emoji={recipe.emoji} cuisine={recipe.cuisine} size={64} recipeId={recipe.id} />
       <View className="flex-1 gap-1">
         <Text variant="h3" numberOfLines={2}>
           {CUISINE_STYLE[recipe.cuisine].flag} {text(recipe.name)}

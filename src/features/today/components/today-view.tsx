@@ -450,7 +450,7 @@ function ResultCard({ recipe, meal, onHide }: { recipe: Recipe; meal: Meal; onHi
     <Animated.View entering={entering(ZoomIn.springify().damping(14))} className="mx-5">
       <View className="gap-4 rounded-2xl border-2 border-primary bg-card p-5">
         <View className="flex-row items-center gap-4">
-          <EmojiTile emoji={recipe.emoji} cuisine={recipe.cuisine} size={84} />
+          <EmojiTile emoji={recipe.emoji} cuisine={recipe.cuisine} size={84} recipeId={recipe.id} />
           <View className="flex-1 gap-1">
             <Text variant="caption" tone="primary">
               {CUISINE_STYLE[recipe.cuisine].flag} {t(`cuisines.${recipe.cuisine}`)}

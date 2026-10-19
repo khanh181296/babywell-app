@@ -24,6 +24,7 @@ import {
   CUISINE_STYLE,
   EmojiTile,
   getRecipe,
+  hasDishImage,
   RecipeMeta,
   SafetyCard,
   scaleAmount,
@@ -165,7 +166,8 @@ export default function RecipeScreen() {
             <EmojiTile
               emoji={recipe.emoji}
               cuisine={recipe.cuisine}
-              size={140}
+              recipeId={recipe.id}
+              size={hasDishImage(recipe.id) ? 220 : 140}
               className="mt-2 bg-transparent"
             />
           </Float>

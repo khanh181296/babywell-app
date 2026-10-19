@@ -472,5 +472,23 @@
   },
   "legal": {
     "contactInApp": "ストアページの連絡先"
+  },
+  "feedback": {
+    "title": "ご意見箱",
+    "heading": "Yumwellを一緒に育てよう！",
+    "subtitle": "アイデアやバグ、追加してほしい料理はありますか？メモを送ってください。全部読みます。",
+    "kindLabel": "内容",
+    "kinds": {
+      "idea": "アイデア",
+      "bug": "バグ報告",
+      "dish": "新しい料理",
+      "love": "応援"
+    },
+    "moodLabel": "アプリの感想は？",
+    "placeholder": "ここにメモを書いてください…",
+    "send": "メモを送る",
+    "privacy": "メモはメールアプリで開きます。Yumwellの改善にのみ使います。",
+    "noEmail": "ご意見箱はまだ設定されていません。",
+    "noMailApp": "メールアプリが見つかりません。{{email}} までお送りください"
   }
 }

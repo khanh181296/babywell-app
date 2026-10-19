@@ -479,5 +479,23 @@
   },
   "legal": {
     "contactInApp": "địa chỉ liên hệ trên trang của app ở cửa hàng ứng dụng"
+  },
+  "feedback": {
+    "title": "Hòm thư góp ý",
+    "heading": "Cùng Yumwell lớn lên nhé!",
+    "subtitle": "Có ý tưởng, gặp lỗi hay muốn thêm món? Gửi một lời nhắn, tụi mình đọc hết.",
+    "kindLabel": "Bạn muốn góp ý về",
+    "kinds": {
+      "idea": "Ý tưởng",
+      "bug": "Báo lỗi",
+      "dish": "Món mới",
+      "love": "Gửi lời yêu"
+    },
+    "moodLabel": "Bạn thấy app thế nào?",
+    "placeholder": "Viết lời nhắn của bạn ở đây…",
+    "send": "Gửi lời nhắn",
+    "privacy": "Lời nhắn sẽ mở trong ứng dụng email của bạn. Tụi mình chỉ dùng để làm app tốt hơn.",
+    "noEmail": "Hòm thư góp ý chưa được thiết lập.",
+    "noMailApp": "Không tìm thấy ứng dụng email. Gửi cho tụi mình qua {{email}}"
   }
 }

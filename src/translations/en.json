@@ -479,5 +479,23 @@
   },
   "legal": {
     "contactInApp": "the contact address on the store page"
+  },
+  "feedback": {
+    "title": "Feedback box",
+    "heading": "Help Yumwell grow!",
+    "subtitle": "Got an idea, found a bug or want a new dish? Leave us a note, we read every one.",
+    "kindLabel": "What is it about?",
+    "kinds": {
+      "idea": "Idea",
+      "bug": "Bug",
+      "dish": "New dish",
+      "love": "Just saying hi"
+    },
+    "moodLabel": "How do you feel about the app?",
+    "placeholder": "Write your note here…",
+    "send": "Send note",
+    "privacy": "Your note opens in your email app. We only use it to improve Yumwell.",
+    "noEmail": "The feedback box is not set up yet.",
+    "noMailApp": "No email app found. Write to us at {{email}}"
   }
 }

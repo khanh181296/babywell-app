@@ -1,6 +1,6 @@
 import * as Application from 'expo-application'
 import { router } from 'expo-router'
-import { FileText, Info, Lock, Scale, Server, Trash2 } from 'lucide-react-native'
+import { FileText, Info, Lock, Mail, Scale, Server, Trash2 } from 'lucide-react-native'
 import { useTranslation } from 'react-i18next'
 
 import { dialog } from '@/components/feedback'
@@ -24,6 +24,13 @@ export function AboutSection() {
 
   return (
     <>
+      <Card>
+        <ListItem
+          icon={Mail}
+          title={`💌 ${t('feedback.title')}`}
+          onPress={() => router.push('/feedback')}
+        />
+      </Card>
       <Card>
         <ListItem
           icon={Lock}

@@ -472,5 +472,23 @@
   },
   "legal": {
     "contactInApp": "应用商店页面上的联系方式"
+  },
+  "feedback": {
+    "title": "意见箱",
+    "heading": "和 Yumwell 一起成长！",
+    "subtitle": "有想法、发现问题或想要新菜？给我们留言吧，每条都会认真看。",
+    "kindLabel": "关于什么？",
+    "kinds": {
+      "idea": "想法",
+      "bug": "问题反馈",
+      "dish": "新菜",
+      "love": "加油"
+    },
+    "moodLabel": "你觉得这个应用怎么样？",
+    "placeholder": "在这里写下你的留言…",
+    "send": "发送留言",
+    "privacy": "留言会在你的邮件应用中打开，我们只用来改进 Yumwell。",
+    "noEmail": "意见箱尚未设置。",
+    "noMailApp": "找不到邮件应用，请发送到 {{email}}"
   }
 }

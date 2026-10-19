@@ -472,5 +472,23 @@
   },
   "legal": {
     "contactInApp": "스토어 페이지의 연락처"
+  },
+  "feedback": {
+    "title": "의견함",
+    "heading": "Yumwell과 함께 자라요!",
+    "subtitle": "아이디어, 버그, 새로운 요리 제안이 있나요? 메모를 남겨 주세요. 모두 읽어요.",
+    "kindLabel": "어떤 내용인가요?",
+    "kinds": {
+      "idea": "아이디어",
+      "bug": "버그",
+      "dish": "새 요리",
+      "love": "응원해요"
+    },
+    "moodLabel": "앱은 어떠세요?",
+    "placeholder": "여기에 메모를 적어 주세요…",
+    "send": "메모 보내기",
+    "privacy": "메모는 이메일 앱에서 열려요. Yumwell을 개선하는 데만 사용해요.",
+    "noEmail": "의견함이 아직 설정되지 않았어요.",
+    "noMailApp": "이메일 앱이 없어요. {{email}}로 보내 주세요"
   }
 }

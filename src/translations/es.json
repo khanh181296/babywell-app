@@ -479,5 +479,23 @@
   },
   "legal": {
     "contactInApp": "la dirección de contacto de la ficha de la tienda"
+  },
+  "feedback": {
+    "title": "Buzón de sugerencias",
+    "heading": "¡Ayuda a Yumwell a crecer!",
+    "subtitle": "¿Tienes una idea, un error o quieres un plato nuevo? Déjanos una nota, las leemos todas.",
+    "kindLabel": "¿Sobre qué es?",
+    "kinds": {
+      "idea": "Idea",
+      "bug": "Error",
+      "dish": "Plato nuevo",
+      "love": "Solo saludar"
+    },
+    "moodLabel": "¿Qué te parece la app?",
+    "placeholder": "Escribe tu nota aquí…",
+    "send": "Enviar nota",
+    "privacy": "Tu nota se abre en tu app de correo. Solo la usamos para mejorar Yumwell.",
+    "noEmail": "El buzón aún no está configurado.",
+    "noMailApp": "No hay app de correo. Escríbenos a {{email}}"
   }
 }

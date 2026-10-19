@@ -4,7 +4,7 @@
 //        defaults: assets/dishes-src  ../yumwell-site
 // Name each photo after the recipe id, e.g. pho-bo.png. Then push the website repo.
 import { execFileSync } from 'node:child_process'
-import { existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { basename, extname, join } from 'node:path'
 
 const SOURCE = process.argv[2] ?? 'assets/dishes-src'
@@ -19,6 +19,15 @@ if (existsSync(SOURCE)) {
   for (const file of readdirSync(SOURCE)) {
     if (!/\.(png|jpe?g|webp)$/i.test(file)) continue
     const id = basename(file, extname(file)).toLowerCase()
+    // Centre-crop to a square first so landscape photos are not squashed
+    const square = join(OUTPUT, `${id}.square.png`)
+    const size = execFileSync('sips', ['-g', 'pixelWidth', '-g', 'pixelHeight', join(SOURCE, file)])
+      .toString()
+      .match(/\d+/g)
+      .slice(-2)
+      .map(Number)
+    const side = String(Math.min(...size))
+    execFileSync('sips', ['-s', 'format', 'png', '-c', side, side, join(SOURCE, file), '--out', square])
     execFileSync('cwebp', [
       '-quiet',
       '-q',
@@ -26,10 +35,11 @@ if (existsSync(SOURCE)) {
       '-resize',
       String(SIZE),
       String(SIZE),
-      join(SOURCE, file),
+      square,
       '-o',
       join(OUTPUT, `${id}.webp`),
     ])
+    rmSync(square)
   }
 }
 

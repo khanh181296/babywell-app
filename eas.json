@@ -57,7 +57,8 @@
       },
       "ios": {
         "simulator": true
-      }
+      },
+      "channel": "e2e"
     }
   },
   "submit": {

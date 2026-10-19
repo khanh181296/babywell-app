@@ -10,6 +10,8 @@ import { renderScreen } from '@/test/render'
 jest.mock('expo-router', () => ({
   router: { push: jest.fn(), back: jest.fn() },
   useLocalSearchParams: () => ({}),
+  useFocusEffect: (effect: () => () => void) =>
+    jest.requireActual('react').useEffect(effect, [effect]),
 }))
 
 describe('weekly menu', () => {

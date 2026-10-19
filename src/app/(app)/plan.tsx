@@ -1,7 +1,7 @@
 import * as Haptics from 'expo-haptics'
 import { router } from 'expo-router'
 import { RefreshCw, ShoppingBasket, Sparkles } from 'lucide-react-native'
-import { useMemo, useState } from 'react'
+import { useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Pressable, ScrollView, View } from 'react-native'
 import { SafeAreaView } from 'react-native-safe-area-context'
@@ -10,7 +10,7 @@ import { toast } from '@/components/feedback'
 import { Button, Icon, Text } from '@/components/ui'
 import { KcalBar, mealFit, useDailyTarget } from '@/features/health'
 import { activeExclusions, type PlanDay, useKitchenStore } from '@/features/kitchen'
-import { dayKey, generatePlan, planRecipeIds } from '@/features/plan'
+import { generatePlan, planRecipeIds } from '@/features/plan'
 import {
   EmojiTile,
   estimateCalories,
@@ -23,6 +23,7 @@ import {
 } from '@/features/recipes'
 import { analytics } from '@/lib/analytics'
 import { useLanguage } from '@/lib/i18n'
+import { useToday } from '@/lib/utils'
 
 const MEAL_EMOJI: Record<Meal, string> = { breakfast: '🌅', lunch: '☀️', dinner: '🌙' }
 
@@ -33,7 +34,7 @@ export default function PlanScreen() {
   const { language } = useLanguage()
   const plan = useKitchenStore((state) => state.plan)
   const target = useDailyTarget()
-  const [today] = useState(() => dayKey(new Date()))
+  const today = useToday()
   // Keep only today and the days ahead
   const days = useMemo(() => plan.filter((day) => day.date >= today), [plan, today])
 

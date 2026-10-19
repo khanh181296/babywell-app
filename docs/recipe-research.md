@@ -97,3 +97,9 @@ Mỗi món tham khảo công thức gốc ở các trang dưới đây rồi vi�
 | Súp cà chua nướng                         | Inspired Taste (Tomato Soup with Lemon and Thyme)              |
 | Trứng ốp lết phô mai                      | Australian Eggs (Classic Omelette)                             |
 | Tôm sốt bơ tỏi                            | RecipeTin Eats (Garlic Prawns)                                 |
+
+## Đợt 4 — món sáng và món chay (14 món)
+
+Cháo gà, xôi đậu xanh, đậu hũ chiên sả ớt, canh bí đỏ nấm chay, bánh hành chiên, bánh khoai tây Hàn, cơm nắm nướng, cà tím nướng miso, cá hồi muối nướng, cháo Thái (jok), heo nướng xiên ăn xôi, đậu hũ xào lá húng, đậu hũ chiên chấm sốt đậu phộng, bánh mì nướng bơ và trứng.
+
+Đợt này viết theo cách nấu phổ biến, ai cũng biết của từng món, không dựa vào công thức của một trang cụ thể nào, nên không chép văn bản của ai. Nhiệt độ và cách xử lý cho an toàn theo USDA FSIS và "5 chìa khoá" của WHO, giống các đợt trước: gà 74°C, thịt xay 71°C, cá 63°C, trứng chín lòng trắng, chiên ngập dầu không quá 1/3 nồi.

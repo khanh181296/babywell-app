@@ -117,7 +117,7 @@
     "addMissing": "Añadir a la lista de la compra",
     "addedToShopping_one": "Se añadió {{count}} artículo a tu lista",
     "addedToShopping_other": "Se añadieron {{count}} artículos a tu lista",
-    "marinate": "+ {{time}} de marinado",
+    "marinate": "+ {{time}} de preparación previa",
     "favoriteAdded": "Guardado en favoritos",
     "favoriteRemoved": "Eliminado de favoritos",
     "notFound": "No se encontró esta receta.",

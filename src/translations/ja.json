@@ -113,7 +113,7 @@
     "startCooking": "料理をはじめる",
     "addMissing": "買い物リストに追加",
     "addedToShopping_other": "買い物リストに{{count}}点追加しました",
-    "marinate": "+ 漬け込み{{time}}",
+    "marinate": "+ 下準備{{time}}",
     "favoriteAdded": "お気に入りに保存しました",
     "favoriteRemoved": "お気に入りから削除しました",
     "notFound": "このレシピは見つかりません。",

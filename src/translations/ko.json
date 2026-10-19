@@ -113,7 +113,7 @@
     "startCooking": "요리 시작",
     "addMissing": "장보기 목록에 추가",
     "addedToShopping_other": "장보기 목록에 {{count}}개를 추가했어요",
-    "marinate": "+ 재우기 {{time}}",
+    "marinate": "+ 미리 준비 {{time}}",
     "favoriteAdded": "즐겨찾기에 저장했어요",
     "favoriteRemoved": "즐겨찾기에서 삭제했어요",
     "notFound": "레시피를 찾을 수 없어요.",

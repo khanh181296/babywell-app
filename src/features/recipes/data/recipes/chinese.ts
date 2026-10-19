@@ -865,4 +865,56 @@ export const chinese = [
       ],
     ],
   }),
+  recipe({
+    id: 'scallion-pancakes',
+    cuisine: 'chinese',
+    emoji: '🥞',
+    name: {
+      en: 'Scallion Pancakes',
+      vi: 'Bánh hành chiên',
+      es: 'Tortitas de cebolleta',
+      ko: '총유빙 (파전병)',
+      ja: '葱油餅（ねぎもち）',
+      zh: '葱油饼',
+    },
+    description: {
+      en: 'Flaky, chewy pan-fried flatbreads layered with scallions, a favorite Chinese breakfast and snack.',
+      vi: 'Bánh bột mì nhiều lớp cuộn hành lá, áp chảo giòn ngoài dai trong, món sáng và ăn vặt quen thuộc của người Hoa.',
+    },
+    meals: ['breakfast', 'lunch'],
+    type: 'snack',
+    vegetarian: true,
+    spicy: false,
+    minutes: 45,
+    marinateMinutes: 30,
+    difficulty: 2,
+    servings: 4,
+    ingredients: [
+      ['flour', 300, 'g'],
+      ['salt', 1, 'tsp'],
+      ['scallion', 6, 'stalk'],
+      ['oil', 6, 'tbsp'],
+      ['five_spice', 0.25, 'tsp'],
+    ],
+    steps: [
+      [
+        'Stir 120 ml of boiling water into the flour with chopsticks, then add about 80 ml of cold water a little at a time to make a soft dough. Knead for 5 minutes until smooth, cover and rest.',
+        'Rót 120 ml nước sôi vào bột mì, dùng đũa khuấy, rồi thêm dần khoảng 80 ml nước nguội đến khi thành khối bột mềm. Nhồi 5 phút cho mịn, đậy lại để bột nghỉ.',
+        30,
+      ],
+      [
+        'Mix 2 tablespoons of oil with the salt and five-spice. Finely chop the scallions.',
+        'Trộn 2 muỗng canh dầu với muối và ngũ vị hương. Thái nhỏ hành lá.',
+      ],
+      [
+        'Divide the dough into 4. Roll each piece into a thin rectangle, brush with the spiced oil and scatter with scallions. Roll it up like a rope, coil it into a snail, tuck the end under and gently roll it flat to about 5 mm.',
+        'Chia bột làm 4. Cán mỗi phần thành miếng mỏng hình chữ nhật, quét dầu gia vị, rắc hành. Cuộn lại thành dây, cuộn tròn như vỏ ốc, giấu đầu bột xuống dưới rồi cán nhẹ dẹt còn khoảng 5 mm.',
+      ],
+      [
+        'Fry each pancake in 1 tablespoon of oil over medium heat for about 3 minutes per side until golden and crisp. Scrunch it with two spatulas to open the layers, then cut into wedges.',
+        'Áp chảo từng bánh với 1 muỗng canh dầu ở lửa vừa, mỗi mặt khoảng 3 phút đến khi vàng giòn. Dùng hai xẻng ép nhẹ cho bánh tách lớp rồi cắt miếng.',
+        6,
+      ],
+    ],
+  }),
 ]

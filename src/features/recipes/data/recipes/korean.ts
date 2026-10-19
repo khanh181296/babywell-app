@@ -886,4 +886,56 @@ export const korean = [
       ],
     ],
   }),
+  recipe({
+    id: 'gamja-jeon',
+    cuisine: 'korean',
+    emoji: '🥔',
+    name: {
+      en: 'Korean Potato Pancakes',
+      vi: 'Bánh khoai tây Hàn Quốc',
+      es: 'Tortitas coreanas de patata',
+      ko: '감자전',
+      ja: 'カムジャジョン（じゃがいもチヂミ）',
+      zh: '韩式土豆饼',
+    },
+    description: {
+      en: 'Crispy pancakes made from just grated potato and its own starch, served with a soy-vinegar dip.',
+      vi: 'Bánh giòn làm từ khoai tây bào và chính tinh bột của khoai, chấm nước tương pha giấm.',
+    },
+    meals: ['breakfast', 'lunch', 'dinner'],
+    type: 'snack',
+    vegetarian: true,
+    spicy: false,
+    minutes: 30,
+    difficulty: 1,
+    servings: 2,
+    ingredients: [
+      ['potato', 3, 'piece'],
+      ['salt', 0.5, 'tsp'],
+      ['oil', 4, 'tbsp'],
+      ['chili', 1, 'piece'],
+      ['soy_sauce', 2, 'tbsp'],
+      ['vinegar', 1, 'tbsp'],
+    ],
+    steps: [
+      [
+        'Peel and finely grate the potatoes. Press them in a sieve over a bowl to squeeze out the liquid. Let the liquid settle, then pour off the water and keep the white starch at the bottom.',
+        'Gọt vỏ và bào nhuyễn khoai tây. Cho vào rây đặt trên bát, ép ra nước. Để nước lắng rồi chắt bỏ phần nước trong, giữ lại lớp tinh bột trắng dưới đáy.',
+        5,
+      ],
+      [
+        'Mix the grated potato with the starch, the salt and the thinly sliced chili.',
+        'Trộn khoai bào với tinh bột, muối và ớt thái mỏng.',
+      ],
+      [
+        'Heat 2 tablespoons of oil in a pan over medium heat. Spoon in thin rounds and cook until golden and crisp on both sides, adding oil as needed.',
+        'Đun nóng 2 muỗng canh dầu ở lửa vừa. Múc hỗn hợp thành từng bánh tròn mỏng, chiên đến khi hai mặt vàng giòn, thêm dầu khi cần.',
+        8,
+      ],
+      [
+        'Stir the soy sauce, vinegar and 1 tablespoon of water together for dipping. Serve the pancakes hot.',
+        'Pha nước tương, giấm và 1 muỗng canh nước làm nước chấm. Ăn bánh khi còn nóng.',
+      ],
+    ],
+  }),
 ]

@@ -54,6 +54,8 @@ const ROWS: Row[] = [
   ['morning_glory', 'vegetable', false, 'Water spinach', 'Rau muống', 'Espinaca de agua', '공심채', '空芯菜', '空心菜'],
   ['spinach', 'vegetable', false, 'Spinach', 'Rau chân vịt', 'Espinaca', '시금치', 'ほうれん草', '菠菜'],
   ['bean_sprouts', 'vegetable', false, 'Bean sprouts', 'Giá đỗ', 'Brotes de soja', '숙주', 'もやし', '豆芽'],
+  ['pumpkin', 'vegetable', false, 'Pumpkin', 'Bí đỏ', 'Calabaza', '단호박', 'かぼちゃ', '南瓜'],
+  ['avocado', 'vegetable', false, 'Avocado', 'Quả bơ', 'Aguacate', '아보카도', 'アボカド', '牛油果'],
   ['cucumber', 'vegetable', false, 'Cucumber', 'Dưa leo', 'Pepino', '오이', 'きゅうり', '黄瓜'],
   ['lettuce', 'vegetable', false, 'Lettuce', 'Xà lách', 'Lechuga', '상추', 'レタス', '生菜'],
   ['mushroom', 'vegetable', false, 'Mushrooms', 'Nấm', 'Champiñones', '버섯', 'きのこ', '蘑菇'],
@@ -84,6 +86,8 @@ const ROWS: Row[] = [
   ['olives', 'vegetable', false, 'Olives', 'Ô liu', 'Aceitunas', '올리브', 'オリーブ', '橄榄'],
   // Staples
   ['rice', 'staple', false, 'Rice (cooked)', 'Cơm (gạo đã nấu)', 'Arroz cocido', '밥', 'ご飯', '米饭'],
+  ['raw_rice', 'staple', true, 'Uncooked rice', 'Gạo', 'Arroz crudo', '쌀', '米', '大米'],
+  ['mung_beans', 'staple', false, 'Peeled split mung beans', 'Đậu xanh cà vỏ', 'Judías mungo peladas', '깐 녹두', 'むき緑豆', '去皮绿豆'],
   ['sticky_rice', 'staple', false, 'Sticky rice', 'Gạo nếp', 'Arroz glutinoso', '찹쌀', 'もち米', '糯米'],
   ['rice_noodles', 'staple', false, 'Flat rice noodles', 'Bánh phở', 'Fideos de arroz', '쌀국수', 'ライスヌードル', '河粉'],
   ['vermicelli', 'staple', false, 'Rice vermicelli', 'Bún', 'Fideos finos de arroz', '쌀국수면(얇은)', 'ビーフン', '米线'],

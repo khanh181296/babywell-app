@@ -59,7 +59,8 @@ export function safetyTips(recipe: Recipe): SafetyTip[] {
   // Rare beef has its own advice, so skip the generic whole-cut temperature there
   if (has(WHOLE_MEAT) && !tips.has('rareBeef')) tips.add('wholeMeat')
   if (has(SEAFOOD)) tips.add('seafood')
-  if (recipe.marinateMinutes) tips.add('marinate')
+  const rawProtein = [POULTRY, MINCE, MINCED_POULTRY, WHOLE_MEAT, SEAFOOD].some(has)
+  if (recipe.marinateMinutes && rawProtein) tips.add('marinate')
   tips.add('hygiene')
   tips.add('leftovers')
   const order: SafetyTip[] = [

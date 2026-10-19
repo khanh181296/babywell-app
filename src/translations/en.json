@@ -117,7 +117,7 @@
     "addMissing": "Add to shopping list",
     "addedToShopping_one": "Added {{count}} item to your shopping list",
     "addedToShopping_other": "Added {{count}} items to your shopping list",
-    "marinate": "+ {{time}} marinating",
+    "marinate": "+ {{time}} prep ahead",
     "favoriteAdded": "Saved to favorites",
     "favoriteRemoved": "Removed from favorites",
     "notFound": "This recipe could not be found.",

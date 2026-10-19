@@ -117,7 +117,7 @@
     "addMissing": "Thêm vào danh sách đi chợ",
     "addedToShopping_one": "Đã thêm {{count}} món vào danh sách đi chợ",
     "addedToShopping_other": "Đã thêm {{count}} món vào danh sách đi chợ",
-    "marinate": "+ {{time}} ướp",
+    "marinate": "+ {{time}} ướp/ngâm trước",
     "favoriteAdded": "Đã lưu vào yêu thích",
     "favoriteRemoved": "Đã bỏ khỏi yêu thích",
     "notFound": "Không tìm thấy món này.",

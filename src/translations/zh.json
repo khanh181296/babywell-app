@@ -113,7 +113,7 @@
     "startCooking": "开始做菜",
     "addMissing": "加入购物清单",
     "addedToShopping_other": "已将 {{count}} 样加入购物清单",
-    "marinate": "+ 腌制 {{time}}",
+    "marinate": "+ 提前准备 {{time}}",
     "favoriteAdded": "已收藏",
     "favoriteRemoved": "已取消收藏",
     "notFound": "找不到这道菜。",

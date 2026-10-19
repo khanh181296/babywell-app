@@ -6,7 +6,7 @@ Android là chính, iOS chạy được. Ngôn ngữ chính là tiếng Anh, ch�
 
 ## Món ăn
 
-- 84 món thuộc 6 nền ẩm thực: Việt, Trung, Hàn, Nhật, Thái, Âu–Mỹ (mỗi nền 14 món).
+- 98 món thuộc 6 nền ẩm thực: Việt, Trung, Hàn, Nhật, Thái, Âu–Mỹ; nền nào cũng có ít nhất 4 món sáng và 3 món chay.
 - Công thức tham khảo và đối chiếu từ nhiều trang nấu ăn uy tín rồi viết lại thành công thức của app, trong app không ghi nguồn.
 - Phần mô tả và các bước nấu đã dịch đủ 6 ngôn ngữ.
 - Có khoảng 150 nguyên liệu, mỗi nguyên liệu đều có tên đủ 6 ngôn ngữ.

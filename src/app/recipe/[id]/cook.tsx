@@ -26,6 +26,7 @@ import { maybeShowInterstitial, prepareInterstitial } from '@/lib/ads'
 import { analytics } from '@/lib/analytics'
 import { maybeAskForReview } from '@/lib/review'
 import { playEffect } from '@/lib/sound'
+import { bestVoice } from '@/lib/speech'
 import { entering } from '@/lib/utils'
 
 const SPEECH_LOCALE = {
@@ -87,12 +88,16 @@ export default function CookScreen() {
     // Speak in the language the step is actually written in
     const spoken = step.text[language] ? language : 'en'
     setSpeaking(true)
-    Speech.speak(text(step.text), {
-      language: SPEECH_LOCALE[spoken],
-      rate: 0.95,
-      onDone: () => setSpeaking(false),
-      onStopped: () => setSpeaking(false),
-    })
+    const locale = SPEECH_LOCALE[spoken]
+    void bestVoice(locale).then((voice) =>
+      Speech.speak(text(step.text), {
+        language: locale,
+        voice,
+        rate: 0.95,
+        onDone: () => setSpeaking(false),
+        onStopped: () => setSpeaking(false),
+      }),
+    )
   }
 
   const finish = () => {

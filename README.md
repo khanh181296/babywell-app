@@ -27,16 +27,16 @@ Then:
 
 ## What is shared
 
-| Area                      | Where                                                                 |
-| ------------------------- | --------------------------------------------------------------------- |
-| Identity and colors       | `brand.json`, `src/brand.ts`                                          |
-| Icon kit                  | `tools/icons.mjs` from `assets/brand/art.svg`                         |
-| Ads, consent, Plus        | `src/lib/ads`, `src/features/premium`                                 |
-| Languages                 | `src/lib/i18n`, `src/translations` (en, vi, es, ko, ja, zh)           |
-| Reminders                 | `src/lib/reminders`, `src/features/app/reminders.ts`                  |
-| Firebase                  | `src/lib/firebase` (analytics, Crashlytics, push)                     |
-| Settings, feedback, legal | `src/features/settings`, `src/app/feedback.tsx`, `src/features/legal` |
-| Body profile              | `src/features/health`                                                 |
-| Sound and motion          | `src/lib/sound`, `src/components/motion`                              |
+| Area                      | Where                                                                               |
+| ------------------------- | ----------------------------------------------------------------------------------- |
+| Identity and colors       | `brand.json`, `src/brand.ts`, `tools/theme.mjs` (full palette from the brand color) |
+| Icon kit                  | `tools/icons.mjs` from `assets/brand/art.svg`                                       |
+| Ads, consent, Plus        | `src/lib/ads`, `src/features/premium`                                               |
+| Languages                 | `src/lib/i18n`, `src/translations` (en, vi, es, ko, ja, zh)                         |
+| Reminders                 | `src/lib/reminders`, `src/features/app/reminders.ts`                                |
+| Firebase                  | `src/lib/firebase` (analytics, Crashlytics, push)                                   |
+| Settings, feedback, legal | `src/features/settings`, `src/app/feedback.tsx`, `src/features/legal`               |
+| Body profile              | `src/features/health`                                                               |
+| Sound and motion          | `src/lib/sound`, `src/components/motion`                                            |
 
 Checks: `pnpm check` (typecheck, lint, format, tests).

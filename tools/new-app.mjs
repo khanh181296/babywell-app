@@ -60,6 +60,7 @@ writeFileSync(
 `,
 )
 
+execFileSync('node', [file('tools/theme.mjs')], { stdio: 'inherit' })
 execFileSync('node', [file('tools/icons.mjs')], { stdio: 'inherit' })
 execFileSync('node', [file('tools/legal.mjs')], { stdio: 'inherit' })
 console.info(`\n${name} is ready. Next:

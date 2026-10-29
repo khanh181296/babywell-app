@@ -144,7 +144,9 @@ export function suggestions(
   const add = (food: FoodKey) => {
     if (picks.length < count && !picks.includes(food) && canOffer(food, months)) picks.push(food)
   }
-  for (const allergen of ALLERGENS) if (status[allergen] === 'due') add(ALLERGEN_FOOD[allergen])
+  // Allergens due again come first, but always leave room for something new
+  for (const allergen of ALLERGENS)
+    if (status[allergen] === 'due' && picks.length < count - 1) add(ALLERGEN_FOOD[allergen])
   if (!allergenCooldown(tastings, now)) {
     const next = ALLERGENS.find((allergen) => status[allergen] === 'notYet')
     if (next) add(ALLERGEN_FOOD[next])

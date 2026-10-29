@@ -106,6 +106,20 @@ describe('allergens', () => {
   })
 })
 
+describe('suggestion mix', () => {
+  it('always leaves room for a new food when many allergens are due', () => {
+    const tastings = (['egg', 'yogurt', 'bread', 'tofu', 'salmon'] as const).map((food) =>
+      tasting(food, 12),
+    )
+    const picks = suggestions(tastings, 8, now)
+    expect(picks).toHaveLength(3)
+    expect(
+      picks.filter((food) => allergenOf(food) && tastings.some((t) => t.food === food)),
+    ).toHaveLength(2)
+    expect(picks.some((food) => !tastings.some((t) => t.food === food))).toBe(true)
+  })
+})
+
 describe('records and progress', () => {
   it('summarises tastings per food and flags any reaction', () => {
     const records = triedFoods([tasting('egg', 3, 'reaction'), tasting('egg', 1, 'love')])

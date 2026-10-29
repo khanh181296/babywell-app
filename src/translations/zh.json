@@ -261,7 +261,8 @@
     "search": "搜索食物",
     "from_other": "{{count}}个月起",
     "times_other": "{{count}} 次",
-    "empty": "这里没有食物。"
+    "empty": "这里没有食物。",
+    "tried": "已尝试"
   },
   "journal": {
     "title": "记录",
@@ -270,7 +271,10 @@
     "summaryTried_other": "已尝试 {{count}} 种食物：",
     "summaryReactions": "记录到的反应：",
     "summaryFooter": "用 Babywell 记录。",
-    "empty": "保存的记录会显示在这里。"
+    "empty": "保存的记录会显示在这里。",
+    "tastings": "次尝试",
+    "foods": "尝过的食物",
+    "loved": "很喜欢"
   },
   "baby": {
     "titleNew": "宝宝信息",

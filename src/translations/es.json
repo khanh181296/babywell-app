@@ -267,7 +267,8 @@
     "from_other": "Desde {{count}} meses",
     "times_one": "{{count}} vez",
     "times_other": "{{count}} veces",
-    "empty": "No hay alimentos aquí."
+    "empty": "No hay alimentos aquí.",
+    "tried": "Probado"
   },
   "journal": {
     "title": "Diario",
@@ -277,7 +278,10 @@
     "summaryTried_other": "{{count}} alimentos probados:",
     "summaryReactions": "Reacciones anotadas:",
     "summaryFooter": "Registrado con Babywell.",
-    "empty": "Aquí aparecerán las tomas que guardes."
+    "empty": "Aquí aparecerán las tomas que guardes.",
+    "tastings": "tomas",
+    "foods": "alimentos probados",
+    "loved": "le encantan"
   },
   "baby": {
     "titleNew": "Tu bebé",

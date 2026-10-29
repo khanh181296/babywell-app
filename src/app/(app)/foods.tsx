@@ -72,51 +72,53 @@ export default function FoodsScreen() {
           ))}
         </ScrollView>
       )}
-      <View className="gap-2">
+      <View className="flex-row flex-wrap justify-between gap-y-3">
         {shown.map((food) => {
           const record = records.get(food)
           const allergen = allergenOf(food)
+          const later = fromMonths(food) > 6
           return (
             <Pressable
               key={food}
               accessibilityRole="button"
               onPress={() => router.push({ pathname: '/food', params: { key: food } })}
               testID={`food-${food}`}
-              className="flex-row items-center gap-3 rounded-2xl border border-border bg-card p-3 active:opacity-70"
+              className={`w-[48.5%] items-center gap-1 rounded-3xl px-2 pb-3 pt-4 active:scale-95 ${GROUP_TINT[FOODS[food].group]}`}
             >
-              <View
-                className={`size-12 items-center justify-center rounded-2xl ${GROUP_TINT[FOODS[food].group]}`}
-              >
-                <Text className="text-2xl">{FOODS[food].emoji}</Text>
-                {record ? (
-                  <View className="absolute -bottom-1 -right-1 size-5 items-center justify-center rounded-full bg-primary">
-                    <Text className="text-[10px] text-primary-foreground">✓</Text>
-                  </View>
-                ) : null}
-              </View>
-              <View className="flex-1 gap-0.5">
-                <Text variant="label">{t(`foods.${food}`)}</Text>
-                <Text variant="caption" tone="muted" numberOfLines={1}>
-                  {fromMonths(food) > 6
-                    ? t('foodsTab.from', { count: fromMonths(food) })
-                    : allergen
-                      ? `🧪 ${t(`allergens.${allergen}`)}`
-                      : t(`groups.${FOODS[food].group}`)}
-                </Text>
-              </View>
+              <Text className={later ? 'text-5xl opacity-50' : 'text-5xl'}>
+                {FOODS[food].emoji}
+              </Text>
               {record ? (
-                <View className="items-end">
-                  <Text className="text-xl">{REACTION_EMOJI[record.reaction]}</Text>
-                  <Text variant="caption" tone="muted">
-                    {t('foodsTab.times', { count: record.times })}
+                <View className="absolute right-2 top-2 flex-row items-center gap-0.5 rounded-full bg-white/80 px-1.5 py-0.5">
+                  <Text className="text-xs">{REACTION_EMOJI[record.reaction]}</Text>
+                  <Text variant="caption" className="text-primary">
+                    ×{record.times}
                   </Text>
                 </View>
               ) : null}
+              <Text variant="label" className="text-center" numberOfLines={2}>
+                {t(`foods.${food}`)}
+              </Text>
+              <View className="rounded-full bg-white/70 px-2 py-0.5">
+                <Text
+                  variant="caption"
+                  numberOfLines={1}
+                  className={later ? 'text-warning' : 'text-foreground/70'}
+                >
+                  {later
+                    ? `⏳ ${t('foodsTab.from', { count: fromMonths(food) })}`
+                    : allergen
+                      ? `🧪 ${t(`allergens.${allergen}`)}`
+                      : record
+                        ? `✓ ${t('foodsTab.tried')}`
+                        : `✨ ${t('foodsTab.new')}`}
+                </Text>
+              </View>
             </Pressable>
           )
         })}
         {!shown.length && (
-          <Text tone="muted" className="py-8 text-center">
+          <Text tone="muted" className="w-full py-8 text-center">
             {t('foodsTab.empty')}
           </Text>
         )}

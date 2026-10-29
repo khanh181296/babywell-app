@@ -267,7 +267,8 @@
     "from_other": "From {{count}} months",
     "times_one": "{{count}} time",
     "times_other": "{{count}} times",
-    "empty": "No foods here."
+    "empty": "No foods here.",
+    "tried": "Tried"
   },
   "journal": {
     "title": "Journal",
@@ -277,7 +278,10 @@
     "summaryTried_other": "{{count}} foods tried:",
     "summaryReactions": "Reactions noted:",
     "summaryFooter": "Kept with Babywell.",
-    "empty": "Tastings you save will show up here."
+    "empty": "Tastings you save will show up here.",
+    "tastings": "tastings",
+    "foods": "foods tried",
+    "loved": "loved"
   },
   "baby": {
     "titleNew": "Your baby",

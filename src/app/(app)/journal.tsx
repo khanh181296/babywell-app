@@ -2,6 +2,7 @@ import { Share as ShareIcon } from 'lucide-react-native'
 import { useTranslation } from 'react-i18next'
 import { Share, View } from 'react-native'
 
+import { CountUp } from '@/components/motion'
 import { Button, Screen, Text } from '@/components/ui'
 import {
   ageMonths,
@@ -14,6 +15,14 @@ import {
   useBabyStore,
 } from '@/features/baby'
 import { analytics } from '@/lib/analytics'
+
+/** Row colour by how the taste went */
+const ROW_TINT = {
+  love: 'bg-peach/20',
+  ok: 'bg-sky/15',
+  dislike: 'bg-muted',
+  reaction: 'bg-berry/25',
+} as const
 
 /** Days shown in the journal */
 const DAYS_SHOWN = 30
@@ -67,6 +76,40 @@ export default function JournalScreen() {
   return (
     <Screen scroll contentClassName="gap-4 pb-8">
       <Text variant="h1">{t('journal.title')}</Text>
+      <View className="flex-row gap-3">
+        {[
+          {
+            tint: 'bg-peach/30',
+            emoji: '🥄',
+            value: tastings.length,
+            label: t('journal.tastings'),
+          },
+          {
+            tint: 'bg-mint/30',
+            emoji: '🍽️',
+            value: triedFoods(tastings).size,
+            label: t('journal.foods'),
+          },
+          {
+            tint: 'bg-butter/40',
+            emoji: '😍',
+            value: [...triedFoods(tastings).values()].filter((record) => record.reaction === 'love')
+              .length,
+            label: t('journal.loved'),
+          },
+        ].map((stat) => (
+          <View
+            key={stat.label}
+            className={`flex-1 items-center gap-0.5 rounded-3xl p-3 ${stat.tint}`}
+          >
+            <Text className="text-2xl">{stat.emoji}</Text>
+            <CountUp value={stat.value} className="font-nunito-black text-2xl text-foreground" />
+            <Text variant="caption" tone="muted" className="text-center">
+              {stat.label}
+            </Text>
+          </View>
+        ))}
+      </View>
       <Button
         label={t('journal.share')}
         icon={ShareIcon}
@@ -78,17 +121,13 @@ export default function JournalScreen() {
       {byDay.size ? (
         [...byDay.entries()].map(([key, items]) => (
           <View key={key} className="gap-2">
-            <Text variant="label" tone="muted">
-              {day.format(items[0]!.at)}
-            </Text>
+            <View className="self-start rounded-full bg-lavender/25 px-3 py-1">
+              <Text variant="label">{day.format(items[0]!.at)}</Text>
+            </View>
             {items.map((tasting) => (
               <View
                 key={tasting.id}
-                className={
-                  tasting.reaction === 'reaction'
-                    ? 'flex-row items-center gap-3 rounded-2xl bg-destructive/10 p-3'
-                    : 'flex-row items-center gap-3 rounded-2xl border border-border bg-card p-3'
-                }
+                className={`flex-row items-center gap-3 rounded-2xl p-3 ${ROW_TINT[tasting.reaction]}`}
               >
                 <Text className="text-2xl">{FOODS[tasting.food].emoji}</Text>
                 <View className="flex-1">

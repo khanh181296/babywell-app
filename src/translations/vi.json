@@ -262,7 +262,8 @@
     "search": "Tìm món",
     "from_other": "Từ {{count}} tháng",
     "times_other": "{{count}} lần",
-    "empty": "Không có món nào."
+    "empty": "Không có món nào.",
+    "tried": "Đã thử"
   },
   "journal": {
     "title": "Nhật ký",
@@ -271,7 +272,10 @@
     "summaryTried_other": "Đã thử {{count}} món:",
     "summaryReactions": "Các lần có phản ứng:",
     "summaryFooter": "Ghi bằng Babywell.",
-    "empty": "Những lần ăn bạn lưu sẽ hiện ở đây."
+    "empty": "Những lần ăn bạn lưu sẽ hiện ở đây.",
+    "tastings": "lần ăn",
+    "foods": "món đã thử",
+    "loved": "món bé thích"
   },
   "baby": {
     "titleNew": "Thông tin bé",

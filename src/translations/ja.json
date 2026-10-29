@@ -261,7 +261,8 @@
     "search": "食材を検索",
     "from_other": "{{count}}か月から",
     "times_other": "{{count}}回",
-    "empty": "食材がありません。"
+    "empty": "食材がありません。",
+    "tried": "食べた"
   },
   "journal": {
     "title": "記録",
@@ -270,7 +271,10 @@
     "summaryTried_other": "食べた食材{{count}}種類：",
     "summaryReactions": "反応の記録：",
     "summaryFooter": "Babywellで記録。",
-    "empty": "保存した記録がここに表示されます。"
+    "empty": "保存した記録がここに表示されます。",
+    "tastings": "記録",
+    "foods": "食べた食材",
+    "loved": "大好き"
   },
   "baby": {
     "titleNew": "赤ちゃんの情報",

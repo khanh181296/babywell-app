@@ -8,6 +8,12 @@ _Cập nhật lần cuối: {{DATE}}_
 
 Cài đặt, lịch sử và mọi thứ bạn nhập vào ứng dụng chỉ lưu trên điện thoại. Chúng tôi không có máy chủ nhận những dữ liệu này. Xoá ứng dụng, hoặc bấm **Xoá toàn bộ dữ liệu của tôi** trong Cài đặt, sẽ xoá hết.
 
+## Thông tin về bé
+
+Bạn có thể nhập tên ở nhà và ngày sinh của bé. Thông tin này chỉ lưu trên điện thoại của bạn và chỉ dùng để tính số tháng tuổi, nhờ đó ứng dụng gợi ý món ăn và lời khuyên phù hợp với độ tuổi. Các món bé đã thử, phản ứng của bé và ghi chú của bạn cũng chỉ lưu trên điện thoại. Không thông tin nào được gửi cho chúng tôi, nhà quảng cáo hay công cụ thống kê, và không bao giờ dùng cho quảng cáo. Babywell không dùng camera, micro, vị trí hay danh bạ.
+
+Khi bạn bấm **Gửi tóm tắt cho bác sĩ**, ứng dụng soạn sẵn một bản tóm tắt dạng chữ và mở bảng chia sẻ của điện thoại. Không có gì được gửi đi trừ khi chính bạn chọn ứng dụng và người nhận.
+
 ## Quảng cáo (Google AdMob)
 
 Bản miễn phí hiển thị quảng cáo của Google AdMob. Để hiển thị và đo lường quảng cáo, Google có thể thu thập mã quảng cáo của thiết bị, vị trí gần đúng từ địa chỉ IP và cách bạn tương tác với quảng cáo.
@@ -36,7 +42,7 @@ Nếu bạn mua {{APP}} Plus, thanh toán do Google Play hoặc App Store xử l
 
 ## Trẻ em
 
-{{APP}} dành cho mọi người và không hướng tới trẻ em dưới 13 tuổi.
+{{APP}} dành cho cha mẹ và người chăm sóc trẻ, không dành cho trẻ em và không hướng tới trẻ em dưới 13 tuổi. Trẻ em không tự sử dụng ứng dụng. Thông tin về bé do cha mẹ nhập và chỉ nằm trên điện thoại của cha mẹ.
 
 ## Lựa chọn của bạn
 

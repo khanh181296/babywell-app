@@ -8,6 +8,12 @@ _Last updated: {{DATE}}_
 
 Your settings, history and everything you type into the app are stored only on your phone. We do not have servers that receive them. Deleting the app, or tapping **Delete all my data** in Settings, removes them.
 
+## Your baby's information
+
+You can enter a nickname and a date of birth for your baby. They are stored only on your phone and are used only to work out your baby's age in months, so the app can show foods and advice for that age. The foods your baby tries, how they reacted and any notes you write are also stored only on your phone. None of this is sent to us, to advertisers or to analytics, and it is never used for advertising. Babywell does not use the camera, microphone, location or your contacts.
+
+When you tap **Share summary with doctor**, the app prepares a text summary and your phone's share sheet opens. Nothing is sent unless you choose an app and a recipient yourself.
+
 ## Advertising (Google AdMob)
 
 The free version shows ads from Google AdMob. To show and measure ads, Google may collect your device's advertising ID, approximate location from your IP address, and how you interact with ads.
@@ -36,7 +42,7 @@ If you buy {{APP}} Plus, the payment is handled by Google Play or the App Store.
 
 ## Children
 
-{{APP}} is a general audience app and is not directed at children under 13.
+{{APP}} is made for parents and carers, not for children, and is not directed at children under 13. Children are not meant to use the app themselves. The information about a baby is entered by the parent and stays on the parent's phone.
 
 ## Your choices
 

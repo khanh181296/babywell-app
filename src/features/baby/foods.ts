@@ -130,7 +130,7 @@ export const FOODS = {
   broccoli: { emoji: '🥦', group: 'veg', serve: ['puree', 'softStrips', 'smallPieces'] },
   spinach: { emoji: '🥬', group: 'veg', serve: ['puree', 'minced', 'family'], iron: true },
   peas: { emoji: '🌱', group: 'veg', serve: ['puree', 'squashed', 'family'], iron: true },
-  greenBeans: { emoji: '🫘', group: 'veg', serve: ['puree', 'softStrips', 'smallPieces'] },
+  greenBeans: { emoji: '🥒', group: 'veg', serve: ['puree', 'softStrips', 'smallPieces'] },
   zucchini: { emoji: '🥒', group: 'veg', serve: ['puree', 'softStrips', 'smallPieces'] },
   cauliflower: { emoji: '🥬', group: 'veg', serve: ['puree', 'softStrips', 'smallPieces'] },
   tomato: { emoji: '🍅', group: 'veg', serve: ['puree', 'quartered', 'quartered'], choke: 'round' },
@@ -343,7 +343,7 @@ export const FOODS = {
     allergen: 'soy',
     iron: true,
   },
-  lentils: { emoji: '🫘', group: 'protein', serve: ['puree', 'mash', 'family'], iron: true },
+  lentils: { emoji: '🟠', group: 'protein', serve: ['puree', 'mash', 'family'], iron: true },
   mungBeans: { emoji: '🟢', group: 'protein', serve: ['puree', 'mash', 'family'], iron: true },
   peanut: {
     emoji: '🥜',
@@ -484,7 +484,7 @@ export const FOODS = {
     choke: 'bones',
   },
   kidneyBeans: {
-    emoji: '🫘',
+    emoji: '🔴',
     group: 'protein',
     serve: ['puree', 'mash', 'squashed'],
     iron: true,

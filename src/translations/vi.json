@@ -18,8 +18,10 @@
     "servings_other": "{{count}} người ăn"
   },
   "tabs": {
-    "home": "Trang chủ",
-    "settings": "Cài đặt"
+    "home": "Hôm nay",
+    "settings": "Cài đặt",
+    "foods": "Món ăn",
+    "journal": "Nhật ký"
   },
   "settings": {
     "title": "Cài đặt",
@@ -49,8 +51,9 @@
     "deleteDataMessage": "Toàn bộ dữ liệu và cài đặt trên máy này sẽ bị xoá và không khôi phục được."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Đến giờ rồi nè. Chạm để mở app."
+    "title": "Gợi ý ăn dặm hôm nay 🥣",
+    "body": "Hôm nay cho bé thử {{food}} nhé?",
+    "bodyPlain": "Hôm nay bé thử món mới nhé?"
   },
   "validation": {
     "required": "Không được để trống"
@@ -162,8 +165,8 @@
   },
   "welcome": {
     "languageTitle": "Chào mừng tới {{app}}",
-    "languageHint": "Công cụ nhỏ cho mỗi ngày nhẹ nhàng hơn. Chọn ngôn ngữ của bạn.",
-    "remindersHint": "Nhắc nhẹ mỗi ngày",
+    "languageHint": "Ăn dặm đơn giản và an toàn. Chọn ngôn ngữ nhé.",
+    "remindersHint": "Mỗi sáng gợi ý một món cho bé thử, từ 6 tháng tuổi",
     "next": "Tiếp tục",
     "start": "Bắt đầu thôi!"
   },
@@ -188,13 +191,206 @@
     "noEmail": "Hòm thư góp ý chưa được thiết lập.",
     "noMailApp": "Không tìm thấy ứng dụng email. Gửi cho tụi mình qua {{email}}"
   },
-  "home": {
-    "title": "Xin chào! 👋",
-    "hint": "Đây là nhà của {{app}}. Mọi app Wellbits đều bắt đầu từ đây."
-  },
   "meals": {
     "breakfast": "Bữa sáng",
     "lunch": "Bữa trưa",
     "dinner": "Bữa tối"
+  },
+  "today": {
+    "welcomeTitle": "Xin chào! 👋",
+    "welcomeHint": "Cho biết ngày sinh của bé, Babywell sẽ hướng dẫn ăn dặm theo từng tháng tuổi.",
+    "addBaby": "Thêm thông tin bé",
+    "baby": "Bé",
+    "age_other": "{{count}} tháng tuổi",
+    "tip": "Giai đoạn này",
+    "tryToday": "Thử hôm nay",
+    "firstFoods": "Món bé đã thử",
+    "allergens": "Thực phẩm dễ dị ứng",
+    "allergensHint": "Cho thử từng loại một, sau đó cho ăn lại vài lần mỗi tuần.",
+    "neverTitle": "Không cho bé dưới 12 tháng",
+    "neverList": "Mật ong, sữa bò thay sữa chính, muối, đường, nước ép, hạt nguyên.",
+    "poke": "Chạm vào tớ đi!",
+    "noStickers": "Món bé đã thử sẽ hiện ở đây thành nhãn dán."
+  },
+  "stages": {
+    "tooEarly": {
+      "title": "Chỉ bú sữa",
+      "tip": "Lúc này bé chỉ cần sữa mẹ hoặc sữa công thức. Ăn dặm thường bắt đầu khi bé khoảng 6 tháng."
+    },
+    "askDoctor": {
+      "title": "Chuẩn bị ăn dặm",
+      "tip": "Ăn dặm thường bắt đầu khi bé khoảng 6 tháng. Dấu hiệu sẵn sàng: ngồi được khi có đỡ, giữ vững đầu, đưa đồ vật lên miệng. Hỏi bác sĩ trước nếu muốn cho ăn sớm."
+    },
+    "start": {
+      "title": "6–8 tháng",
+      "tip": "Bắt đầu với món nghiền mịn và thức ăn mềm 1–2 bữa mỗi ngày, vẫn bú sữa đầy đủ. Mỗi ngày cho bé ăn món giàu sắt như thịt, cá, trứng, các loại đậu."
+    },
+    "explore": {
+      "title": "9–11 tháng",
+      "tip": "Chuyển sang món dằm và thức ăn mềm cầm tay, 3 bữa mỗi ngày. Để bé tự xúc, tự bốc, lấm lem cũng không sao."
+    },
+    "family": {
+      "title": "Từ 12 tháng",
+      "tip": "Bé có thể ăn cùng gia đình hầu hết các món, cắt nhỏ, không nêm muối hay đường."
+    }
+  },
+  "food": {
+    "missing": "Không tìm thấy món này",
+    "pickReaction": "Bé ăn thế nào? Chọn một mục nhé",
+    "reactionTitle": "Theo dõi bé thật kỹ",
+    "reactionMessage": "Ngừng cho bé ăn món này và gọi cho bác sĩ. Gọi cấp cứu 115 ngay nếu bé sưng môi, mặt hoặc lưỡi, khó thở, nôn nhiều lần, lả đi hoặc tái nhợt.",
+    "firstTaste": "Lần đầu bé thử {{name}}! 🎉",
+    "logged": "Đã lưu",
+    "removeConfirm": "Xoá mục này?",
+    "save": "Lưu lần ăn",
+    "notYetTitle": "Chưa nên cho ăn",
+    "notBefore_other": "Đợi đến khi bé {{count}} tháng hãy cho ăn món này.",
+    "solidsFromSix": "Ăn dặm thường bắt đầu khi bé khoảng 6 tháng. Hỏi bác sĩ trước nếu muốn bắt đầu sớm hơn.",
+    "howTo": "Cách chế biến",
+    "now": "hiện tại",
+    "chokeTitle": "Nguy cơ hóc",
+    "allergenTitle": "Dễ gây dị ứng: {{name}}",
+    "allergenHint": "Cho bé thử một lượng nhỏ, riêng món này, ở nhà và vào buổi sáng, rồi theo dõi bé trong 2 giờ. Nếu ổn, tiếp tục cho ăn vài lần mỗi tuần. Nếu bé bị chàm nặng hoặc đã dị ứng thực phẩm, hãy hỏi bác sĩ trước.",
+    "howWasIt": "Bé ăn thế nào?",
+    "notePlaceholder": "Ghi chú (không bắt buộc)",
+    "history_other": "{{count}} lần ăn"
+  },
+  "foodsTab": {
+    "title": "Món ăn",
+    "all": "Tất cả",
+    "new": "Chưa thử",
+    "search": "Tìm món",
+    "from_other": "Từ {{count}} tháng",
+    "times_other": "{{count}} lần",
+    "empty": "Không có món nào."
+  },
+  "journal": {
+    "title": "Nhật ký",
+    "share": "Gửi tóm tắt cho bác sĩ",
+    "summaryTitle": "Nhật ký ăn dặm của {{name}}",
+    "summaryTried_other": "Đã thử {{count}} món:",
+    "summaryReactions": "Các lần có phản ứng:",
+    "summaryFooter": "Ghi bằng Babywell.",
+    "empty": "Những lần ăn bạn lưu sẽ hiện ở đây."
+  },
+  "baby": {
+    "titleNew": "Thông tin bé",
+    "titleEdit": "Sửa thông tin bé",
+    "name": "Tên ở nhà",
+    "namePlaceholder": "VD: Bin",
+    "birth": "Ngày sinh",
+    "save": "Lưu",
+    "saved": "Đã lưu",
+    "birthInvalid": "Hãy chọn ngày sinh trong vòng 3 năm gần đây",
+    "privacy": "Chỉ lưu trên điện thoại này. Babywell chỉ dùng để tính số tháng tuổi của bé."
+  },
+  "legalNote": "Chỉ là hướng dẫn chung, không phải lời khuyên y tế. Babywell không phải thiết bị y tế. Luôn làm theo hướng dẫn của bác sĩ dành cho bé.",
+  "foods": {
+    "congee": "Cháo",
+    "oats": "Cháo yến mạch",
+    "bread": "Bánh mì",
+    "pasta": "Mì Ý",
+    "noodles": "Bún, mì",
+    "pumpkin": "Bí đỏ",
+    "sweetPotato": "Khoai lang",
+    "potato": "Khoai tây",
+    "carrot": "Cà rốt",
+    "broccoli": "Súp lơ xanh",
+    "spinach": "Rau chân vịt",
+    "peas": "Đậu Hà Lan",
+    "greenBeans": "Đậu que",
+    "zucchini": "Bí ngòi",
+    "cauliflower": "Súp lơ trắng",
+    "tomato": "Cà chua",
+    "cucumber": "Dưa chuột",
+    "beetroot": "Củ dền",
+    "cabbage": "Bắp cải",
+    "mushroom": "Nấm",
+    "corn": "Ngô ngọt",
+    "avocado": "Bơ",
+    "banana": "Chuối",
+    "apple": "Táo",
+    "pear": "Lê",
+    "mango": "Xoài",
+    "papaya": "Đu đủ",
+    "watermelon": "Dưa hấu",
+    "dragonFruit": "Thanh long",
+    "orange": "Cam",
+    "strawberry": "Dâu tây",
+    "blueberry": "Việt quất",
+    "grapes": "Nho",
+    "kiwi": "Kiwi",
+    "peach": "Đào",
+    "egg": "Trứng",
+    "chicken": "Thịt gà",
+    "beef": "Thịt bò",
+    "pork": "Thịt lợn",
+    "liver": "Gan",
+    "salmon": "Cá hồi",
+    "whiteFish": "Cá trắng (cá basa, cá lóc)",
+    "shrimp": "Tôm",
+    "crab": "Cua",
+    "tofu": "Đậu phụ",
+    "lentils": "Đậu lăng",
+    "mungBeans": "Đậu xanh",
+    "peanut": "Bơ đậu phộng",
+    "sesame": "Bột mè (mè xay)",
+    "almond": "Bơ hạnh nhân",
+    "yogurt": "Sữa chua không đường",
+    "cheese": "Phô mai",
+    "cowMilk": "Sữa bò (uống thay sữa)",
+    "honey": "Mật ong"
+  },
+  "serve": {
+    "puree": "Nấu thật mềm, xay mịn, pha loãng bằng sữa mẹ, sữa công thức hoặc nước.",
+    "porridge": "Lúc đầu nấu cháo loãng, mịn, rồi đặc dần theo từng tuần.",
+    "mash": "Dằm bằng nĩa, mềm và còn vài cục nhỏ.",
+    "softStrips": "Nấu mềm, cắt thanh dài bằng ngón tay để bé tự cầm; bóp nhẹ giữa hai ngón là nát.",
+    "smallPieces": "Miếng nhỏ cỡ hạt đậu, mềm, để bé tự nhặt.",
+    "flaked": "Nấu chín kỹ, tơi nhỏ và kiểm tra kỹ xương.",
+    "minced": "Nấu chín kỹ, băm nhuyễn hoặc xay vào cháo.",
+    "scrambled": "Nấu chín hẳn, bác mềm hoặc tráng mỏng cắt thanh. Không để lòng đỏ còn sống.",
+    "thinButter": "Phết một lớp thật mỏng loại mịn, hoặc khuấy một ít vào cháo. Không cho ăn hạt nguyên, hạt băm hay cả thìa bơ hạt.",
+    "quartered": "Luôn cắt dọc làm tư hoặc nhỏ hơn.",
+    "squashed": "Bóp dẹt giữa hai ngón tay trước khi cho bé ăn.",
+    "grated": "Bào thật nhỏ, để sống hoặc hấp sơ.",
+    "family": "Lấy từ bữa ăn gia đình, cắt nhỏ, nấu không thêm muối hay đường."
+  },
+  "choke": {
+    "round": "Đồ ăn tròn như thế này dễ gây hóc nhất. Không bao giờ cho ăn nguyên quả: cắt dọc làm tư hoặc bóp dẹt.",
+    "nuts": "Hạt nguyên hoặc hạt băm có thể làm tắc đường thở của bé. Chỉ cho dùng bơ hạt mịn phết mỏng, ít nhất đến 5 tuổi.",
+    "hardRaw": "Sống và cứng, dễ gãy thành miếng to. Hấp hoặc nướng thật mềm, hoặc bào nhỏ.",
+    "bones": "Kiểm tra thật kỹ xương nhỏ trước khi cho bé ăn.",
+    "sticky": "Bột sệt và dính có thể mắc ở cổ họng. Luôn pha loãng kỹ."
+  },
+  "allergens": {
+    "peanut": "Đậu phộng",
+    "egg": "Trứng",
+    "milk": "Sữa",
+    "wheat": "Lúa mì",
+    "soy": "Đậu nành",
+    "fish": "Cá",
+    "shellfish": "Hải sản có vỏ",
+    "sesame": "Vừng (mè)",
+    "treeNut": "Các loại hạt"
+  },
+  "groups": {
+    "grain": "Tinh bột",
+    "veg": "Rau củ",
+    "fruit": "Trái cây",
+    "protein": "Đạm",
+    "dairy": "Sữa"
+  },
+  "reactions": {
+    "love": "Rất thích",
+    "ok": "Bình thường",
+    "dislike": "Không thích",
+    "reaction": "Có phản ứng"
+  },
+  "allergenStatus": {
+    "notYet": "Chưa thử",
+    "regular": "Đang ăn đều",
+    "due": "Nên cho ăn lại",
+    "reaction": "Từng có phản ứng"
   }
 }

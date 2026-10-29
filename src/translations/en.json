@@ -18,8 +18,10 @@
     "servings_other": "{{count}} servings"
   },
   "tabs": {
-    "home": "Home",
-    "settings": "Settings"
+    "home": "Today",
+    "settings": "Settings",
+    "foods": "Foods",
+    "journal": "Journal"
   },
   "settings": {
     "title": "Settings",
@@ -49,8 +51,9 @@
     "deleteDataMessage": "All your data and settings on this phone will be deleted and can't be restored."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Your daily moment is ready. Tap to open."
+    "title": "Food idea for today 🥣",
+    "body": "How about trying {{food}} today?",
+    "bodyPlain": "Ready for a new taste today?"
   },
   "validation": {
     "required": "This field is required"
@@ -162,8 +165,8 @@
   },
   "welcome": {
     "languageTitle": "Welcome to {{app}}",
-    "languageHint": "Small tools that make every day easier. Pick your language.",
-    "remindersHint": "A gentle daily reminder",
+    "languageHint": "First foods made simple and safe. Pick your language.",
+    "remindersHint": "A morning idea for a food to try, from six months",
     "next": "Next",
     "start": "Let’s go!"
   },
@@ -188,13 +191,212 @@
     "noEmail": "The feedback box is not set up yet.",
     "noMailApp": "No email app found. Write to us at {{email}}"
   },
-  "home": {
-    "title": "Hello! 👋",
-    "hint": "This is where {{app}} lives. Every Wellbits app starts here."
-  },
   "meals": {
     "breakfast": "Breakfast",
     "lunch": "Lunch",
     "dinner": "Dinner"
+  },
+  "today": {
+    "welcomeTitle": "Hello! 👋",
+    "welcomeHint": "Tell us when your baby was born and we will guide first foods month by month.",
+    "addBaby": "Add my baby",
+    "baby": "Baby",
+    "age_one": "{{count}} month old",
+    "age_other": "{{count}} months old",
+    "tip": "This stage",
+    "tryToday": "Try today",
+    "firstFoods": "First foods tried",
+    "allergens": "Common allergens",
+    "allergensHint": "Introduce one at a time, then keep offering it a few times a week.",
+    "neverTitle": "Not before 12 months",
+    "neverList": "Honey, cow's milk as a main drink, added salt or sugar, juice, whole nuts.",
+    "poke": "Poke me!",
+    "noStickers": "Tried foods show up here as stickers."
+  },
+  "stages": {
+    "tooEarly": {
+      "title": "Milk only",
+      "tip": "Breast milk or formula is all your baby needs for now. Solid foods usually start at around six months."
+    },
+    "askDoctor": {
+      "title": "Getting ready",
+      "tip": "Solids usually start at around six months. Signs of readiness: sitting with support, holding the head steady and bringing things to the mouth. Ask your doctor before starting early."
+    },
+    "start": {
+      "title": "6–8 months",
+      "tip": "Start with smooth purees and soft foods once or twice a day, alongside milk. Offer iron-rich foods like meat, fish, egg and beans every day."
+    },
+    "explore": {
+      "title": "9–11 months",
+      "tip": "Move on to mashed and soft finger foods, three meals a day. Let your baby feed themselves and get messy."
+    },
+    "family": {
+      "title": "12 months +",
+      "tip": "Your baby can share most family meals, cut small and without added salt or sugar."
+    }
+  },
+  "food": {
+    "missing": "Food not found",
+    "pickReaction": "How did it go? Pick one",
+    "reactionTitle": "Watch your baby closely",
+    "reactionMessage": "Stop giving this food and call your doctor. Call emergency services right away if your baby has swelling of the lips, face or tongue, trouble breathing, repeated vomiting or becomes floppy or pale.",
+    "firstTaste": "First taste of {{name}}! 🎉",
+    "logged": "Saved",
+    "removeConfirm": "Remove this entry?",
+    "save": "Save tasting",
+    "notYetTitle": "Not yet",
+    "notBefore_one": "Wait until 12 months for this one.",
+    "notBefore_other": "Wait until {{count}} months for this one.",
+    "solidsFromSix": "Solid foods usually start at around six months. Ask your doctor before starting earlier.",
+    "howTo": "How to serve",
+    "now": "now",
+    "chokeTitle": "Choking risk",
+    "allergenTitle": "Common allergen: {{name}}",
+    "allergenHint": "Offer a small amount on its own, at home and early in the day, then watch your baby for two hours. If all is well, keep offering it a few times a week. If your baby has severe eczema or a known food allergy, talk to your doctor first.",
+    "howWasIt": "How did it go?",
+    "notePlaceholder": "Note (optional)",
+    "history_one": "{{count}} tasting",
+    "history_other": "{{count}} tastings"
+  },
+  "foodsTab": {
+    "title": "Foods",
+    "all": "All",
+    "new": "Not tried",
+    "search": "Search foods",
+    "from_one": "From {{count}} month",
+    "from_other": "From {{count}} months",
+    "times_one": "{{count}} time",
+    "times_other": "{{count}} times",
+    "empty": "No foods here."
+  },
+  "journal": {
+    "title": "Journal",
+    "share": "Share summary with doctor",
+    "summaryTitle": "First foods: {{name}}",
+    "summaryTried_one": "{{count}} food tried:",
+    "summaryTried_other": "{{count}} foods tried:",
+    "summaryReactions": "Reactions noted:",
+    "summaryFooter": "Kept with Babywell.",
+    "empty": "Tastings you save will show up here."
+  },
+  "baby": {
+    "titleNew": "Your baby",
+    "titleEdit": "Edit baby",
+    "name": "Nickname",
+    "namePlaceholder": "e.g. Bean",
+    "birth": "Date of birth",
+    "save": "Save",
+    "saved": "Saved",
+    "birthInvalid": "Please pick a date of birth within the last three years",
+    "privacy": "Stored only on this phone. We only use it to work out your baby's age in months."
+  },
+  "legalNote": "General guidance only, not medical advice. Babywell is not a medical device. Always follow your doctor's advice for your baby.",
+  "foods": {
+    "congee": "Rice porridge",
+    "oats": "Oatmeal",
+    "bread": "Bread",
+    "pasta": "Pasta",
+    "noodles": "Noodles",
+    "pumpkin": "Pumpkin",
+    "sweetPotato": "Sweet potato",
+    "potato": "Potato",
+    "carrot": "Carrot",
+    "broccoli": "Broccoli",
+    "spinach": "Spinach",
+    "peas": "Peas",
+    "greenBeans": "Green beans",
+    "zucchini": "Zucchini",
+    "cauliflower": "Cauliflower",
+    "tomato": "Tomato",
+    "cucumber": "Cucumber",
+    "beetroot": "Beetroot",
+    "cabbage": "Cabbage",
+    "mushroom": "Mushroom",
+    "corn": "Sweetcorn",
+    "avocado": "Avocado",
+    "banana": "Banana",
+    "apple": "Apple",
+    "pear": "Pear",
+    "mango": "Mango",
+    "papaya": "Papaya",
+    "watermelon": "Watermelon",
+    "dragonFruit": "Dragon fruit",
+    "orange": "Orange",
+    "strawberry": "Strawberry",
+    "blueberry": "Blueberries",
+    "grapes": "Grapes",
+    "kiwi": "Kiwi",
+    "peach": "Peach",
+    "egg": "Egg",
+    "chicken": "Chicken",
+    "beef": "Beef",
+    "pork": "Pork",
+    "liver": "Liver",
+    "salmon": "Salmon",
+    "whiteFish": "White fish",
+    "shrimp": "Shrimp",
+    "crab": "Crab",
+    "tofu": "Tofu",
+    "lentils": "Lentils",
+    "mungBeans": "Mung beans",
+    "peanut": "Peanut butter",
+    "sesame": "Sesame paste",
+    "almond": "Almond butter",
+    "yogurt": "Plain yogurt",
+    "cheese": "Cheese",
+    "cowMilk": "Cow's milk as a drink",
+    "honey": "Honey"
+  },
+  "serve": {
+    "puree": "Cooked very soft and blended smooth, thinned with breast milk, formula or water.",
+    "porridge": "A smooth, runny porridge at first, getting thicker over the weeks.",
+    "mash": "Mashed with a fork, soft with a few small lumps.",
+    "softStrips": "Cooked soft into finger-length strips your baby can hold; it should squash easily between your fingers.",
+    "smallPieces": "Soft, pea-sized pieces to pick up with fingers.",
+    "flaked": "Cooked through, flaked finely and checked carefully for bones.",
+    "minced": "Cooked through and minced or blended into the porridge.",
+    "scrambled": "Cooked until fully set, scrambled soft or as thin omelette strips. Never runny.",
+    "thinButter": "A thin smear of smooth butter, or a little stirred into porridge. Never whole or chopped nuts, never a spoonful of butter.",
+    "quartered": "Always cut into quarters lengthwise, or smaller.",
+    "squashed": "Squashed flat between your fingers before serving.",
+    "grated": "Finely grated, raw or lightly cooked.",
+    "family": "Cut small from the family meal, cooked without added salt or sugar."
+  },
+  "choke": {
+    "round": "Round foods like this are a top choking risk. Never serve them whole: cut lengthwise into quarters or squash flat.",
+    "nuts": "Whole or chopped nuts can block a baby's airway. Only offer a thin smear of smooth nut butter until at least age 5.",
+    "hardRaw": "Hard and raw, it can snap off in chunks. Steam or bake it until soft, or grate it finely.",
+    "bones": "Check very carefully for small bones before serving.",
+    "sticky": "Thick, sticky pastes can stick in the throat. Always thin them well."
+  },
+  "allergens": {
+    "peanut": "Peanut",
+    "egg": "Egg",
+    "milk": "Dairy",
+    "wheat": "Wheat",
+    "soy": "Soy",
+    "fish": "Fish",
+    "shellfish": "Shellfish",
+    "sesame": "Sesame",
+    "treeNut": "Tree nuts"
+  },
+  "groups": {
+    "grain": "Grains",
+    "veg": "Vegetables",
+    "fruit": "Fruit",
+    "protein": "Protein",
+    "dairy": "Dairy"
+  },
+  "reactions": {
+    "love": "Loved it",
+    "ok": "Okay",
+    "dislike": "Not keen",
+    "reaction": "Reaction"
+  },
+  "allergenStatus": {
+    "notYet": "Not tried yet",
+    "regular": "In the diet",
+    "due": "Offer again",
+    "reaction": "Had a reaction"
   }
 }

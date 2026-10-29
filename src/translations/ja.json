@@ -17,8 +17,10 @@
     "servings_other": "{{count}}人分"
   },
   "tabs": {
-    "home": "ホーム",
-    "settings": "設定"
+    "home": "今日",
+    "settings": "設定",
+    "foods": "食材",
+    "journal": "記録"
   },
   "settings": {
     "title": "設定",
@@ -48,8 +50,9 @@
     "deleteDataMessage": "この端末のすべてのデータと設定が削除され、元に戻せません。"
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "今日の時間です。タップして開きましょう。"
+    "title": "今日の離乳食アイデア 🥣",
+    "body": "今日は{{food}}を試してみませんか？",
+    "bodyPlain": "今日は新しい味に挑戦してみませんか？"
   },
   "validation": {
     "required": "必須項目です"
@@ -161,8 +164,8 @@
   },
   "welcome": {
     "languageTitle": "{{app}}へようこそ",
-    "languageHint": "毎日を少し楽にする小さな道具。言語を選んでください。",
-    "remindersHint": "毎日のやさしいリマインダー",
+    "languageHint": "離乳食をかんたん・安全に。言語を選んでください。",
+    "remindersHint": "6か月から、毎朝試してみる食材をお知らせ",
     "next": "次へ",
     "start": "はじめよう！"
   },
@@ -187,13 +190,206 @@
     "noEmail": "ご意見箱はまだ設定されていません。",
     "noMailApp": "メールアプリが見つかりません。{{email}} までお送りください"
   },
-  "home": {
-    "title": "こんにちは！👋",
-    "hint": "ここが{{app}}のおうちです。Wellbitsのアプリはここから始まります。"
-  },
   "meals": {
     "breakfast": "朝ごはん",
     "lunch": "昼ごはん",
     "dinner": "夜ごはん"
+  },
+  "today": {
+    "welcomeTitle": "こんにちは！ 👋",
+    "welcomeHint": "赤ちゃんの生年月日を入れると、月齢に合わせて離乳食をご案内します。",
+    "addBaby": "赤ちゃんを登録",
+    "baby": "赤ちゃん",
+    "age_other": "生後{{count}}か月",
+    "tip": "この時期",
+    "tryToday": "今日のおすすめ",
+    "firstFoods": "食べた食材",
+    "allergens": "主なアレルギー食材",
+    "allergensHint": "1種類ずつ試し、その後は週に数回あげ続けましょう。",
+    "neverTitle": "12か月未満はNG",
+    "neverList": "はちみつ、主な飲み物としての牛乳、塩・砂糖、ジュース、粒のナッツ。",
+    "poke": "タップしてね！",
+    "noStickers": "食べた食材がここにシールで集まります。"
+  },
+  "stages": {
+    "tooEarly": {
+      "title": "ミルクだけ",
+      "tip": "今は母乳かミルクだけで十分です。離乳食はふつう生後6か月ごろから始めます。"
+    },
+    "askDoctor": {
+      "title": "準備期",
+      "tip": "離乳食はふつう生後6か月ごろから。準備のサイン：支えがあれば座れる、首がすわる、物を口に運ぶ。早めに始める場合は医師に相談を。"
+    },
+    "start": {
+      "title": "6〜8か月",
+      "tip": "授乳と並行して、なめらかなペーストややわらかい食べ物を1日1〜2回から。肉・魚・卵・豆など鉄分の多い食材を毎日。"
+    },
+    "explore": {
+      "title": "9〜11か月",
+      "tip": "つぶした食べ物や手づかみできるやわらかい食べ物へ。1日3回食。自分で食べさせてあげましょう。"
+    },
+    "family": {
+      "title": "12か月〜",
+      "tip": "塩や砂糖を加えず小さく切れば、家族の食事をほとんど一緒に食べられます。"
+    }
+  },
+  "food": {
+    "missing": "食材が見つかりません",
+    "pickReaction": "どうでしたか？1つ選んでください",
+    "reactionTitle": "赤ちゃんの様子をよく見て",
+    "reactionMessage": "この食材をやめて医師に連絡してください。唇・顔・舌の腫れ、呼吸が苦しそう、何度も吐く、ぐったりする、顔色が悪い場合はすぐに救急車（119）を呼んでください。",
+    "firstTaste": "{{name}}デビュー！ 🎉",
+    "logged": "保存しました",
+    "removeConfirm": "この記録を削除しますか？",
+    "save": "記録する",
+    "notYetTitle": "まだ早いです",
+    "notBefore_other": "生後{{count}}か月まで待ちましょう。",
+    "solidsFromSix": "離乳食はふつう生後6か月ごろから。早めに始める場合は医師に相談を。",
+    "howTo": "あげ方",
+    "now": "いま",
+    "chokeTitle": "窒息に注意",
+    "allergenTitle": "主なアレルギー食材：{{name}}",
+    "allergenHint": "自宅で午前中に、この食材だけを少量あげて2時間様子を見ます。問題なければ週に数回あげ続けましょう。重い湿疹や食物アレルギーがある場合は、先に医師に相談を。",
+    "howWasIt": "どうでしたか？",
+    "notePlaceholder": "メモ（任意）",
+    "history_other": "{{count}}回の記録"
+  },
+  "foodsTab": {
+    "title": "食材",
+    "all": "すべて",
+    "new": "未体験",
+    "search": "食材を検索",
+    "from_other": "{{count}}か月から",
+    "times_other": "{{count}}回",
+    "empty": "食材がありません。"
+  },
+  "journal": {
+    "title": "記録",
+    "share": "医師にまとめを送る",
+    "summaryTitle": "{{name}}の離乳食記録",
+    "summaryTried_other": "食べた食材{{count}}種類：",
+    "summaryReactions": "反応の記録：",
+    "summaryFooter": "Babywellで記録。",
+    "empty": "保存した記録がここに表示されます。"
+  },
+  "baby": {
+    "titleNew": "赤ちゃんの情報",
+    "titleEdit": "赤ちゃんの情報を編集",
+    "name": "ニックネーム",
+    "namePlaceholder": "例：まめ",
+    "birth": "生年月日",
+    "save": "保存",
+    "saved": "保存しました",
+    "birthInvalid": "過去3年以内の生年月日を選んでください",
+    "privacy": "このスマホにだけ保存されます。月齢の計算にのみ使います。"
+  },
+  "legalNote": "一般的な情報であり、医学的アドバイスではありません。Babywellは医療機器ではありません。必ず医師の指示に従ってください。",
+  "foods": {
+    "congee": "おかゆ",
+    "oats": "オートミール",
+    "bread": "パン",
+    "pasta": "パスタ",
+    "noodles": "めん",
+    "pumpkin": "かぼちゃ",
+    "sweetPotato": "さつまいも",
+    "potato": "じゃがいも",
+    "carrot": "にんじん",
+    "broccoli": "ブロッコリー",
+    "spinach": "ほうれん草",
+    "peas": "グリーンピース",
+    "greenBeans": "さやいんげん",
+    "zucchini": "ズッキーニ",
+    "cauliflower": "カリフラワー",
+    "tomato": "トマト",
+    "cucumber": "きゅうり",
+    "beetroot": "ビーツ",
+    "cabbage": "キャベツ",
+    "mushroom": "きのこ",
+    "corn": "とうもろこし",
+    "avocado": "アボカド",
+    "banana": "バナナ",
+    "apple": "りんご",
+    "pear": "なし",
+    "mango": "マンゴー",
+    "papaya": "パパイヤ",
+    "watermelon": "すいか",
+    "dragonFruit": "ドラゴンフルーツ",
+    "orange": "オレンジ",
+    "strawberry": "いちご",
+    "blueberry": "ブルーベリー",
+    "grapes": "ぶどう",
+    "kiwi": "キウイ",
+    "peach": "もも",
+    "egg": "卵",
+    "chicken": "鶏肉",
+    "beef": "牛肉",
+    "pork": "豚肉",
+    "liver": "レバー",
+    "salmon": "鮭",
+    "whiteFish": "白身魚",
+    "shrimp": "えび",
+    "crab": "かに",
+    "tofu": "豆腐",
+    "lentils": "レンズ豆",
+    "mungBeans": "緑豆",
+    "peanut": "ピーナッツバター",
+    "sesame": "練りごま",
+    "almond": "アーモンドバター",
+    "yogurt": "無糖ヨーグルト",
+    "cheese": "チーズ",
+    "cowMilk": "牛乳（飲み物として）",
+    "honey": "はちみつ"
+  },
+  "serve": {
+    "puree": "やわらかく煮てなめらかにつぶし、母乳・ミルク・湯でのばします。",
+    "porridge": "最初はなめらかで水分の多いおかゆにし、週ごとに少しずつ固めに。",
+    "mash": "フォークでつぶし、やわらかく小さなつぶが少し残る程度に。",
+    "softStrips": "やわらかく煮て指の長さのスティックに。指で簡単につぶれるくらいに。",
+    "smallPieces": "指でつまめる豆粒大のやわらかい小片に。",
+    "flaked": "中までしっかり加熱し、細かくほぐして骨を念入りに取り除きます。",
+    "minced": "しっかり加熱し、細かく刻むかおかゆと一緒にすりつぶします。",
+    "scrambled": "完全に火を通し、やわらかいいり卵か薄焼き卵のスティックに。半熟は不可。",
+    "thinButter": "なめらかなペーストをごく薄くぬるか、おかゆに少し混ぜます。粒やきざんだナッツ、スプーンですくったペーストは不可。",
+    "quartered": "必ず縦に4等分以上に切ります。",
+    "squashed": "与える前に指でつぶして平らにします。",
+    "grated": "細かくすりおろし、生か軽く加熱して。",
+    "family": "家族の料理から小さく切り分け、塩や砂糖は加えずに。"
+  },
+  "choke": {
+    "round": "丸い食べ物は窒息の原因になりやすいので、丸ごとは厳禁。縦に4等分するか平らにつぶして。",
+    "nuts": "粒やきざんだナッツは気道をふさぐ恐れがあります。少なくとも5歳までは、なめらかなペーストを薄くぬる形だけに。",
+    "hardRaw": "生で硬いと大きなかたまりで折れることがあります。やわらかく蒸すか焼くか、細かくすりおろして。",
+    "bones": "与える前に小骨がないか念入りに確認します。",
+    "sticky": "濃くねばるペーストはのどに張りつくことがあります。必ずよくのばして。"
+  },
+  "allergens": {
+    "peanut": "ピーナッツ",
+    "egg": "卵",
+    "milk": "乳製品",
+    "wheat": "小麦",
+    "soy": "大豆",
+    "fish": "魚",
+    "shellfish": "甲殻類",
+    "sesame": "ごま",
+    "treeNut": "ナッツ類"
+  },
+  "groups": {
+    "grain": "穀類",
+    "veg": "野菜",
+    "fruit": "果物",
+    "protein": "たんぱく質",
+    "dairy": "乳製品"
+  },
+  "reactions": {
+    "love": "大好き",
+    "ok": "ふつう",
+    "dislike": "いまいち",
+    "reaction": "反応あり"
+  },
+  "allergenStatus": {
+    "notYet": "まだ",
+    "regular": "食べ続けています",
+    "due": "もう一度あげましょう",
+    "reaction": "反応がありました"
   }
 }

@@ -287,5 +287,75 @@ jobs = dict(
     sfx_spin=sfx_spin, sfx_win=sfx_win, sfx_tap=sfx_tap, sfx_add=sfx_add,
     sfx_timer=sfx_timer, sfx_badge=sfx_badge, sfx_whoosh=sfx_whoosh,
 )
+
+# ---------------- Babywell: music box and playful effects ----------------
+
+def musicbox(freq, dur=1.6):
+    """A music-box tine: bright attack, glassy overtones, long gentle ring"""
+    return bar(freq, dur, ((1, 1.0, 3.2), (3.0, 0.22, 9), (5.4, 0.08, 18), (8.9, 0.04, 30)))
+
+def playtime():
+    """Gentle music-box waltz in F major, 3/4 at 96 bpm, loops seamlessly"""
+    beat = 60 / 96; bars = 16; tr = Track(bars * 3 * beat)
+    melody = [
+        [(0, 77), (1, 81), (2, 84)], [(0, 82), (2, 79)], [(0, 81), (1, 79), (2, 77)], [(0, 76), (2, 72)],
+        [(0, 74), (1, 77), (2, 81)], [(0, 79), (1, 77), (2, 76)], [(0, 77), (2, 79)], [(0, 81)],
+        [(0, 84), (1, 82), (2, 81)], [(0, 79), (2, 77)], [(0, 76), (1, 77), (2, 79)], [(0, 81), (2, 77)],
+        [(0, 74), (1, 76), (2, 77)], [(0, 79), (1, 76), (2, 72)], [(0, 77), (2, 76)], [(0, 77)],
+    ]
+    chords = [53, 58, 53, 48, 50, 48, 53, 53, 57, 58, 48, 53, 50, 48, 48, 53]
+    for b, notes in enumerate(melody):
+        for offset, pitch in notes:
+            tr.add((b * 3 + offset) * beat, musicbox(midi(pitch), 1.8), 0.42)
+        root = chords[b]
+        for k, m in enumerate((root, root + 7, root + 12)):
+            tr.add((b * 3 + k) * beat, musicbox(midi(m + 12), 1.2), 0.16)
+    return tr
+
+def sfx_pop():
+    """A soft bubble pop: a quick downward pitch blip"""
+    n = int(0.09 * SR); out = []
+    phase = 0.0
+    for i in range(n):
+        t = i / SR
+        f = 900 * math.exp(-t * 30) + 380
+        phase += 2 * math.pi * f / SR
+        out.append(math.sin(phase) * math.exp(-t * 45))
+    tr = Track(0.1); tr.add(0, out, 1, wrap=False)
+    return tr
+
+def sfx_yum():
+    """Two bouncy rising notes, like a happy little nom-nom"""
+    tr = Track(0.6)
+    for k, m in enumerate((76, 81)):
+        n = int(0.22 * SR); out = []; phase = 0.0
+        for i in range(n):
+            t = i / SR
+            f = midi(m) * (1 + 0.25 * math.exp(-t * 40))
+            phase += 2 * math.pi * f / SR
+            out.append((math.sin(phase) + 0.25 * math.sin(2 * phase)) * math.exp(-t * 12) * min(1, i / 60))
+        tr.add(k * 0.13, out, 0.7, wrap=False)
+    return tr
+
+def sfx_sparkle():
+    """A twinkly rising arpeggio with a music-box shimmer"""
+    tr = Track(1.6)
+    for k, m in enumerate([84, 88, 91, 96, 100, 103]):
+        tr.add(k * 0.06, musicbox(midi(m), 1.0), 0.32, wrap=False)
+    tr.add(0.4, ching(), 0.18, wrap=False)
+    return tr
+
+def sfx_boing():
+    """A springy boing for poking the bowl buddy"""
+    n = int(0.45 * SR); out = []; phase = 0.0
+    for i in range(n):
+        t = i / SR
+        f = 220 + 160 * math.sin(2 * math.pi * 9 * t) * math.exp(-t * 6) + 120 * math.exp(-t * 10)
+        phase += 2 * math.pi * f / SR
+        out.append(math.sin(phase) * math.exp(-t * 7) * min(1, i / 40))
+    tr = Track(0.5); tr.add(0, out, 1, wrap=False)
+    return tr
+
+jobs.update(music_playtime=playtime, sfx_pop=sfx_pop, sfx_yum=sfx_yum, sfx_sparkle=sfx_sparkle, sfx_boing=sfx_boing)
 only = sys.argv[2:] or list(jobs)
 for name in only: finish(jobs[name](), name, 0.7 if name.startswith('music') else 0.85)

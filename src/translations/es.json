@@ -18,8 +18,10 @@
     "servings_other": "{{count}} porciones"
   },
   "tabs": {
-    "home": "Inicio",
-    "settings": "Ajustes"
+    "home": "Hoy",
+    "settings": "Ajustes",
+    "foods": "Alimentos",
+    "journal": "Diario"
   },
   "settings": {
     "title": "Ajustes",
@@ -49,8 +51,9 @@
     "deleteDataMessage": "Todos tus datos y ajustes de este teléfono se borrarán y no se podrán recuperar."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Es tu momento del día. Toca para abrir."
+    "title": "Idea para hoy 🥣",
+    "body": "¿Probamos {{food}} hoy?",
+    "bodyPlain": "¿Un sabor nuevo hoy?"
   },
   "validation": {
     "required": "Este campo es obligatorio"
@@ -162,8 +165,8 @@
   },
   "welcome": {
     "languageTitle": "Bienvenido a {{app}}",
-    "languageHint": "Pequeñas herramientas para un día más fácil. Elige tu idioma.",
-    "remindersHint": "Un recordatorio diario suave",
+    "languageHint": "Primeros alimentos, fácil y seguro. Elige tu idioma.",
+    "remindersHint": "Cada mañana, una idea de alimento para probar, desde los seis meses",
     "next": "Siguiente",
     "start": "¡Vamos!"
   },
@@ -188,13 +191,212 @@
     "noEmail": "El buzón aún no está configurado.",
     "noMailApp": "No hay app de correo. Escríbenos a {{email}}"
   },
-  "home": {
-    "title": "¡Hola! 👋",
-    "hint": "Aquí vive {{app}}. Toda app de Wellbits empieza aquí."
-  },
   "meals": {
     "breakfast": "Desayuno",
     "lunch": "Almuerzo",
     "dinner": "Cena"
+  },
+  "today": {
+    "welcomeTitle": "¡Hola! 👋",
+    "welcomeHint": "Dinos cuándo nació tu bebé y te guiaremos mes a mes con sus primeros alimentos.",
+    "addBaby": "Añadir a mi bebé",
+    "baby": "Bebé",
+    "age_one": "{{count}} mes",
+    "age_other": "{{count}} meses",
+    "tip": "Esta etapa",
+    "tryToday": "Probar hoy",
+    "firstFoods": "Primeros alimentos probados",
+    "allergens": "Alérgenos comunes",
+    "allergensHint": "Introdúcelos de uno en uno y luego sigue ofreciéndolos varias veces por semana.",
+    "neverTitle": "No antes de los 12 meses",
+    "neverList": "Miel, leche de vaca como bebida principal, sal o azúcar añadidos, zumos, frutos secos enteros.",
+    "poke": "¡Tócame!",
+    "noStickers": "Los alimentos probados aparecen aquí como pegatinas."
+  },
+  "stages": {
+    "tooEarly": {
+      "title": "Solo leche",
+      "tip": "Por ahora tu bebé solo necesita leche materna o de fórmula. Los sólidos suelen empezar hacia los seis meses."
+    },
+    "askDoctor": {
+      "title": "Preparándose",
+      "tip": "Los sólidos suelen empezar hacia los seis meses. Señales: se sienta con apoyo, sostiene la cabeza y se lleva cosas a la boca. Consulta a tu pediatra antes de empezar antes."
+    },
+    "start": {
+      "title": "6–8 meses",
+      "tip": "Empieza con purés finos y alimentos blandos una o dos veces al día, junto con la leche. Ofrece cada día alimentos ricos en hierro como carne, pescado, huevo y legumbres."
+    },
+    "explore": {
+      "title": "9–11 meses",
+      "tip": "Pasa a alimentos chafados y blandos para comer con las manos, tres comidas al día. Deja que coma solo y se ensucie."
+    },
+    "family": {
+      "title": "12 meses +",
+      "tip": "Tu bebé puede compartir la mayoría de las comidas familiares, en trozos pequeños y sin sal ni azúcar añadidos."
+    }
+  },
+  "food": {
+    "missing": "Alimento no encontrado",
+    "pickReaction": "¿Qué tal fue? Elige una opción",
+    "reactionTitle": "Vigila de cerca a tu bebé",
+    "reactionMessage": "Deja de darle este alimento y llama a tu pediatra. Llama a emergencias de inmediato si tiene hinchazón de labios, cara o lengua, dificultad para respirar, vómitos repetidos o se queda flojo o pálido.",
+    "firstTaste": "¡Primera vez con {{name}}! 🎉",
+    "logged": "Guardado",
+    "removeConfirm": "¿Eliminar esta entrada?",
+    "save": "Guardar",
+    "notYetTitle": "Todavía no",
+    "notBefore_one": "Espera a los {{count}} mes para este.",
+    "notBefore_other": "Espera a los {{count}} meses para este.",
+    "solidsFromSix": "Los sólidos suelen empezar hacia los seis meses. Consulta a tu pediatra antes de empezar antes.",
+    "howTo": "Cómo servirlo",
+    "now": "ahora",
+    "chokeTitle": "Riesgo de atragantamiento",
+    "allergenTitle": "Alérgeno común: {{name}}",
+    "allergenHint": "Ofrece una pequeña cantidad solo, en casa y por la mañana, y observa a tu bebé dos horas. Si todo va bien, sigue ofreciéndolo varias veces por semana. Si tiene eccema grave o una alergia alimentaria conocida, consulta antes a tu pediatra.",
+    "howWasIt": "¿Qué tal fue?",
+    "notePlaceholder": "Nota (opcional)",
+    "history_one": "{{count}} vez",
+    "history_other": "{{count}} veces"
+  },
+  "foodsTab": {
+    "title": "Alimentos",
+    "all": "Todos",
+    "new": "Sin probar",
+    "search": "Buscar alimentos",
+    "from_one": "Desde {{count}} mes",
+    "from_other": "Desde {{count}} meses",
+    "times_one": "{{count}} vez",
+    "times_other": "{{count}} veces",
+    "empty": "No hay alimentos aquí."
+  },
+  "journal": {
+    "title": "Diario",
+    "share": "Compartir resumen con el pediatra",
+    "summaryTitle": "Primeros alimentos: {{name}}",
+    "summaryTried_one": "{{count}} alimento probado:",
+    "summaryTried_other": "{{count}} alimentos probados:",
+    "summaryReactions": "Reacciones anotadas:",
+    "summaryFooter": "Registrado con Babywell.",
+    "empty": "Aquí aparecerán las tomas que guardes."
+  },
+  "baby": {
+    "titleNew": "Tu bebé",
+    "titleEdit": "Editar bebé",
+    "name": "Apodo",
+    "namePlaceholder": "p. ej. Peque",
+    "birth": "Fecha de nacimiento",
+    "save": "Guardar",
+    "saved": "Guardado",
+    "birthInvalid": "Elige una fecha de nacimiento de los últimos tres años",
+    "privacy": "Solo se guarda en este teléfono. Solo lo usamos para calcular los meses de tu bebé."
+  },
+  "legalNote": "Solo orientación general, no es consejo médico. Babywell no es un dispositivo médico. Sigue siempre las indicaciones de tu pediatra.",
+  "foods": {
+    "congee": "Papilla de arroz",
+    "oats": "Avena",
+    "bread": "Pan",
+    "pasta": "Pasta",
+    "noodles": "Fideos",
+    "pumpkin": "Calabaza",
+    "sweetPotato": "Boniato",
+    "potato": "Patata",
+    "carrot": "Zanahoria",
+    "broccoli": "Brócoli",
+    "spinach": "Espinaca",
+    "peas": "Guisantes",
+    "greenBeans": "Judías verdes",
+    "zucchini": "Calabacín",
+    "cauliflower": "Coliflor",
+    "tomato": "Tomate",
+    "cucumber": "Pepino",
+    "beetroot": "Remolacha",
+    "cabbage": "Col",
+    "mushroom": "Champiñón",
+    "corn": "Maíz dulce",
+    "avocado": "Aguacate",
+    "banana": "Plátano",
+    "apple": "Manzana",
+    "pear": "Pera",
+    "mango": "Mango",
+    "papaya": "Papaya",
+    "watermelon": "Sandía",
+    "dragonFruit": "Pitaya",
+    "orange": "Naranja",
+    "strawberry": "Fresa",
+    "blueberry": "Arándanos",
+    "grapes": "Uvas",
+    "kiwi": "Kiwi",
+    "peach": "Melocotón",
+    "egg": "Huevo",
+    "chicken": "Pollo",
+    "beef": "Ternera",
+    "pork": "Cerdo",
+    "liver": "Hígado",
+    "salmon": "Salmón",
+    "whiteFish": "Pescado blanco",
+    "shrimp": "Gambas",
+    "crab": "Cangrejo",
+    "tofu": "Tofu",
+    "lentils": "Lentejas",
+    "mungBeans": "Judías mungo",
+    "peanut": "Crema de cacahuete",
+    "sesame": "Tahini",
+    "almond": "Crema de almendra",
+    "yogurt": "Yogur natural",
+    "cheese": "Queso",
+    "cowMilk": "Leche de vaca para beber",
+    "honey": "Miel"
+  },
+  "serve": {
+    "puree": "Bien cocido y triturado fino, aligerado con leche materna, de fórmula o agua.",
+    "porridge": "Primero una papilla fina y líquida, más espesa con las semanas.",
+    "mash": "Chafado con tenedor, suave y con algún grumo pequeño.",
+    "softStrips": "Cocido blando en tiras del largo de un dedo para que lo agarre; debe aplastarse fácil entre tus dedos.",
+    "smallPieces": "Trocitos blandos del tamaño de un guisante para coger con los dedos.",
+    "flaked": "Bien cocido, desmenuzado fino y revisado con cuidado por si hay espinas.",
+    "minced": "Bien cocido y picado fino o triturado con la papilla.",
+    "scrambled": "Bien cuajado, revuelto suave o en tiras de tortilla fina. Nunca líquido.",
+    "thinButter": "Una capa fina de crema suave, o un poco mezclado con la papilla. Nunca frutos secos enteros o picados ni una cucharada de crema.",
+    "quartered": "Siempre cortado en cuartos a lo largo, o más pequeño.",
+    "squashed": "Aplastado entre los dedos antes de dárselo.",
+    "grated": "Rallado fino, crudo o ligeramente cocido.",
+    "family": "Del plato familiar en trozos pequeños, sin sal ni azúcar añadidos."
+  },
+  "choke": {
+    "round": "Los alimentos redondos son de los que más atragantamientos causan. Nunca enteros: córtalos en cuartos a lo largo o aplástalos.",
+    "nuts": "Los frutos secos enteros o picados pueden bloquear las vías respiratorias. Solo crema fina untada en capa fina hasta al menos los 5 años.",
+    "hardRaw": "Crudo y duro puede romperse en trozos. Cuécelo al vapor u hornéalo hasta que esté blando, o rállalo fino.",
+    "bones": "Revisa muy bien que no queden huesecillos o espinas.",
+    "sticky": "Las pastas espesas y pegajosas pueden quedarse en la garganta. Aligéralas siempre bien."
+  },
+  "allergens": {
+    "peanut": "Cacahuete",
+    "egg": "Huevo",
+    "milk": "Lácteos",
+    "wheat": "Trigo",
+    "soy": "Soja",
+    "fish": "Pescado",
+    "shellfish": "Marisco",
+    "sesame": "Sésamo",
+    "treeNut": "Frutos secos"
+  },
+  "groups": {
+    "grain": "Cereales",
+    "veg": "Verduras",
+    "fruit": "Fruta",
+    "protein": "Proteínas",
+    "dairy": "Lácteos"
+  },
+  "reactions": {
+    "love": "Le encantó",
+    "ok": "Bien",
+    "dislike": "No le gustó",
+    "reaction": "Reacción"
+  },
+  "allergenStatus": {
+    "notYet": "Aún no",
+    "regular": "En su dieta",
+    "due": "Ofrécelo otra vez",
+    "reaction": "Hubo reacción"
   }
 }

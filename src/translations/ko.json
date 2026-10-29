@@ -17,8 +17,10 @@
     "servings_other": "{{count}}인분"
   },
   "tabs": {
-    "home": "홈",
-    "settings": "설정"
+    "home": "오늘",
+    "settings": "설정",
+    "foods": "음식",
+    "journal": "기록"
   },
   "settings": {
     "title": "설정",
@@ -48,8 +50,9 @@
     "deleteDataMessage": "이 휴대폰의 모든 데이터와 설정이 삭제되며 복구할 수 없어요."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "오늘의 시간이에요. 눌러서 열어 보세요."
+    "title": "오늘의 이유식 아이디어 🥣",
+    "body": "오늘은 {{food}} 어때요?",
+    "bodyPlain": "오늘 새로운 맛을 시도해 볼까요?"
   },
   "validation": {
     "required": "필수 입력 항목이에요"
@@ -161,8 +164,8 @@
   },
   "welcome": {
     "languageTitle": "{{app}}에 오신 걸 환영해요",
-    "languageHint": "하루를 조금 더 편하게 해 주는 작은 도구. 언어를 선택하세요.",
-    "remindersHint": "하루 한 번 부드러운 알림",
+    "languageHint": "쉽고 안전한 이유식. 언어를 골라 주세요.",
+    "remindersHint": "6개월부터 아침마다 먹어 볼 음식을 추천해요",
     "next": "다음",
     "start": "시작해요!"
   },
@@ -187,13 +190,206 @@
     "noEmail": "의견함이 아직 설정되지 않았어요.",
     "noMailApp": "이메일 앱이 없어요. {{email}}로 보내 주세요"
   },
-  "home": {
-    "title": "안녕하세요! 👋",
-    "hint": "여기가 {{app}}의 집이에요. 모든 Wellbits 앱은 여기서 시작해요."
-  },
   "meals": {
     "breakfast": "아침",
     "lunch": "점심",
     "dinner": "저녁"
+  },
+  "today": {
+    "welcomeTitle": "안녕하세요! 👋",
+    "welcomeHint": "아기 생일을 알려 주시면 월령에 맞춰 이유식을 안내해 드려요.",
+    "addBaby": "아기 정보 추가",
+    "baby": "아기",
+    "age_other": "생후 {{count}}개월",
+    "tip": "이 시기",
+    "tryToday": "오늘 먹어 볼 음식",
+    "firstFoods": "먹어 본 음식",
+    "allergens": "주요 알레르기 식품",
+    "allergensHint": "한 번에 하나씩 시작하고, 그 뒤로 일주일에 몇 번씩 꾸준히 주세요.",
+    "neverTitle": "12개월 전에는 안 돼요",
+    "neverList": "꿀, 주식으로 마시는 우유, 소금·설탕, 주스, 통견과류.",
+    "poke": "나를 눌러 봐요!",
+    "noStickers": "먹어 본 음식이 여기 스티커로 모여요."
+  },
+  "stages": {
+    "tooEarly": {
+      "title": "수유만",
+      "tip": "지금은 모유나 분유만으로 충분해요. 이유식은 보통 생후 6개월쯤 시작해요."
+    },
+    "askDoctor": {
+      "title": "준비 단계",
+      "tip": "이유식은 보통 생후 6개월쯤 시작해요. 준비 신호: 받쳐 주면 앉고, 목을 잘 가누고, 물건을 입으로 가져가요. 일찍 시작하려면 먼저 의사와 상담하세요."
+    },
+    "start": {
+      "title": "6–8개월",
+      "tip": "수유와 함께 하루 1–2번 곱게 간 음식과 부드러운 음식으로 시작해요. 고기, 생선, 달걀, 콩처럼 철분이 많은 음식을 매일 주세요."
+    },
+    "explore": {
+      "title": "9–11개월",
+      "tip": "으깬 음식과 손으로 집어 먹는 부드러운 음식으로, 하루 세 끼. 스스로 먹게 두세요."
+    },
+    "family": {
+      "title": "12개월 이상",
+      "tip": "소금·설탕 없이 작게 잘라 가족 식사를 대부분 함께 먹을 수 있어요."
+    }
+  },
+  "food": {
+    "missing": "음식을 찾을 수 없어요",
+    "pickReaction": "어땠나요? 하나를 골라 주세요",
+    "reactionTitle": "아기를 주의 깊게 살펴보세요",
+    "reactionMessage": "이 음식을 중단하고 의사에게 연락하세요. 입술·얼굴·혀가 붓거나, 숨쉬기 힘들거나, 반복해서 토하거나, 축 처지거나 창백해지면 즉시 119에 연락하세요.",
+    "firstTaste": "{{name}} 첫 시도! 🎉",
+    "logged": "저장했어요",
+    "removeConfirm": "이 기록을 삭제할까요?",
+    "save": "기록 저장",
+    "notYetTitle": "아직 일러요",
+    "notBefore_other": "생후 {{count}}개월이 될 때까지 기다려 주세요.",
+    "solidsFromSix": "이유식은 보통 생후 6개월쯤 시작해요. 더 일찍 시작하려면 먼저 의사와 상담하세요.",
+    "howTo": "주는 방법",
+    "now": "지금",
+    "chokeTitle": "질식 위험",
+    "allergenTitle": "주요 알레르기 식품: {{name}}",
+    "allergenHint": "집에서 오전에 이 음식만 조금 주고 2시간 동안 지켜보세요. 괜찮으면 일주일에 몇 번씩 꾸준히 주세요. 심한 습진이나 식품 알레르기가 있다면 먼저 의사와 상담하세요.",
+    "howWasIt": "어땠나요?",
+    "notePlaceholder": "메모 (선택)",
+    "history_other": "{{count}}회 기록"
+  },
+  "foodsTab": {
+    "title": "음식",
+    "all": "전체",
+    "new": "안 먹어 봄",
+    "search": "음식 검색",
+    "from_other": "{{count}}개월부터",
+    "times_other": "{{count}}회",
+    "empty": "음식이 없어요."
+  },
+  "journal": {
+    "title": "기록",
+    "share": "의사에게 요약 보내기",
+    "summaryTitle": "{{name}}의 이유식 기록",
+    "summaryTried_other": "먹어 본 음식 {{count}}가지:",
+    "summaryReactions": "반응 기록:",
+    "summaryFooter": "Babywell로 기록했어요.",
+    "empty": "저장한 기록이 여기에 표시돼요."
+  },
+  "baby": {
+    "titleNew": "아기 정보",
+    "titleEdit": "아기 정보 수정",
+    "name": "애칭",
+    "namePlaceholder": "예: 콩이",
+    "birth": "생년월일",
+    "save": "저장",
+    "saved": "저장했어요",
+    "birthInvalid": "최근 3년 이내의 생년월일을 골라 주세요",
+    "privacy": "이 휴대폰에만 저장돼요. 아기 월령을 계산하는 데만 써요."
+  },
+  "legalNote": "일반적인 안내일 뿐 의학적 조언이 아니에요. Babywell은 의료기기가 아니에요. 항상 의사의 지시를 따르세요.",
+  "foods": {
+    "congee": "쌀죽",
+    "oats": "오트밀",
+    "bread": "빵",
+    "pasta": "파스타",
+    "noodles": "국수",
+    "pumpkin": "단호박",
+    "sweetPotato": "고구마",
+    "potato": "감자",
+    "carrot": "당근",
+    "broccoli": "브로콜리",
+    "spinach": "시금치",
+    "peas": "완두콩",
+    "greenBeans": "줄콩",
+    "zucchini": "애호박",
+    "cauliflower": "콜리플라워",
+    "tomato": "토마토",
+    "cucumber": "오이",
+    "beetroot": "비트",
+    "cabbage": "양배추",
+    "mushroom": "버섯",
+    "corn": "옥수수",
+    "avocado": "아보카도",
+    "banana": "바나나",
+    "apple": "사과",
+    "pear": "배",
+    "mango": "망고",
+    "papaya": "파파야",
+    "watermelon": "수박",
+    "dragonFruit": "용과",
+    "orange": "오렌지",
+    "strawberry": "딸기",
+    "blueberry": "블루베리",
+    "grapes": "포도",
+    "kiwi": "키위",
+    "peach": "복숭아",
+    "egg": "달걀",
+    "chicken": "닭고기",
+    "beef": "소고기",
+    "pork": "돼지고기",
+    "liver": "간",
+    "salmon": "연어",
+    "whiteFish": "흰살 생선",
+    "shrimp": "새우",
+    "crab": "게",
+    "tofu": "두부",
+    "lentils": "렌틸콩",
+    "mungBeans": "녹두",
+    "peanut": "땅콩버터",
+    "sesame": "참깨 페이스트",
+    "almond": "아몬드 버터",
+    "yogurt": "플레인 요거트",
+    "cheese": "치즈",
+    "cowMilk": "생우유 (음료)",
+    "honey": "꿀"
+  },
+  "serve": {
+    "puree": "아주 부드럽게 익혀 곱게 갈고 모유, 분유나 물로 묽게 해요.",
+    "porridge": "처음엔 묽고 부드러운 죽으로, 몇 주에 걸쳐 점점 되게 해요.",
+    "mash": "포크로 으깨서 부드럽게, 작은 덩어리가 조금 있게 해요.",
+    "softStrips": "부드럽게 익혀 손가락 길이 스틱으로 잘라 아기가 쥐게 해요. 손가락으로 쉽게 으깨져야 해요.",
+    "smallPieces": "완두콩 크기의 부드러운 조각으로 손가락으로 집게 해요.",
+    "flaked": "완전히 익혀 잘게 풀고 가시가 없는지 꼼꼼히 확인해요.",
+    "minced": "완전히 익혀 곱게 다지거나 죽에 갈아 넣어요.",
+    "scrambled": "완전히 익혀 부드러운 스크램블이나 얇은 지단 스틱으로. 덜 익힌 상태는 안 돼요.",
+    "thinButter": "부드러운 버터를 아주 얇게 바르거나 죽에 조금 섞어요. 통째·다진 견과류나 버터 한 숟가락은 절대 안 돼요.",
+    "quartered": "항상 세로로 4등분하거나 더 작게 잘라요.",
+    "squashed": "주기 전에 손가락으로 납작하게 눌러요.",
+    "grated": "곱게 갈아서 생으로 또는 살짝 익혀서.",
+    "family": "가족 식사에서 작게 잘라 주되 소금·설탕을 넣지 않고 조리해요."
+  },
+  "choke": {
+    "round": "이렇게 둥근 음식은 질식 위험이 가장 커요. 절대 통째로 주지 말고 세로로 4등분하거나 납작하게 눌러요.",
+    "nuts": "통째·다진 견과류는 기도를 막을 수 있어요. 최소 5세까지는 부드러운 견과 버터를 얇게만 주세요.",
+    "hardRaw": "생으로는 딱딱해 큰 조각으로 부러질 수 있어요. 부드럽게 찌거나 굽고, 아니면 곱게 갈아요.",
+    "bones": "주기 전에 작은 뼈나 가시가 없는지 아주 꼼꼼히 확인해요.",
+    "sticky": "되고 끈적한 페이스트는 목에 붙을 수 있어요. 항상 충분히 묽게 해요."
+  },
+  "allergens": {
+    "peanut": "땅콩",
+    "egg": "달걀",
+    "milk": "유제품",
+    "wheat": "밀",
+    "soy": "대두",
+    "fish": "생선",
+    "shellfish": "갑각류",
+    "sesame": "참깨",
+    "treeNut": "견과류"
+  },
+  "groups": {
+    "grain": "곡류",
+    "veg": "채소",
+    "fruit": "과일",
+    "protein": "단백질",
+    "dairy": "유제품"
+  },
+  "reactions": {
+    "love": "아주 좋아해요",
+    "ok": "괜찮아요",
+    "dislike": "싫어해요",
+    "reaction": "반응 있음"
+  },
+  "allergenStatus": {
+    "notYet": "아직 안 먹음",
+    "regular": "꾸준히 먹는 중",
+    "due": "다시 줄 때예요",
+    "reaction": "반응이 있었어요"
   }
 }

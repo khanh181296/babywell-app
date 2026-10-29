@@ -337,7 +337,7 @@ export const FOODS = {
     allergen: 'shellfish',
   },
   tofu: {
-    emoji: '🧈',
+    emoji: '⬜',
     group: 'protein',
     serve: ['mash', 'softStrips', 'smallPieces'],
     allergen: 'soy',
@@ -434,7 +434,7 @@ export const FOODS = {
     choke: 'round',
   },
   eel: {
-    emoji: '🐍',
+    emoji: '🐟',
     group: 'protein',
     serve: ['minced', 'minced', 'flaked'],
     iron: true,

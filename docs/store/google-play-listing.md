@@ -20,7 +20,7 @@ Starting solids, made simple and safe. Babywell shows which foods suit your baby
 Use it as a baby food guide, weaning planner, baby-led weaning helper, first 100 foods tracker, allergen introduction log or baby food diary.
 
 🥣 FOODS FOR YOUR BABY'S AGE
-• Over 90 first foods, from rice porridge and pumpkin to salmon and tofu
+• 150 first foods, from rice porridge and pumpkin to salmon and tofu
 • How to serve each one at 6–8 months, 9–11 months and 12 months +
 • Tips for each stage, based on WHO, CDC and NHS guidance
 
@@ -63,7 +63,7 @@ Babywell is for parents and carers. It is not a medical device and does not diag
 Dùng như cẩm nang ăn dặm, kế hoạch ăn dặm, hỗ trợ ăn dặm bé tự chỉ huy (BLW), danh sách 100 món đầu đời, theo dõi thực phẩm dị ứng hay nhật ký ăn dặm.
 
 🥣 MÓN ĂN THEO THÁNG TUỔI
-• Hơn 90 món đầu đời, từ cháo, bí đỏ đến cá hồi, đậu phụ
+• 150 món đầu đời, từ cháo, bí đỏ đến cá hồi, đậu phụ
 • Cách chế biến cho bé 6–8 tháng, 9–11 tháng và từ 12 tháng
 • Lời khuyên cho từng giai đoạn, theo hướng dẫn của WHO, CDC và NHS
 
@@ -106,7 +106,7 @@ Empezar con los sólidos, fácil y seguro. Babywell te muestra qué alimentos va
 Úsala como guía de alimentación complementaria, planificador, ayuda para el BLW, lista de los 100 primeros alimentos, registro de alérgenos o diario de comidas del bebé.
 
 🥣 ALIMENTOS PARA SU EDAD
-• Más de 90 primeros alimentos, de la papilla de arroz y la calabaza al salmón y el tofu
+• 150 primeros alimentos, de la papilla de arroz y la calabaza al salmón y el tofu
 • Cómo servir cada uno a los 6–8 meses, 9–11 meses y desde los 12
 • Consejos por etapa basados en la OMS, los CDC y el NHS
 
@@ -149,7 +149,7 @@ Babywell es para padres y cuidadores. No es un dispositivo médico y no diagnost
 이유식 가이드, 이유식 계획표, 자기주도 이유식(BLW) 도우미, 첫 100가지 음식 체크, 알레르기 식품 기록, 이유식 일기로 써 보세요.
 
 🥣 월령에 맞는 음식
-• 쌀죽, 단호박부터 연어, 두부까지 90가지 이상의 첫 음식
+• 쌀죽, 단호박부터 연어, 두부까지 150가지 첫 음식
 • 6–8개월, 9–11개월, 12개월 이상 단계별 주는 방법
 • WHO, CDC, NHS 지침을 바탕으로 한 시기별 팁
 
@@ -192,7 +192,7 @@ Babywell은 부모와 보호자를 위한 앱이에요. 의료기기가 아니�
 離乳食ガイド、離乳食スケジュール、手づかみ食べ（BLW）のサポート、はじめての100食材チェック、アレルギー食材の記録、離乳食日記として。
 
 🥣 月齢に合った食材
-• おかゆ、かぼちゃから鮭、豆腐まで90種類以上
+• おかゆ、かぼちゃから鮭、豆腐まで150種類
 • 6〜8か月、9〜11か月、12か月〜のあげ方
 • WHO・CDC・NHSの指針にもとづく時期別のヒント
 
@@ -235,7 +235,7 @@ Babywellは保護者向けのアプリです。医療機器ではなく、病気
 可用作辅食指南、辅食计划、宝宝自主进食（BLW）助手、100种初尝食物清单、致敏食物引入记录或辅食日记。
 
 🥣 适合月龄的食物
-• 90多种初尝食物，从米粥、南瓜到三文鱼、豆腐
+• 150 种初尝食物，从米粥、南瓜到三文鱼、豆腐
 • 6–8个月、9–11个月和12个月以上的做法
 • 依据世卫组织、美国疾控中心和英国国民保健署指南的阶段建议
 

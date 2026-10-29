@@ -19,10 +19,10 @@ import type { TabBarProps } from './fun-tab-bar'
 
 /** Each tab's label turns its own colour when chosen */
 const BOWLS = [
-  { text: 'text-primary' },
-  { text: 'text-success' },
-  { text: 'text-warning' },
-  { text: 'text-foreground' },
+  { text: 'text-primary', blob: 'bg-peach/35' },
+  { text: 'text-success', blob: 'bg-mint/40' },
+  { text: 'text-warning', blob: 'bg-butter/50' },
+  { text: 'text-foreground', blob: 'bg-lavender/40' },
 ] as const
 
 const SPRING = { damping: 14, stiffness: 170 }
@@ -179,6 +179,10 @@ function BowlTab({
         withSpring(0, { damping: 5, stiffness: 240 }),
       )
   }, [focused, scale, hop])
+  const blobStyle = useAnimatedStyle(() => ({
+    opacity: scale.value,
+    transform: [{ scaleX: 0.6 + 0.4 * scale.value }, { scaleY: 0.75 + 0.25 * scale.value }],
+  }))
   const iconStyle = useAnimatedStyle(() => ({
     transform: [{ translateY: hop.value }, { scale: 1 + 0.18 * scale.value }],
   }))
@@ -190,24 +194,33 @@ function BowlTab({
       accessibilityLabel={label}
       testID={testID}
       onPress={onPress}
-      className="flex-1 items-center gap-1 pt-1"
+      className="flex-1 items-center px-1.5"
     >
-      <Animated.Text style={[{ fontSize: 22, opacity: focused ? 1 : 0.7 }, iconStyle]}>
-        {emoji}
-      </Animated.Text>
-      <Text
-        variant="caption"
-        numberOfLines={1}
-        adjustsFontSizeToFit
-        minimumFontScale={0.8}
-        className={
-          focused
-            ? `font-nunito-black text-[11px] ${bowl.text}`
-            : 'text-[11px] text-muted-foreground'
-        }
-      >
-        {label}
-      </Text>
+      <View className="w-full items-center gap-0.5 py-1.5">
+        {/* A soft blob in the tab's own colour lights up the chosen tab */}
+        <Animated.View
+          pointerEvents="none"
+          style={[{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0 }, blobStyle]}
+        >
+          <View className={`flex-1 rounded-2xl ${bowl.blob}`} />
+        </Animated.View>
+        <Animated.Text style={[{ fontSize: 22, opacity: focused ? 1 : 0.7 }, iconStyle]}>
+          {emoji}
+        </Animated.Text>
+        <Text
+          variant="caption"
+          numberOfLines={1}
+          adjustsFontSizeToFit
+          minimumFontScale={0.8}
+          className={
+            focused
+              ? `font-nunito-black text-[11px] ${bowl.text}`
+              : 'text-[11px] text-muted-foreground'
+          }
+        >
+          {label}
+        </Text>
+      </View>
     </Pressable>
   )
 }

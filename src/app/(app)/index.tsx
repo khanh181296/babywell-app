@@ -77,13 +77,14 @@ export default function TodayScreen() {
 
   return (
     <Screen scroll contentClassName="gap-5 pb-8">
-      <Pressable
-        accessibilityRole="button"
-        onPress={() => router.push('/baby')}
-        className="flex-row items-center gap-3 overflow-hidden rounded-3xl bg-primary p-4 active:opacity-90"
-      >
+      <View className="flex-row items-center gap-3 overflow-hidden rounded-3xl bg-primary p-4">
         <BowlBuddy size={96} happy={solids} pokeable label={t('today.poke')} />
-        <View className="flex-1 gap-1">
+        <Pressable
+          accessibilityRole="button"
+          accessibilityHint={t('baby.titleEdit')}
+          onPress={() => router.push('/baby')}
+          className="flex-1 gap-1 active:opacity-80"
+        >
           <Text variant="h2" tone="inverse">
             {baby.name || t('today.baby')}
           </Text>
@@ -95,8 +96,8 @@ export default function TodayScreen() {
               {t(`stages.${stage}.title`)}
             </Text>
           </View>
-        </View>
-      </Pressable>
+        </Pressable>
+      </View>
 
       <View className="gap-1 rounded-3xl border border-border bg-card p-4">
         <Text variant="h3">💡 {t('today.tip')}</Text>

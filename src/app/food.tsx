@@ -127,28 +127,31 @@ export default function FoodScreen() {
         </View>
       )}
 
-      <View className="gap-2">
-        <Text variant="h3">{t('food.howTo')}</Text>
-        {STAGE_KEYS.map((key, index) => {
-          const current = ready && serveIndex(stage) === index
-          return (
-            <View
-              key={key}
-              className={
-                current
-                  ? 'gap-0.5 rounded-2xl border-2 border-primary bg-card p-3'
-                  : 'gap-0.5 rounded-2xl bg-muted p-3'
-              }
-            >
-              <Text variant="label" tone={current ? 'primary' : 'muted'}>
-                {t(`stages.${key}.title`)}
-                {current ? ` · ${t('food.now')}` : ''}
-              </Text>
-              <Text>{t(`serve.${info.serve[index]!}`)}</Text>
-            </View>
-          )
-        })}
-      </View>
+      {/* Foods held back until later (honey, cow's milk) get no serving tips before then */}
+      {(ready || fromMonths(food) <= 6) && (
+        <View className="gap-2">
+          <Text variant="h3">{t('food.howTo')}</Text>
+          {STAGE_KEYS.map((key, index) => {
+            const current = ready && serveIndex(stage) === index
+            return (
+              <View
+                key={key}
+                className={
+                  current
+                    ? 'gap-0.5 rounded-2xl border-2 border-primary bg-card p-3'
+                    : 'gap-0.5 rounded-2xl bg-muted p-3'
+                }
+              >
+                <Text variant="label" tone={current ? 'primary' : 'muted'}>
+                  {t(`stages.${key}.title`)}
+                  {current ? ` · ${t('food.now')}` : ''}
+                </Text>
+                <Text>{t(`serve.${info.serve[index]!}`)}</Text>
+              </View>
+            )
+          })}
+        </View>
+      )}
 
       {choke && (
         <View className="gap-1 rounded-2xl bg-destructive/10 p-4">

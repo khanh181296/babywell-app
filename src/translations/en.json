@@ -441,5 +441,9 @@
     "regular": "In the diet",
     "due": "Offer again",
     "reaction": "Had a reaction"
+  },
+  "share": {
+    "copied": "Copied. Paste it into a message or an email.",
+    "failed": "Could not share. Please try again."
   }
 }

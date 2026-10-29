@@ -1,7 +1,8 @@
 import { Share as ShareIcon } from 'lucide-react-native'
 import { useTranslation } from 'react-i18next'
-import { Share, View } from 'react-native'
+import { View } from 'react-native'
 
+import { toast } from '@/components/feedback'
 import { CountUp } from '@/components/motion'
 import { Button, Screen, Text } from '@/components/ui'
 import {
@@ -15,6 +16,7 @@ import {
   useBabyStore,
 } from '@/features/baby'
 import { analytics } from '@/lib/analytics'
+import { shareText } from '@/lib/share'
 
 /** Row colour by how the taste went */
 const ROW_TINT = {
@@ -70,7 +72,9 @@ export default function JournalScreen() {
       t('journal.summaryFooter'),
     ]
     analytics.track({ name: 'summary_shared' })
-    await Share.share({ message: lines.filter((line, i, all) => line || all[i - 1]).join('\n') })
+    const result = await shareText(lines.filter((line, i, all) => line || all[i - 1]).join('\n'))
+    if (result === 'copied') toast.success(t('share.copied'))
+    else if (result === 'failed') toast.error(t('share.failed'))
   }
 
   return (

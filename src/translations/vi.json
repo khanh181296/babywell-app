@@ -435,5 +435,9 @@
     "regular": "Đang ăn đều",
     "due": "Nên cho ăn lại",
     "reaction": "Từng có phản ứng"
+  },
+  "share": {
+    "copied": "Đã sao chép. Dán vào tin nhắn hoặc email để gửi nhé.",
+    "failed": "Chưa chia sẻ được. Vui lòng thử lại."
   }
 }

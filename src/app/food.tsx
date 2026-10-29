@@ -8,13 +8,13 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context'
 
 import { dialog, toast } from '@/components/feedback'
 import { SubScreen } from '@/components/layout/sub-screen'
-import { Confetti, Float } from '@/components/motion'
 import { Button, Icon, Input, Text } from '@/components/ui'
 import {
   ageMonths,
   allergenOf,
   canOffer,
   chokeOf,
+  FeedHero,
   FOOD_KEYS,
   type FoodKey,
   FOODS,
@@ -44,6 +44,7 @@ export default function FoodScreen() {
   const [reaction, setReaction] = useState<Reaction | null>(null)
   const [note, setNote] = useState('')
   const [burst, setBurst] = useState(0)
+  const [feed, setFeed] = useState(0)
 
   if (!food) {
     return (
@@ -79,6 +80,7 @@ export default function FoodScreen() {
       return
     }
     void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success)
+    setFeed((value) => value + 1)
     playEffect(first ? 'sparkle' : 'yum')
     if (first) setBurst((value) => value + 1)
     toast.success(first ? t('food.firstTaste', { name: t(`foods.${food}`) }) : t('food.logged'))
@@ -105,16 +107,7 @@ export default function FoodScreen() {
         ) : undefined
       }
     >
-      <View
-        className={`h-36 items-center justify-center overflow-hidden rounded-3xl ${GROUP_TINT[info.group]}`}
-      >
-        {burst > 0 && (
-          <Confetti burstKey={String(burst)} emojis={[info.emoji, '✨', '💕', '⭐', '🥄']} />
-        )}
-        <Float>
-          <Text className="text-center text-7xl">{info.emoji}</Text>
-        </Float>
-      </View>
+      <FeedHero emoji={info.emoji} tint={GROUP_TINT[info.group]} feedKey={feed} burstKey={burst} />
 
       {!ready && (
         <View className="gap-1 rounded-2xl bg-warning/20 p-4">

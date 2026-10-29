@@ -1,4 +1,7 @@
 export * from './calc'
-export { BowlBuddy } from './components/bowl-buddy'
+export { BowlBuddy, CHOMP_DELAY_MS } from './components/bowl-buddy'
+export { DottedHeader } from './components/dotted-header'
+export { FeedHero } from './components/feed-hero'
+export { Plate } from './components/plate'
 export * from './foods'
 export { type Baby, useBabyStore } from './store'

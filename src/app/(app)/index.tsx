@@ -2,7 +2,6 @@ import { router } from 'expo-router'
 import { useTranslation } from 'react-i18next'
 import { Pressable, View } from 'react-native'
 
-import { Float } from '@/components/motion'
 import { Button, Screen, Text } from '@/components/ui'
 import {
   ageMonths,
@@ -11,8 +10,9 @@ import {
   type AllergenStatus,
   allergenStatus,
   BowlBuddy,
+  DottedHeader,
   FOODS,
-  GROUP_TINT,
+  Plate,
   progress,
   stageOf,
   suggestions,
@@ -23,18 +23,21 @@ import { useScreenMusic } from '@/lib/sound'
 import { useToday } from '@/lib/utils'
 
 const STATUS_CLASS: Record<AllergenStatus, string> = {
-  notYet: 'border border-dashed border-border',
-  regular: 'bg-secondary',
-  due: 'bg-warning/20',
-  reaction: 'bg-destructive/15',
+  notYet: 'border-2 border-dashed border-lavender/50',
+  regular: 'bg-mint/30',
+  due: 'bg-butter/40',
+  reaction: 'bg-berry/25',
 }
 
-const STATUS_MARK: Record<AllergenStatus, string> = {
-  notYet: '',
-  regular: '✓',
-  due: '↻',
-  reaction: '!',
+const STATUS_TEXT: Record<AllergenStatus, string> = {
+  notYet: 'text-muted-foreground',
+  regular: 'text-success',
+  due: 'text-warning',
+  reaction: 'text-destructive',
 }
+
+/** Pill colours under the plate */
+const PILLS = ['bg-peach/35', 'bg-butter/45', 'bg-sky/35'] as const
 
 export default function TodayScreen() {
   const { t } = useTranslation()
@@ -75,9 +78,15 @@ export default function TodayScreen() {
     .sort(([, a], [, b]) => b.first - a.first)
     .slice(0, 14)
 
+  const plateFoods = picks.map((food) => ({
+    key: food,
+    emoji: FOODS[food].emoji,
+    label: t(`foods.${food}`),
+  }))
+
   return (
     <Screen scroll contentClassName="gap-5 pb-8">
-      <View className="flex-row items-center gap-3 overflow-hidden rounded-3xl bg-primary p-4">
+      <DottedHeader>
         <BowlBuddy size={96} happy={solids} pokeable label={t('today.poke')} />
         <Pressable
           accessibilityRole="button"
@@ -85,55 +94,57 @@ export default function TodayScreen() {
           onPress={() => router.push('/baby')}
           className="flex-1 gap-1 active:opacity-80"
         >
-          <Text variant="h2" tone="inverse">
-            {baby.name || t('today.baby')}
-          </Text>
-          <Text tone="inverse" className="opacity-90">
-            {t('today.age', { count: months })}
-          </Text>
-          <View className="mt-1 self-start rounded-full bg-white/25 px-3 py-1">
-            <Text variant="label" tone="inverse">
+          <Text variant="h2">{baby.name || t('today.baby')}</Text>
+          <Text className="text-foreground/80">{t('today.age', { count: months })}</Text>
+          <View className="mt-1 self-start rounded-full bg-white/70 px-3 py-1">
+            <Text variant="label" className="text-primary">
               {t(`stages.${stage}.title`)}
             </Text>
           </View>
         </Pressable>
-      </View>
+      </DottedHeader>
 
-      <View className="gap-1 rounded-3xl border border-border bg-card p-4">
-        <Text variant="h3">💡 {t('today.tip')}</Text>
-        <Text tone="muted">{t(`stages.${stage}.tip`)}</Text>
+      <View className="flex-row gap-3 rounded-3xl bg-lavender/20 p-4">
+        <Text className="text-2xl">💡</Text>
+        <View className="flex-1 gap-1">
+          <Text variant="h3">{t('today.tip')}</Text>
+          <Text className="text-foreground/80">{t(`stages.${stage}.tip`)}</Text>
+        </View>
       </View>
 
       {solids && (
         <>
-          <Text variant="h3">{t('today.tryToday')}</Text>
-          <View className="flex-row gap-3">
-            {picks.map((food, index) => (
-              <Pressable
-                key={food}
-                accessibilityRole="button"
-                onPress={() => router.push({ pathname: '/food', params: { key: food } })}
-                testID={`try-${food}`}
-                className={`flex-1 items-center gap-1 rounded-3xl p-3 active:scale-95 ${GROUP_TINT[FOODS[food].group]}`}
-              >
-                <Float distance={3 + index}>
-                  <Text className="text-center text-4xl">{FOODS[food].emoji}</Text>
-                </Float>
-                <Text variant="label" className="text-center" numberOfLines={2}>
-                  {t(`foods.${food}`)}
-                </Text>
-              </Pressable>
-            ))}
+          <View className="items-center gap-3 rounded-3xl bg-mint/25 px-4 pb-5 pt-4">
+            <Text variant="h3" className="self-start">
+              🍽️ {t('today.tryToday')}
+            </Text>
+            <Plate
+              foods={plateFoods}
+              size={230}
+              onPick={(food) => router.push({ pathname: '/food', params: { key: food } })}
+            />
+            <View className="flex-row flex-wrap justify-center gap-2">
+              {plateFoods.map((food, index) => (
+                <View
+                  key={food.key}
+                  className={`rounded-full px-3 py-1 ${PILLS[index % PILLS.length]}`}
+                >
+                  <Text variant="label">
+                    {food.emoji} {food.label}
+                  </Text>
+                </View>
+              ))}
+            </View>
           </View>
 
-          <View className="gap-2 rounded-3xl border border-border bg-card p-4">
+          <View className="gap-2 rounded-3xl bg-butter/30 p-4">
             <View className="flex-row items-center justify-between">
               <Text variant="h3">🥄 {t('today.firstFoods')}</Text>
-              <Text variant="label" tone="primary">
+              <Text variant="label" className="text-primary">
                 {done.tried}/{done.total}
               </Text>
             </View>
-            <View className="h-3 overflow-hidden rounded-full bg-muted">
+            <View className="h-3 overflow-hidden rounded-full bg-white/70">
               <View
                 className="h-full rounded-full bg-primary"
                 style={{ width: `${(done.tried / Math.max(1, done.total)) * 100}%` }}
@@ -144,7 +155,7 @@ export default function TodayScreen() {
                 {stickers.map(([food]) => (
                   <View
                     key={food}
-                    className={`size-9 items-center justify-center rounded-full ${GROUP_TINT[FOODS[food].group]}`}
+                    className="size-9 items-center justify-center rounded-full border-2 border-white bg-white/80"
                   >
                     <Text className="text-lg">{FOODS[food].emoji}</Text>
                   </View>
@@ -158,7 +169,7 @@ export default function TodayScreen() {
           </View>
 
           <View className="gap-2">
-            <Text variant="h3">{t('today.allergens')}</Text>
+            <Text variant="h3">🧪 {t('today.allergens')}</Text>
             <Text variant="caption" tone="muted">
               {t('today.allergensHint')}
             </Text>
@@ -171,11 +182,18 @@ export default function TodayScreen() {
                   onPress={() =>
                     router.push({ pathname: '/food', params: { key: ALLERGEN_FOOD[allergen] } })
                   }
-                  className={`w-[31%] items-center gap-0.5 rounded-2xl p-2 active:opacity-70 ${STATUS_CLASS[status[allergen]]}`}
+                  className={`w-[31%] items-center gap-0.5 rounded-2xl p-2 active:scale-95 ${STATUS_CLASS[status[allergen]]}`}
                 >
                   <Text className="text-2xl">{FOODS[ALLERGEN_FOOD[allergen]].emoji}</Text>
                   <Text variant="caption" className="text-center" numberOfLines={1}>
-                    {t(`allergens.${allergen}`)} {STATUS_MARK[status[allergen]]}
+                    {t(`allergens.${allergen}`)}
+                  </Text>
+                  <Text
+                    variant="caption"
+                    className={STATUS_TEXT[status[allergen]]}
+                    numberOfLines={1}
+                  >
+                    {t(`allergenStatus.${status[allergen]}`)}
                   </Text>
                 </Pressable>
               ))}
@@ -184,9 +202,9 @@ export default function TodayScreen() {
         </>
       )}
 
-      <View className="gap-1 rounded-3xl bg-destructive/10 p-4">
+      <View className="gap-1 rounded-3xl bg-berry/15 p-4">
         <Text variant="h3">🚫 {t('today.neverTitle')}</Text>
-        <Text tone="muted">{t('today.neverList')}</Text>
+        <Text className="text-foreground/80">{t('today.neverList')}</Text>
       </View>
 
       <Text variant="caption" tone="muted" className="text-center">
